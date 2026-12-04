@@ -112,3 +112,6 @@ CVE-2026-131915_qxmlstreamreader-fix-entities-leaking-from-one-doc-to-the-ne.pat
 CVE-2026-131915_qxmlstreamreader-fix-parameter-entities-leaking-from-one-doc.patch
 CVE-2026-131915_qxmlstreamreader-don-t-leak-dtd-material-from-one-doc-to-the.patch
 CVE-2026-131915_qxmlstreamreader-don-t-leak-attribute-defaults-from-doc-to-d.patch
+CVE-2026-141936_cosmetic-stroker-avoid-int-overflow-in-pixel-offset.patch
+CVE-2026-141946_qimage-fix-createalphamask-for-formats-other-than-indexed8-a.patch
+CVE-2026-141939_avoid-integer-overflow-in-image-scale-and-transform.patch
