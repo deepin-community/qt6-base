@@ -1,3 +1,15 @@
+qt6-base (6.12.0-1deepin2) unstable; urgency=medium
+
+  * Mark the std::_Sp_counted typeinfo names optional in libqt6test6
+    - The two _ZTS entries carry libstdc++'s _Lock_policyE2 mangling on
+      amd64/i386, but riscv64 and loong64 instantiate the same templates
+      with _Lock_policyE1, so dpkg-gensymbols reported the E2 spelling as
+      disappeared and dh_makeshlibs aborted the build.
+    - The matching _ZTI/_ZTV entries were already optional; the _ZTS pair
+      was missed when the i386 ABI support was added.
+
+ -- lichenggang <lichenggang@uniontech.com>  Tue, 08 Dec 2026 21:10:29 +0800
+
 qt6-base (6.12.0-1deepin1) unstable; urgency=medium
 
   * Add i386 ABI support to the symbol files
