@@ -1,341 +1,5 @@
 # SymbolsHelper-Confirmed: 6.12.0 amd64
-libQt6EglFSDeviceIntegration.so.6 libqt6opengl6 #MINVER#
- NonQt@NonQt 6.12.0
- Qt_6@Qt_6 6.12.0
- Qt_6_PRIVATE_API@Qt_6_PRIVATE_API 6.12.0
- _Z25qt_egl_device_integrationv@Qt_6 6.12.0
- _ZN12QEglFSCursor11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor11qt_metacastEPKc@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor12changeCursorEP7QCursorP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor12pointerEventERK11QMouseEvent@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor13paintOnScreenEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor14resetResourcesEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor15initCursorAtlasEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor16setCurrentCursorEP7QCursor@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor16staticMetaObjectE@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor17updateMouseStatusEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor19createCursorTextureEPjRK6QImage@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor20createShaderProgramsEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor4drawERK6QRectF@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor5eventEP6QEvent@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor6setPosERK6QPoint@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursor6updateERK5QRectb@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursorC1EP15QPlatformScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursorC2EP15QPlatformScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursorD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursorD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSCursorD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSScreen16handleCursorMoveERK6QPoint@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSScreen17setPrimarySurfaceEPv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSScreenC1EPv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSScreenC2EPv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSScreenD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSScreenD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSScreenD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow10setOpacityEd@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow10setVisibleEb@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow11setGeometryERK5QRect@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow12resetSurfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow14endCompositingEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow15setBackingStoreEP29QOpenGLCompositorBackingStore@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow17invalidateSurfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow21requestActivateWindowEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow5lowerEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow5raiseEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow6createEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindow7destroyEv@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindowC1EP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindowC2EP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindowD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindowD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN12QEglFSWindowD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN13QEglFSContext11runGLChecksEv@Qt_6_PRIVATE_API 6.12.0
- _ZN13QEglFSContext11swapBuffersEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN13QEglFSContext28eglSurfaceForPlatformSurfaceEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN13QEglFSContext31createTemporaryOffscreenSurfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN13QEglFSContext32destroyTemporaryOffscreenSurfaceEPv@Qt_6_PRIVATE_API 6.12.0
- _ZN13QEglFSContextC1ERK14QSurfaceFormatP22QPlatformOpenGLContextPvPS5_@Qt_6_PRIVATE_API 6.12.0
- _ZN13QEglFSContextC2ERK14QSurfaceFormatP22QPlatformOpenGLContextPvPS5_@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration10initializeEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration10loadKeymapERK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration10switchLangEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration19createInputHandlersEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration23nativeResourceForScreenERK10QByteArrayP7QScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration23nativeResourceForWindowERK10QByteArrayP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration24nativeResourceForContextERK10QByteArrayP14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration28nativeResourceForIntegrationERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration32nativeResourceFunctionForContextERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegration7destroyEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegrationC1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglFSIntegrationC2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEglFSOffscreenWindowC1EPvRK14QSurfaceFormatP17QOffscreenSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEglFSOffscreenWindowC2EPvRK14QSurfaceFormatP17QOffscreenSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEglFSOffscreenWindowD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEglFSOffscreenWindowD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEglFSOffscreenWindowD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration10screenInitEv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration12chooseConfigEPvRK14QSurfaceFormat@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration12platformInitEv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration13createDisplayEPv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration13presentBufferEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration13screenDestroyEv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration15platformDestroyEv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration17usesDefaultScreenEv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration18createNativeWindowEP15QPlatformWindowRK5QSizeRK14QSurfaceFormat@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration19destroyNativeWindowEm@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration23nativeResourceForScreenERK10QByteArrayP7QScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration27createNativeOffscreenWindowERK14QSurfaceFormat@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSDeviceIntegration28nativeResourceForIntegrationERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZN29QEglFSDeviceIntegrationPlugin11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6_PRIVATE_API 6.12.0
- _ZN29QEglFSDeviceIntegrationPlugin11qt_metacastEPKc@Qt_6_PRIVATE_API 6.12.0
- _ZN29QEglFSDeviceIntegrationPlugin16staticMetaObjectE@Qt_6_PRIVATE_API 6.12.0
- _ZN30QEglFSDeviceIntegrationFactory4keysEv@Qt_6_PRIVATE_API 6.12.0
- _ZN30QEglFSDeviceIntegrationFactory6createERK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSCursor10cursorRectEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSCursor10metaObjectEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSCursor3posEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen10grabWindowEyiiii@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen10logicalDpiEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen10topLevelAtERK6QPoint@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen11orientationEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen11rawGeometryEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen11refreshRateEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen12physicalSizeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen14logicalBaseDpiEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen17nativeOrientationEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen5depthEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen6cursorEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen6formatEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSScreen8geometryEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow12sourceWindowEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow5winIdEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow6formatEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow6screenEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow7surfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow8geometryEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow8isRasterEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow8texturesEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK12QEglFSWindow9eglWindowEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration12fontDatabaseEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration13hasCapabilityEN20QPlatformIntegration10CapabilityE@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration13nativeDisplayEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration15nativeInterfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration16platformFunctionERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration19createOpenGLContextEPvS0_P14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration19createPlatformThemeERK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration20createPlatformWindowEP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration21createEventDispatcherEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration26createPlatformBackingStoreEP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration27createPlatformOpenGLContextEP14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration30createPlatformOffscreenSurfaceEP17QOffscreenSurface@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration8servicesEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK17QEglFSIntegration9styleHintEN20QPlatformIntegration9StyleHintE@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration10logicalDpiEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration10screenSizeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration11orientationEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration11refreshRateEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration11screenDepthEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration11surfaceTypeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration12createCursorEP15QPlatformScreen@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration12createWindowEP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration12fbDeviceNameEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration12filterConfigEPvS0_@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration12screenFormatEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration12waitForVSyncEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration13hasCapabilityEN20QPlatformIntegration10CapabilityE@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration14logicalBaseDpiEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration15platformDisplayEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration16framebufferIndexEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration16platformFunctionERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration16supportsPBuffersEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration16surfaceFormatForERK14QSurfaceFormat@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration17nativeOrientationEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration18physicalScreenSizeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration27supportsSurfacelessContextsEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSDeviceIntegration9wlDisplayEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK29QEglFSDeviceIntegrationPlugin10metaObjectEv@Qt_6_PRIVATE_API 6.12.0
- _ZTI12QEglFSCursor@Qt_6_PRIVATE_API 6.12.0
- _ZTI12QEglFSScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTI12QEglFSWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTI13QEglFSContext@Qt_6_PRIVATE_API 6.12.0
- _ZTI17QEglFSIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTI21QEglFSOffscreenWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTI23QEglFSDeviceIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTI29QEglFSDeviceIntegrationPlugin@Qt_6_PRIVATE_API 6.12.0
- _ZTS12QEglFSCursor@Qt_6_PRIVATE_API 6.12.0
- _ZTS12QEglFSScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTS12QEglFSWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTS13QEglFSContext@Qt_6_PRIVATE_API 6.12.0
- _ZTS17QEglFSIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTS21QEglFSOffscreenWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTS23QEglFSDeviceIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTS29QEglFSDeviceIntegrationPlugin@Qt_6_PRIVATE_API 6.12.0
- _ZTV12QEglFSCursor@Qt_6_PRIVATE_API 6.12.0
- _ZTV12QEglFSScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTV12QEglFSWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTV13QEglFSContext@Qt_6_PRIVATE_API 6.12.0
- _ZTV17QEglFSIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTV21QEglFSOffscreenWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTV23QEglFSDeviceIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTV29QEglFSDeviceIntegrationPlugin@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindow14endCompositingEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindow15setBackingStoreEP29QOpenGLCompositorBackingStore@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindowD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindowD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N17QEglFSIntegration10loadKeymapERK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N17QEglFSIntegration10switchLangEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_NK12QEglFSWindow12sourceWindowEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_NK12QEglFSWindow8texturesEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn32_NK17QEglFSIntegration19createOpenGLContextEPvS0_P14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration23nativeResourceForScreenERK10QByteArrayP7QScreen@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration23nativeResourceForWindowERK10QByteArrayP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration24nativeResourceForContextERK10QByteArrayP14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration28nativeResourceForIntegrationERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration32nativeResourceFunctionForContextERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_NK17QEglFSIntegration16platformFunctionERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
-libQt6EglFsKmsGbmSupport.so.6 libqt6opengl6 #MINVER#
- NonQt@NonQt 6.12.0
- Qt_6@Qt_6 6.12.0
- Qt_6_PRIVATE_API@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice12createScreenERK10QKmsOutput@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice14registerScreenEP15QPlatformScreenbRK6QPointRK5QListIS1_E@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice16unregisterScreenEP15QPlatformScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice18createGlobalCursorEP18QEglFSKmsGbmScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice19destroyGlobalCursorEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice20createHeadlessScreenEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice21registerScreenCloningEP15QPlatformScreenS1_RK5QListIS1_E@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice4openEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDevice5closeEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDeviceC1EP16QKmsScreenConfigRK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmDeviceC2EP16QKmsScreenConfigRK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen11initCloningEP15QPlatformScreenRK5QListIS1_E@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen11waitForFlipEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen12flipFinishedEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen12resetSurfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen13createSurfaceEPv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen13ensureModeSetEj@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen16updateFlipStatusEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen21cloneDestFlipFinishedEPS_@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen22bufferDestroyedHandlerEP6gbm_boPv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen22s_nonThreadedFlipMutexE@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen26framebufferForBufferObjectEP6gbm_bo@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen26nonThreadedPageFlipHandlerEijjjPv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen26waitForFlipWithEventReaderEPS_@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreen4flipEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreenC1EP15QEglFSKmsDeviceRK10QKmsOutputb@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreenC2EP15QEglFSKmsDeviceRK10QKmsOutputb@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreenD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreenD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmScreenD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmWindow12resetSurfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN18QEglFSKmsGbmWindow17invalidateSurfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegration12createDeviceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegration13createDisplayEPv@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegration13presentBufferEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegration19destroyNativeWindowEm@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegration27createNativeOffscreenWindowERK14QSurfaceFormat@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegrationC1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegrationC2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegrationD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegrationD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN23QEglFSKmsGbmIntegrationD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZNK18QEglFSKmsGbmDevice12globalCursorEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK18QEglFSKmsGbmDevice13nativeDisplayEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK18QEglFSKmsGbmDevice15usesEventReaderEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK18QEglFSKmsGbmDevice9gbmDeviceEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK18QEglFSKmsGbmScreen6cursorEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSKmsGbmIntegration12createCursorEP15QPlatformScreen@Qt_6_PRIVATE_API 6.12.0
- _ZNK23QEglFSKmsGbmIntegration12createWindowEP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTI18QEglFSKmsGbmDevice@Qt_6_PRIVATE_API 6.12.0
- _ZTI18QEglFSKmsGbmScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTI18QEglFSKmsGbmWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTI23QEglFSKmsGbmIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTS18QEglFSKmsGbmDevice@Qt_6_PRIVATE_API 6.12.0
- _ZTS18QEglFSKmsGbmScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTS18QEglFSKmsGbmWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTS23QEglFSKmsGbmIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTV18QEglFSKmsGbmDevice@Qt_6_PRIVATE_API 6.12.0
- _ZTV18QEglFSKmsGbmScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTV18QEglFSKmsGbmWindow@Qt_6_PRIVATE_API 6.12.0
- _ZTV23QEglFSKmsGbmIntegration@Qt_6_PRIVATE_API 6.12.0
-libQt6EglFsKmsSupport.so.6 libqt6opengl6 #MINVER#
- NonQt@NonQt 6.12.0
- Qt_6@Qt_6 6.12.0
- Qt_6_PRIVATE_API@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsDevice12updateScreenEP15QPlatformScreenRK6QPointRK5QListIS1_E@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsDevice14registerScreenEP15QPlatformScreenbRK6QPointRK5QListIS1_E@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsDevice16unregisterScreenEP15QPlatformScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsDevice18updateScreenOutputEP15QPlatformScreenRK10QKmsOutput@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsDeviceC1EP16QKmsScreenConfigRK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsDeviceC2EP16QKmsScreenConfigRK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen11pageFlippedEjjj@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen11restoreModeEv@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen11waitForFlipEv@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen12updateOutputE10QKmsOutput@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen13isScreenKnownEPS_@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen13removeSiblingEP15QPlatformScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen13setPowerStateEN15QPlatformScreen10PowerStateE@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreen18setVirtualPositionERK6QPoint@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreenC1EP15QEglFSKmsDeviceRK10QKmsOutputb@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreenC2EP15QEglFSKmsDeviceRK10QKmsOutputb@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreenD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreenD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN15QEglFSKmsScreenD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QtPrivateLogging16qLcEglfsKmsDebugEv@Qt_6 6.12.0
- _ZN20QEglFSKmsEventReader13startWaitFlipEPvP6QMutexP14QWaitCondition@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsEventReader6createEP15QEglFSKmsDevice@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsEventReader7destroyEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsEventReaderD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsEventReaderD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegration10screenInitEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegration12platformInitEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegration15platformDestroyEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegration17usesDefaultScreenEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegration18createScreenConfigEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegration23nativeResourceForScreenERK10QByteArrayP7QScreen@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegration28nativeResourceForIntegrationERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegrationC1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegrationC2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegrationD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegrationD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QEglFSKmsIntegrationD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen10logicalDpiEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen10powerStateEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen11currentModeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen11orientationEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen11rawGeometryEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen11refreshRateEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen12manufacturerEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen12physicalSizeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen12serialNumberEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen13preferredModeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen14logicalBaseDpiEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen17nativeOrientationEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen28subpixelAntialiasingTypeHintEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen4nameEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen5depthEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen5modelEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen5modesEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK15QEglFSKmsScreen6formatEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QEglFSKmsIntegration12screenConfigEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QEglFSKmsIntegration12waitForVSyncEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QEglFSKmsIntegration13hasCapabilityEN20QPlatformIntegration10CapabilityE@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QEglFSKmsIntegration15platformDisplayEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QEglFSKmsIntegration16supportsPBuffersEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QEglFSKmsIntegration16surfaceFormatForERK14QSurfaceFormat@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QEglFSKmsIntegration6deviceEv@Qt_6_PRIVATE_API 6.12.0
- _ZTI15QEglFSKmsDevice@Qt_6_PRIVATE_API 6.12.0
- _ZTI15QEglFSKmsScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTI20QEglFSKmsIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTS15QEglFSKmsDevice@Qt_6_PRIVATE_API 6.12.0
- _ZTS15QEglFSKmsScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTS20QEglFSKmsIntegration@Qt_6_PRIVATE_API 6.12.0
- _ZTV15QEglFSKmsDevice@Qt_6_PRIVATE_API 6.12.0
- _ZTV15QEglFSKmsScreen@Qt_6_PRIVATE_API 6.12.0
- _ZTV20QEglFSKmsIntegration@Qt_6_PRIVATE_API 6.12.0
 libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
-| libqt6opengl6 #MINVER#, qt6-base-private-abi (= 6.12.0)
-* Build-Depends-Package: qt6-base-dev
  NonQt@NonQt 6.12.0
  Qt_6@Qt_6 6.12.0
  Qt_6_PRIVATE_API@Qt_6_PRIVATE_API 6.12.0
@@ -463,31 +127,97 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZN14QOpenGLTextureD1Ev@Qt_6 6.12.0
  _ZN14QOpenGLTextureD2Ev@Qt_6 6.12.0
  _ZN14QVkConvenience20vkFormatFromGlFormatEj@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor11qt_metacastEPKc@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor11setRotationEi@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor12removeWindowEP23QOpenGLCompositorWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor15setTargetWindowEP7QWindowRK5QRect@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor16setTargetContextEP14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor16staticMetaObjectE@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor16topWindowChangedEP23QOpenGLCompositorWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor17changeWindowIndexEP23QOpenGLCompositorWindowi@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor19ensureCorrectZOrderEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor22handleRenderAllRequestEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor23grabToFrameBufferObjectEP24QOpenGLFramebufferObjectNS_15GrabOrientationE@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor4grabEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor6renderEP23QOpenGLCompositorWindowN21QOpenGLTextureBlitter6OriginE@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor6updateEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor7destroyEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor8instanceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor9addWindowEP23QOpenGLCompositorWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor9moveToTopEP23QOpenGLCompositorWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositor9renderAllEP24QOpenGLFramebufferObjectN21QOpenGLTextureBlitter6OriginE@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositorC1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositorC2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositorD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositorD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN17QOpenGLCompositorD2Ev@Qt_6_PRIVATE_API 6.12.0
+ _ZN16QOpenGLFunctions10glGetErrorEv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions10glViewportEiiii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glBlendFuncEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glColorMaskEhhhh@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glDepthFuncEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glDepthMaskEh@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glGetStringEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glIsEnabledEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glStencilOpEjjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glUniform1iEii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glBindBufferEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glBlendColorEffff@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glBufferDataEjlPKvj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glDrawArraysEjii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glGenBuffersEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glReadPixelsEiiiijjPv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glTexImage2DEjiiiiijjPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform1fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform1ivEiiPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform2fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform3fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform4fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUseProgramEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glBindTextureEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glClearDepthfEf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGenTexturesEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGetBooleanvEjPh@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGetIntegervEjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGetShaderivEjjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glLinkProgramEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glPixelStoreiEji@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glStencilFuncEjij@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glStencilMaskEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glAttachShaderEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glClearStencilEi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glCreateShaderEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glDeleteShaderEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glDetachShaderEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glDrawElementsEjijPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glGetProgramivEjjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glShaderSourceEjiPPKcPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glActiveTextureEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glBlendEquationEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glBufferSubDataEjllPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glCompileShaderEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glCreateProgramEv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glDeleteBuffersEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glDeleteProgramEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glTexParameterfEjjf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glTexParameteriEjji@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glTexSubImage2DEjiiiiijjPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions16glDeleteTexturesEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions16glGenerateMipmapEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions16glTexParameterfvEjjPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions16glTexParameterivEjjPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glBindFramebufferEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glGenFramebuffersEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glGetShaderSourceEjiPiPc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glVertexAttrib1fvEjPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glVertexAttrib2fvEjPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glVertexAttrib3fvEjPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glVertexAttrib4fvEjPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glBindRenderbufferEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glGenRenderbuffersEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glGetShaderInfoLogEjiPiPc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glUniformMatrix2fvEiihPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glUniformMatrix3fvEiihPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glUniformMatrix4fvEiihPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glCopyTexSubImage2DEjiiiiiii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glGetAttribLocationEjPKc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glGetProgramInfoLogEjiPiPc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glStencilOpSeparateEjjjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions20glBindAttribLocationEjjPKc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions20glDeleteFramebuffersEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions20glGetUniformLocationEjPKc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glDeleteRenderbuffersEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glRenderbufferStorageEjjii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glVertexAttribPointerEjijhiPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions22glFramebufferTexture2DEjjjji@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions22glGetBufferParameterivEjjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions24glCheckFramebufferStatusEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions25glEnableVertexAttribArrayEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions25glFramebufferRenderbufferEjjjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions26glDisableVertexAttribArrayEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions28glGetRenderbufferParameterivEjjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions7glClearEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions8glEnableEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions9glDisableEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions9glScissorEiiii@Qt_6 6.12.0
+ _ZN17QOpenGLExtensions11glMapBufferEjj@Qt_6 6.12.0
+ _ZN17QOpenGLExtensions18glGetBufferSubDataEjllPv@Qt_6 6.12.0
  _ZN17QOpenGLTimerQuery11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
  _ZN17QOpenGLTimerQuery11qt_metacastEPKc@Qt_6 6.12.0
  _ZN17QOpenGLTimerQuery15recordTimestampEv@Qt_6 6.12.0
@@ -636,7 +366,10 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZN20QOpenGLFunctions_2_1D1Ev@Qt_6 6.12.0
  _ZN20QOpenGLFunctions_2_1D2Ev@Qt_6 6.12.0
  _ZN20QOpenGLFunctions_3_014versionProfileEv@Qt_6 6.12.0
+ _ZN20QOpenGLFunctions_3_017glBindVertexArrayEj@Qt_6 6.12.0
+ _ZN20QOpenGLFunctions_3_017glGenVertexArraysEiPj@Qt_6 6.12.0
  _ZN20QOpenGLFunctions_3_019isContextCompatibleEP14QOpenGLContext@Qt_6 6.12.0
+ _ZN20QOpenGLFunctions_3_020glDeleteVertexArraysEiPKj@Qt_6 6.12.0
  _ZN20QOpenGLFunctions_3_025initializeOpenGLFunctionsEv@Qt_6 6.12.0
  _ZN20QOpenGLFunctions_3_0C1Ev@Qt_6 6.12.0
  _ZN20QOpenGLFunctions_3_0C2Ev@Qt_6 6.12.0
@@ -830,6 +563,14 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZN21QOpenGL2PaintEngineExD0Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN21QOpenGL2PaintEngineExD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN21QOpenGL2PaintEngineExD2Ev@Qt_6_PRIVATE_API 6.12.0
+ _ZN21QOpenGLExtraFunctions12glReadBufferEj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions13glDrawBuffersEiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions13glUnmapBufferEj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions16glMapBufferRangeEjllj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glBlitFramebufferEiiiiiiiijj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glPatchParameteriEji@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions24glGetTexLevelParameterivEjijPi@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions32glRenderbufferStorageMultisampleEjijii@Qt_6 6.12.0
  _ZN21QOpenGLTextureBlitter10setOpacityEf@Qt_6 6.12.0
  _ZN21QOpenGLTextureBlitter15sourceTransformERK6QRectFRK5QSizeNS_6OriginE@Qt_6 6.12.0
  _ZN21QOpenGLTextureBlitter15targetTransformERK6QRectFRK5QRect@Qt_6 6.12.0
@@ -927,7 +668,10 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZN24QOpenGLVertexArrayObjectD1Ev@Qt_6 6.12.0
  _ZN24QOpenGLVertexArrayObjectD2Ev@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_3_2_Core14versionProfileEv@Qt_6 6.12.0
+ _ZN25QOpenGLFunctions_3_2_Core17glBindVertexArrayEj@Qt_6 6.12.0
+ _ZN25QOpenGLFunctions_3_2_Core17glGenVertexArraysEiPj@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_3_2_Core19isContextCompatibleEP14QOpenGLContext@Qt_6 6.12.0
+ _ZN25QOpenGLFunctions_3_2_Core20glDeleteVertexArraysEiPKj@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_3_2_Core25initializeOpenGLFunctionsEv@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_3_2_CoreC1Ev@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_3_2_CoreC2Ev@Qt_6 6.12.0
@@ -942,7 +686,9 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZN25QOpenGLFunctions_3_3_CoreD0Ev@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_3_3_CoreD1Ev@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_3_3_CoreD2Ev@Qt_6 6.12.0
+ _ZN25QOpenGLFunctions_4_0_Core11glGetFloatvEjPf@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_4_0_Core14versionProfileEv@Qt_6 6.12.0
+ _ZN25QOpenGLFunctions_4_0_Core18glPatchParameterfvEjPKf@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_4_0_Core19isContextCompatibleEP14QOpenGLContext@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_4_0_Core25initializeOpenGLFunctionsEv@Qt_6 6.12.0
  _ZN25QOpenGLFunctions_4_0_CoreC1Ev@Qt_6 6.12.0
@@ -1043,18 +789,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZN27QOpenGLPixelTransferOptionsD1Ev@Qt_6 6.12.0
  _ZN27QOpenGLPixelTransferOptionsD2Ev@Qt_6 6.12.0
  _ZN27QOpenGLPixelTransferOptionsaSERKS_@Qt_6 6.12.0
- _ZN29QOpenGLCompositorBackingStore10beginPaintERK7QRegion@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStore11paintDeviceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStore13updateTextureEv@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStore16notifyCompositedEv@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStore5flushEP7QWindowRK7QRegionRK6QPoint@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStore6resizeERK5QSizeRK7QRegion@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStore8rhiFlushEP7QWindowdRK7QRegionRK6QPointP20QPlatformTextureListbd@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStoreC1EP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStoreC2EP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStoreD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStoreD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN29QOpenGLCompositorBackingStoreD2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN30QOpenGLFramebufferObjectFormat10setSamplesEi@Qt_6 6.12.0
  _ZN30QOpenGLFramebufferObjectFormat13setAttachmentEN24QOpenGLFramebufferObject10AttachmentE@Qt_6 6.12.0
  _ZN30QOpenGLFramebufferObjectFormat16setTextureTargetEj@Qt_6 6.12.0
@@ -1135,6 +869,20 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZN34QOpenGLFunctions_4_5_CompatibilityD0Ev@Qt_6 6.12.0
  _ZN34QOpenGLFunctions_4_5_CompatibilityD1Ev@Qt_6 6.12.0
  _ZN34QOpenGLFunctions_4_5_CompatibilityD2Ev@Qt_6 6.12.0
+ _ZNK10QMatrix4x415toGenericMatrixILi3ELi3EEE14QGenericMatrixIXT_EXT0_EfEv@Qt_6 6.12.0
+ _ZNK10QTransform2dxEv@Qt_6 6.12.0
+ _ZNK10QTransform2dyEv@Qt_6 6.12.0
+ _ZNK10QTransform3m11Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m12Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m13Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m21Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m22Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m23Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m31Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m32Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m33Ev@Qt_6 6.12.0
+ _ZNK10QTransform8isAffineEv@Qt_6 6.12.0
+ _ZNK12QPaintDevice14paintingActiveEv@Qt_6 6.12.0
  _ZNK12QPaintDevice7devTypeEv@Qt_6 6.12.0
  _ZNK13QOpenGLBuffer12usagePatternEv@Qt_6 6.12.0
  _ZNK13QOpenGLBuffer4sizeEv@Qt_6 6.12.0
@@ -1193,7 +941,7 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZNK14QOpenGLTexture9isCreatedEv@Qt_6 6.12.0
  _ZNK14QOpenGLTexture9mipLevelsEv@Qt_6 6.12.0
  _ZNK14QOpenGLTexture9textureIdEv@Qt_6 6.12.0
- _ZNK17QOpenGLCompositor10metaObjectEv@Qt_6_PRIVATE_API 6.12.0
+ _ZNK17QOpenGLExtensions1dEv@Qt_6 6.12.0
  _ZNK17QOpenGLTimerQuery10metaObjectEv@Qt_6 6.12.0
  _ZNK17QOpenGLTimerQuery13waitForResultEv@Qt_6 6.12.0
  _ZNK17QOpenGLTimerQuery16waitForTimestampEv@Qt_6 6.12.0
@@ -1280,7 +1028,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZNK27QOpenGLPixelTransferOptions8skipRowsEv@Qt_6 6.12.0
  _ZNK27QOpenGLPixelTransferOptions9alignmentEv@Qt_6 6.12.0
  _ZNK27QOpenGLPixelTransferOptions9rowLengthEv@Qt_6 6.12.0
- _ZNK29QOpenGLCompositorBackingStore7toImageEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK30QOpenGLFramebufferObjectFormat10attachmentEv@Qt_6 6.12.0
  _ZNK30QOpenGLFramebufferObjectFormat13textureTargetEv@Qt_6 6.12.0
  _ZNK30QOpenGLFramebufferObjectFormat21internalTextureFormatEv@Qt_6 6.12.0
@@ -1290,7 +1037,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZNK30QOpenGLFramebufferObjectFormatneERKS_@Qt_6 6.12.0
  _ZTI13QOpenGLShader@Qt_6 6.12.0
  _ZTI13QOpenGLWindow@Qt_6 6.12.0
- _ZTI17QOpenGLCompositor@Qt_6_PRIVATE_API 6.12.0
  _ZTI17QOpenGLTimerQuery@Qt_6 6.12.0
  _ZTI18QOpenGLDebugLogger@Qt_6 6.12.0
  _ZTI18QOpenGLPaintDevice@Qt_6 6.12.0
@@ -1324,7 +1070,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZTI25QOpenGLFunctions_4_5_Core@Qt_6 6.12.0
  _ZTI25QOpenGLPaintDevicePrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTI26QOpenGLEngineShaderManager@Qt_6_PRIVATE_API 6.12.0
- _ZTI29QOpenGLCompositorBackingStore@Qt_6_PRIVATE_API 6.12.0
  _ZTI34QOpenGLFunctions_3_2_Compatibility@Qt_6 6.12.0
  _ZTI34QOpenGLFunctions_3_3_Compatibility@Qt_6 6.12.0
  _ZTI34QOpenGLFunctions_4_0_Compatibility@Qt_6 6.12.0
@@ -1335,7 +1080,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZTI34QOpenGLFunctions_4_5_Compatibility@Qt_6 6.12.0
  _ZTS13QOpenGLShader@Qt_6 6.12.0
  _ZTS13QOpenGLWindow@Qt_6 6.12.0
- _ZTS17QOpenGLCompositor@Qt_6_PRIVATE_API 6.12.0
  _ZTS17QOpenGLTimerQuery@Qt_6 6.12.0
  _ZTS18QOpenGLDebugLogger@Qt_6 6.12.0
  _ZTS18QOpenGLPaintDevice@Qt_6 6.12.0
@@ -1369,7 +1113,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZTS25QOpenGLFunctions_4_5_Core@Qt_6 6.12.0
  _ZTS25QOpenGLPaintDevicePrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTS26QOpenGLEngineShaderManager@Qt_6_PRIVATE_API 6.12.0
- _ZTS29QOpenGLCompositorBackingStore@Qt_6_PRIVATE_API 6.12.0
  _ZTS34QOpenGLFunctions_3_2_Compatibility@Qt_6 6.12.0
  _ZTS34QOpenGLFunctions_3_3_Compatibility@Qt_6 6.12.0
  _ZTS34QOpenGLFunctions_4_0_Compatibility@Qt_6 6.12.0
@@ -1380,7 +1123,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZTS34QOpenGLFunctions_4_5_Compatibility@Qt_6 6.12.0
  _ZTV13QOpenGLShader@Qt_6 6.12.0
  _ZTV13QOpenGLWindow@Qt_6 6.12.0
- _ZTV17QOpenGLCompositor@Qt_6_PRIVATE_API 6.12.0
  _ZTV17QOpenGLTimerQuery@Qt_6 6.12.0
  _ZTV18QOpenGLDebugLogger@Qt_6 6.12.0
  _ZTV18QOpenGLPaintDevice@Qt_6 6.12.0
@@ -1413,7 +1155,6 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZTV25QOpenGLFunctions_4_5_Core@Qt_6 6.12.0
  _ZTV25QOpenGLPaintDevicePrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTV26QOpenGLEngineShaderManager@Qt_6_PRIVATE_API 6.12.0
- _ZTV29QOpenGLCompositorBackingStore@Qt_6_PRIVATE_API 6.12.0
  _ZTV34QOpenGLFunctions_3_2_Compatibility@Qt_6 6.12.0
  _ZTV34QOpenGLFunctions_3_3_Compatibility@Qt_6 6.12.0
  _ZTV34QOpenGLFunctions_4_0_Compatibility@Qt_6 6.12.0

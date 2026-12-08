@@ -48,30 +48,23 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _Z15qt_memrotate270PKyiiiPyi@Qt_6 6.12.0
  _Z15qt_regionToPathRK7QRegion@Qt_6 6.12.0
  _Z15qt_xForm_helperRK10QTransformiiiPhxiiPKhxii@Qt_6 6.12.0
- _Z16q_printEglConfigPvS_@Qt_6 6.12.0
  _Z16qt_fusionPalettev@Qt_6 6.12.0
  _Z16qt_imageForBrushib@Qt_6 6.12.0
  _Z17qHasPixmapTextureRK6QBrush@Qt_6 6.12.0
- _Z17q_hasEglExtensionPvPKc@Qt_6 6.12.0
  _Z17qglx_reduceFormatP14QSurfaceFormat@Qt_6 6.12.0
  _Z17qt_convertMarginsRK9QMarginsFN11QPageLayout4UnitES3_@Qt_6 6.12.0
  _Z17qt_handleKeyEventP7QWindowN6QEvent4TypeEi6QFlagsIN2Qt16KeyboardModifierEERK7QStringbt@Qt_6 6.12.0
  _Z17qt_imageTransformR6QImage6QFlagsIN15QImageIOHandler14TransformationEE@Qt_6 6.12.0
  _Z17qt_pixmapForBrushib@Qt_6 6.12.0
  _Z17qt_window_privateP7QWindow@Qt_6 6.12.0
- _Z18q_screenSizeFromFbi@Qt_6 6.12.0
  _Z18qt_addBitmapToPathddPKhiiiP12QPainterPath@Qt_6 6.12.0
  _Z18qt_pixelMultiplieri@Qt_6 6.12.0
  _Z18qt_pointMultiplierN11QPageLayout4UnitE@Qt_6 6.12.0
- _Z19q_refreshRateFromFbi@Qt_6 6.12.0
- _Z19q_screenDepthFromFbi@Qt_6 6.12.0
  _Z19qglx_findVisualInfoP9_XDisplayiP14QSurfaceFormatii@Qt_6 6.12.0
  _Z19qtVectorPathForPathRK12QPainterPath@Qt_6 6.12.0
  _Z19qt_handleMouseEventP7QWindowRK7QPointFS3_6QFlagsIN2Qt11MouseButtonEES6_N6QEvent4TypeES4_INS5_16KeyboardModifierEEi@Qt_6 6.12.0
  _Z19qt_handleTouchEventP7QWindowPK15QPointingDeviceRK5QListI11QEventPointE6QFlagsIN2Qt16KeyboardModifierEE@Qt_6 6.12.0
  _Z19qt_handleWheelEventP7QWindowRK7QPointFS3_6QPointS4_6QFlagsIN2Qt16KeyboardModifierEENS6_11ScrollPhaseE@Qt_6 6.12.0
- _Z20q_configFromGLFormatPvRK14QSurfaceFormatbi@Qt_6 6.12.0
- _Z20q_glFormatFromConfigPvS_RK14QSurfaceFormat@Qt_6 6.12.0
  _Z20qt_scaleForTransformRK10QTransformPd@Qt_6 6.12.0
  _Z20qt_scrollRectInImageR6QImageRK5QRectRK6QPoint@Qt_6 6.12.0
  _Z21qAccessibleRoleStringN11QAccessible4RoleE@Qt_6 6.12.0
@@ -82,7 +75,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _Z22qt_fontdata_from_indexi@Qt_6 6.12.0
  _Z22qt_paint_device_metricPK12QPaintDeviceNS_17PaintDeviceMetricE@Qt_6 6.12.0
  _Z23QT_DISTANCEFIELD_RADIUSb@Qt_6 6.12.0
- _Z24q_reduceConfigAttributesP5QListIiE@Qt_6 6.12.0
  _Z24qt_accTextAtOffsetHelperRK24QAccessibleTextInterfaceRK11QTextCursoriN11QAccessible16TextBoundaryTypeEPiS7_@Qt_6 6.12.0
  _Z24qt_fontHasNarrowOutlinesP11QFontEngine@Qt_6_PRIVATE_API 6.12.0
  _Z24qt_fontHasNarrowOutlinesRK8QRawFont@Qt_6 6.12.0
@@ -91,7 +83,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _Z25hb_qt_font_get_for_engineP11QFontEngine@Qt_6_PRIVATE_API 6.12.0
  _Z25qt_legacyToOpenTypeWeighti@Qt_6 6.12.0
  _Z25qt_openTypeToLegacyWeighti@Qt_6 6.12.0
- _Z26q_physicalScreenSizeFromFbiRK5QSize@Qt_6 6.12.0
  _Z26qt_convert_rgb888_to_rgb32PjPKhi@Qt_6 6.12.0
  _Z26qt_gl_global_share_contextv@Qt_6 6.12.0
  _Z27qt_accTextAfterOffsetHelperRK24QAccessibleTextInterfaceRK11QTextCursoriN11QAccessible16TextBoundaryTypeEPiS7_@Qt_6 6.12.0
@@ -109,10 +100,10 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _Z31QT_DISTANCEFIELD_HIGHGLYPHCOUNTv@Qt_6 6.12.0
  _Z32qGamma_correct_back_to_linear_csP6QImage@Qt_6 6.12.0
  _Z32qglx_surfaceFormatFromVisualInfoP14QSurfaceFormatP9_XDisplayP11XVisualInfoi@Qt_6 6.12.0
+ _Z32qt_convert_rgb888_to_rgb32_ssse3PjPKhi@Qt_6 6.12.0
  _Z33hb_qt_font_get_use_design_metricsP9hb_font_t@Qt_6 6.12.0
  _Z33hb_qt_font_set_use_design_metricsP9hb_font_tj@Qt_6 6.12.0
  _Z33qglx_surfaceFormatFromGLXFBConfigP14QSurfaceFormatP9_XDisplayP16__GLXFBConfigReci@Qt_6 6.12.0
- _Z34q_createConfigAttributesFromFormatRK14QSurfaceFormat@Qt_6 6.12.0
  _Z34qt_sort_families_by_writing_systemN20QFontDatabasePrivate14ExtendedScriptERK5QListI7QStringE@Qt_6_PRIVATE_API 6.12.0
  _Z37qAccessibleLocalizedActionDescriptionRK7QString@Qt_6 6.12.0
  _Z37qRegisterNormalizedMetaType_QPageSizeRK10QByteArray@Qt_6 6.12.0
@@ -163,51 +154,34 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _Z65qRegisterNormalizedMetaType_QPlatformDialogHelper__StandardButtonRK10QByteArray@Qt_6 6.12.0
  _Z9qPolylineRK12QPainterPathRK10QTransformdb@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI5QListI10QSpiActionE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI5QSizeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI6QPointE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType21registerConverterImplI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListIjE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplISt4pairI7QString9QFileInfoEN17QtMetaTypePrivate25QPairVariantInterfaceImplEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType21registerConverterImplISt4pairIj5QListI19QSpiObjectReferenceEEN17QtMetaTypePrivate25QPairVariantInterfaceImplEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEEEbSt8functionIFbPvSA_EES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI5QListI10QSpiActionE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI5QSizeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI6QPointE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvSB_EES_S_E10unregister@Qt_6 6.12.0
- _ZGVZN9QMetaType23registerMutableViewImplI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvSB_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS7_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListIjE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS7_EES_S_E10unregister@Qt_6 6.12.0
  _ZN10QBasicDrag10cancelDragEv@Qt_6_PRIVATE_API 6.12.0
@@ -294,6 +268,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN10QHideEventD1Ev@Qt_6 6.12.0
  _ZN10QHideEventD2Ev@Qt_6 6.12.0
  _ZN10QImageData14convertInPlaceEN6QImage6FormatE6QFlagsIN2Qt19ImageConversionFlagEE@Qt_6_PRIVATE_API 6.12.0
+ _ZN10QImageData24calculateImageParametersExxx@Qt_6_PRIVATE_API 6.12.0
  _ZN10QImageData6createEPhiixN6QImage6FormatEbPFvPvES3_@Qt_6_PRIVATE_API 6.12.0
  _ZN10QImageData6createERK5QSizeN6QImage6FormatE@Qt_6_PRIVATE_API 6.12.0
  _ZN10QImageDataC1Ev@Qt_6_PRIVATE_API 6.12.0
@@ -466,7 +441,9 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN10QTransform9fromScaleEdd@Qt_6 6.12.0
  _ZN10QTransform9setMatrixEddddddddd@Qt_6 6.12.0
  _ZN10QTransform9translateEdd@Qt_6 6.12.0
+ _ZN10QTransformdVEd@Qt_6 6.12.0
  _ZN10QTransformmLERKS_@Qt_6 6.12.0
+ _ZN10QTransformmLEd@Qt_6 6.12.0
  _ZN10QUndoGroup11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
  _ZN10QUndoGroup11qt_metacastEPKc@Qt_6 6.12.0
  _ZN10QUndoGroup11removeStackEP10QUndoStack@Qt_6 6.12.0
@@ -605,13 +582,11 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN11QColorSpaceC2ERKS_@Qt_6 6.12.0
  _ZN11QColorSpaceD1Ev@Qt_6 6.12.0
  _ZN11QColorSpaceD2Ev@Qt_6 6.12.0
- _ZN11QEGLPbufferC1EPvRK14QSurfaceFormatP17QOffscreenSurface6QFlagsIN19QEGLPlatformContext4FlagEE@Qt_6_PRIVATE_API 6.12.0
- _ZN11QEGLPbufferC2EPvRK14QSurfaceFormatP17QOffscreenSurface6QFlagsIN19QEGLPlatformContext4FlagEE@Qt_6_PRIVATE_API 6.12.0
- _ZN11QEGLPbufferD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN11QEGLPbufferD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN11QEGLPbufferD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN11QEdidParser15parseEdidStringEPKh@Qt_6_PRIVATE_API 6.12.0
- _ZN11QEdidParser5parseERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
+ _ZN11QDataStream10setVersionEi@Qt_6 6.12.0
+ _ZN11QDataStreamlsEh@Qt_6 6.12.0
+ _ZN11QDataStreamlsEt@Qt_6 6.12.0
+ _ZN11QDataStreamrsERh@Qt_6 6.12.0
+ _ZN11QDataStreamrsERt@Qt_6 6.12.0
  _ZN11QEnterEventC1ERK7QPointFS2_S2_PK15QPointingDevice@Qt_6 6.12.0
  _ZN11QEnterEventC1ERKS_@Qt_6 6.12.0
  _ZN11QEnterEventC2ERK7QPointFS2_S2_PK15QPointingDevice@Qt_6 6.12.0
@@ -1045,6 +1020,15 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN11QTextOptionD1Ev@Qt_6 6.12.0
  _ZN11QTextOptionD2Ev@Qt_6 6.12.0
  _ZN11QTextOptionaSERKS_@Qt_6 6.12.0
+ _ZN11QThreadPool5startIZ11handleSpansI15BlendSrcGenericEviPK11QT_FT_Span_PK9QSpanDataRK8OperatorEUlvE0_Lb1EEEvOT_i@Qt_6_PRIVATE_API 6.12.0
+ _ZN11QThreadPool5startIZ11handleSpansI20BlendSrcGenericRGB64EviPK11QT_FT_Span_PK9QSpanDataRK8OperatorEUlvE0_Lb1EEEvOT_i@Qt_6_PRIVATE_API 6.12.0
+ _ZN11QThreadPool5startIZ11handleSpansI20BlendSrcGenericRGBFPEviPK11QT_FT_Span_PK9QSpanDataRK8OperatorEUlvE0_Lb1EEEvOT_i@Qt_6_PRIVATE_API 6.12.0
+ _ZN11QThreadPool5startIZN11QImageScale27multithread_pixels_functionIZ33qt_qimageScaleAARGBA_down_xy_sse4ILb0EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEvOS8_i@Qt_6 6.12.0
+ _ZN11QThreadPool5startIZN11QImageScale27multithread_pixels_functionIZ33qt_qimageScaleAARGBA_down_xy_sse4ILb1EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEvOS8_i@Qt_6 6.12.0
+ _ZN11QThreadPool5startIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_down_x_up_y_sse4ILb0EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEvOS8_i@Qt_6 6.12.0
+ _ZN11QThreadPool5startIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_down_x_up_y_sse4ILb1EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEvOS8_i@Qt_6 6.12.0
+ _ZN11QThreadPool5startIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_up_x_down_y_sse4ILb0EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEvOS8_i@Qt_6 6.12.0
+ _ZN11QThreadPool5startIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_up_x_down_y_sse4ILb1EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEvOS8_i@Qt_6 6.12.0
  _ZN11QTouchEventC1EN6QEvent4TypeEPK15QPointingDevice6QFlagsIN2Qt16KeyboardModifierEERK5QListI11QEventPointE@Qt_6 6.12.0
  _ZN11QTouchEventC1EN6QEvent4TypeEPK15QPointingDevice6QFlagsIN2Qt16KeyboardModifierEES5_IN11QEventPoint5StateEERK5QListIS9_E@Qt_6 6.12.0
  _ZN11QTouchEventC1ERKS_@Qt_6 6.12.0
@@ -1562,24 +1546,18 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN13QIntValidatorD2Ev@Qt_6 6.12.0
  _ZN13QLayoutPolicy14setControlTypeENS_11ControlTypeE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QLayoutPolicy16staticMetaObjectE@Qt_6_PRIVATE_API 6.12.0
- _ZN13QMetaSequence12MetaSequenceI5QListI10QSpiActionEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI13QDBusMenuItemEE5valueE@Qt_6_PRIVATE_API 6.12.0
- _ZN13QMetaSequence12MetaSequenceI5QListI13QSpiTextRangeEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI14QDBusMenuEventEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI17QDBusMenuItemKeysEE5valueE@Qt_6_PRIVATE_API 6.12.0
- _ZN13QMetaSequence12MetaSequenceI5QListI17QSpiEventListenerEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI19QDBusMenuLayoutItemEE5valueE@Qt_6_PRIVATE_API 6.12.0
- _ZN13QMetaSequence12MetaSequenceI5QListI19QSpiObjectReferenceEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI19QXdgDBusImageStructEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI23QDBusUnixFileDescriptorEE5valueE@Qt_6 6.12.0
- _ZN13QMetaSequence12MetaSequenceI5QListI23QSpiAccessibleCacheItemEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI4QUrlEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI5QSizeEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI6QPointEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListIN2Qt3KeyEEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListIS1_I7QStringEEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListISt4pairI7QString9QFileInfoEEE5valueE@Qt_6 6.12.0
- _ZN13QMetaSequence12MetaSequenceI5QListISt4pairIjS1_I19QSpiObjectReferenceEEEE5valueE@Qt_6_PRIVATE_API 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListIiEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListIjEE5valueE@Qt_6 6.12.0
  _ZN13QOpenGLConfig11gpuFeaturesERKNS_3GpuERK13QJsonDocument@Qt_6_PRIVATE_API 6.12.0
@@ -2438,32 +2416,12 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN16QFontEngineMultiD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QFontEngineMultiD2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QMetaAssociation15MetaAssociationI4QMapI7QStringS1_IS2_8QVariantEEE5valueE@Qt_6 6.12.0
- _ZN16QMetaAssociation15MetaAssociationI4QMapI7QStringS2_EE5valueE@Qt_6 6.12.0
- _ZN16QMetaAssociation15MetaAssociationI5QHashI7QStringS2_EE5valueE@Qt_6 6.12.0
- _ZN16QNativeInterface11QEGLContext10fromNativeEPvS1_P14QOpenGLContext@Qt_6 6.12.0
- _ZN16QNativeInterface11QEGLContextD0Ev@Qt_6 6.12.0
- _ZN16QNativeInterface11QEGLContextD1Ev@Qt_6 6.12.0
- _ZN16QNativeInterface11QEGLContextD2Ev@Qt_6 6.12.0
- _ZN16QNativeInterface11QGLXContext10fromNativeEP15__GLXcontextRecP14QOpenGLContext@Qt_6 6.12.0
- _ZN16QNativeInterface11QGLXContext10fromNativeEP15__GLXcontextRecPvP14QOpenGLContext@Qt_6 6.12.0
- _ZN16QNativeInterface11QGLXContextD0Ev@Qt_6 6.12.0
- _ZN16QNativeInterface11QGLXContextD1Ev@Qt_6 6.12.0
- _ZN16QNativeInterface11QGLXContextD2Ev@Qt_6 6.12.0
  _ZN16QNativeInterface14QWaylandScreenD0Ev@Qt_6 6.12.0
  _ZN16QNativeInterface14QWaylandScreenD1Ev@Qt_6 6.12.0
  _ZN16QNativeInterface14QWaylandScreenD2Ev@Qt_6 6.12.0
- _ZN16QNativeInterface15QX11ApplicationD0Ev@Qt_6 6.12.0
- _ZN16QNativeInterface15QX11ApplicationD1Ev@Qt_6 6.12.0
- _ZN16QNativeInterface15QX11ApplicationD2Ev@Qt_6 6.12.0
  _ZN16QNativeInterface19QWaylandApplicationD0Ev@Qt_6 6.12.0
  _ZN16QNativeInterface19QWaylandApplicationD1Ev@Qt_6 6.12.0
  _ZN16QNativeInterface19QWaylandApplicationD2Ev@Qt_6 6.12.0
- _ZN16QNativeInterface7Private10QXcbScreenD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private10QXcbScreenD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private10QXcbScreenD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private10QXcbWindowD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private10QXcbWindowD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private10QXcbWindowD2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private14QWaylandWindow11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private14QWaylandWindow11qt_metacastEPKc@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private14QWaylandWindow14surfaceCreatedEv@Qt_6_PRIVATE_API 6.12.0
@@ -2475,16 +2433,100 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN16QNativeInterface7Private14QWaylandWindowD0Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private14QWaylandWindowD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private14QWaylandWindowD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private15QEGLIntegrationD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private15QEGLIntegrationD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private15QEGLIntegrationD2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private15QEvdevKeyMapperD0Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private15QEvdevKeyMapperD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN16QNativeInterface7Private15QEvdevKeyMapperD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private15QGLXIntegrationD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private15QGLXIntegrationD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN16QNativeInterface7Private15QGLXIntegrationD2Ev@Qt_6_PRIVATE_API 6.12.0
+ _ZN16QOpenGLFunctions10glCullFaceEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions10glGetErrorEv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions10glViewportEiiii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glColorMaskEhhhh@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glDepthFuncEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glDepthMaskEh@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glFrontFaceEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glGetStringEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glLineWidthEf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glUniform1fEif@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions11glUniform1iEii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glBindBufferEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glBlendColorEffff@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glBufferDataEjlPKvj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glClearColorEffff@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glDrawArraysEjii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glGenBuffersEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glReadPixelsEiiiijjPv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glTexImage2DEjiiiiijjPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform1fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform1ivEiiPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform2fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform2ivEiiPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform3fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform3ivEiiPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform4fvEiiPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUniform4ivEiiPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions12glUseProgramEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glBindTextureEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glClearDepthfEf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glDepthRangefEff@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGenTexturesEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGetBooleanvEjPh@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGetIntegervEjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glGetShaderivEjjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glLinkProgramEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glPixelStoreiEji@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions13glStencilMaskEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glAttachShaderEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glClearStencilEi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glCreateShaderEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glDeleteShaderEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glDrawElementsEjijPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glGetProgramivEjjPi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions14glShaderSourceEjiPPKcPKi@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glActiveTextureEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glBufferSubDataEjllPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glCompileShaderEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glCreateProgramEv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glDeleteBuffersEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glDeleteProgramEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glPolygonOffsetEff@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glTexParameteriEjji@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions15glTexSubImage2DEjiiiiijjPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions16glDeleteTexturesEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions16glGenerateMipmapEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glBindFramebufferEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions17glGenFramebuffersEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glBindRenderbufferEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glGenRenderbuffersEiPj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glGetShaderInfoLogEjiPiPc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glUniformMatrix2fvEiihPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glUniformMatrix3fvEiihPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions18glUniformMatrix4fvEiihPKf@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glBlendFuncSeparateEjjjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glCopyTexSubImage2DEjiiiiiii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glGetProgramInfoLogEjiPiPc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions19glStencilOpSeparateEjjjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions20glBindAttribLocationEjjPKc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions20glDeleteFramebuffersEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions20glGetUniformLocationEjPKc@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glDeleteRenderbuffersEiPKj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glRenderbufferStorageEjjii@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glStencilFuncSeparateEjjij@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glStencilMaskSeparateEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions21glVertexAttribPointerEjijhiPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions22glCompressedTexImage2DEjijiiiiPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions22glFramebufferTexture2DEjjjji@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions23glBlendEquationSeparateEjj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions24glCheckFramebufferStatusEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions25glCompressedTexSubImage2DEjiiiiijiPKv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions25glEnableVertexAttribArrayEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions25glFramebufferRenderbufferEjjjj@Qt_6 6.12.0
  _ZN16QOpenGLFunctions25initializeOpenGLFunctionsEv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions26glDisableVertexAttribArrayEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions7glClearEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions7glFlushEv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions8glEnableEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions8glFinishEv@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions9glDisableEj@Qt_6 6.12.0
+ _ZN16QOpenGLFunctions9glScissorEiiii@Qt_6 6.12.0
  _ZN16QOpenGLFunctionsC1EP14QOpenGLContext@Qt_6 6.12.0
  _ZN16QOpenGLFunctionsC1Ev@Qt_6 6.12.0
  _ZN16QOpenGLFunctionsC2EP14QOpenGLContext@Qt_6 6.12.0
@@ -2627,12 +2669,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN17QContextMenuEventD0Ev@Qt_6 6.12.0
  _ZN17QContextMenuEventD1Ev@Qt_6 6.12.0
  _ZN17QContextMenuEventD2Ev@Qt_6 6.12.0
- _ZN17QEglConfigChooser12chooseConfigEv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglConfigChooserC1EPv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglConfigChooserC2EPv@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglConfigChooserD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglConfigChooserD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN17QEglConfigChooserD2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN17QFileInfoGatherer10driveAddedEv@Qt_6_PRIVATE_API 6.12.0
  _ZN17QFileInfoGatherer10removePathERK7QString@Qt_6_PRIVATE_API 6.12.0
  _ZN17QFileInfoGatherer10updateFileERK7QString@Qt_6_PRIVATE_API 6.12.0
@@ -2759,6 +2795,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN17QOpenGLExtensions11flushSharedEv@Qt_6_PRIVATE_API 6.12.0
  _ZN17QOpenGLExtensions16openGLExtensionsEv@Qt_6_PRIVATE_API 6.12.0
  _ZN17QOpenGLExtensions18discardFramebufferEjiPKj@Qt_6_PRIVATE_API 6.12.0
+ _ZN17QOpenGLExtensions18glGetBufferSubDataEjllPv@Qt_6_PRIVATE_API 6.12.0
  _ZN17QOpenGLExtensionsC1EP14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
  _ZN17QOpenGLExtensionsC1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN17QOpenGLExtensionsC2EP14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
@@ -3193,24 +3230,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN19QColorDialogOptionsC2EP26QColorDialogOptionsPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZN19QColorDialogOptionsD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN19QColorDialogOptionsD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext10initializeEv@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext11doneCurrentEv@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext11makeCurrentEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext11runGLChecksEv@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext11swapBuffersEP16QPlatformSurface@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext12hasExtensionEPKc@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext14getProcAddressEPKc@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext18checkGraphicsResetEv@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext18updateFormatFromGLEv@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext22buildContextAttributesERK14QSurfaceFormat@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext31createTemporaryOffscreenSurfaceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext32destroyTemporaryOffscreenSurfaceEPv@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContext5adoptEPvS0_P22QPlatformOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContextC1ERK14QSurfaceFormatP22QPlatformOpenGLContextPvPS5_6QFlagsINS_4FlagEE@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContextC2ERK14QSurfaceFormatP22QPlatformOpenGLContextPvPS5_6QFlagsINS_4FlagEE@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContextD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContextD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN19QEGLPlatformContextD2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN19QFontconfigDatabase10fontEngineERK10QByteArraydN5QFont17HintingPreferenceE@Qt_6_PRIVATE_API 6.12.0
  _ZN19QFontconfigDatabase10fontEngineERK8QFontDefPv@Qt_6_PRIVATE_API 6.12.0
  _ZN19QFontconfigDatabase10invalidateEv@Qt_6_PRIVATE_API 6.12.0
@@ -3415,20 +3434,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN20QRhiGraphicsPipelineC2EP18QRhiImplementation@Qt_6_PRIVATE_API 6.12.0
  _ZN20QRhiVulkanInitParams27preferredInstanceExtensionsEv@Qt_6_PRIVATE_API 6.12.0
  _ZN20QRhiVulkanInitParams36preferredExtensionsForImportedDeviceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge11qt_metacastEPKc@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge12namesForRoleEN11QAccessible4RoleE@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge12updateStatusEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge14enabledChangedEb@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge16staticMetaObjectE@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge25notifyAccessibilityUpdateEP16QAccessibleEvent@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge26initializeConstantMappingsEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridge8instanceEv@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridgeC1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridgeC2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridgeD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridgeD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN20QSpiAccessibleBridgeD2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN20QTextDocumentPrivate10clearFrameEP10QTextFrame@Qt_6_PRIVATE_API 6.12.0
  _ZN20QTextDocumentPrivate10finishEditEv@Qt_6_PRIVATE_API 6.12.0
  _ZN20QTextDocumentPrivate11insertBlockE5QChariiiN16QTextUndoCommand9OperationE@Qt_6_PRIVATE_API 6.12.0
@@ -3508,9 +3513,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN20QVulkanWindowPrivateD0Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN20QVulkanWindowPrivateD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN20QVulkanWindowPrivateD2Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEGLStreamConvenience10initializeEPv@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEGLStreamConvenienceC1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN21QEGLStreamConvenienceC2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN21QFontEngineGlyphCacheD0Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN21QFontEngineGlyphCacheD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN21QFontEngineGlyphCacheD2Ev@Qt_6_PRIVATE_API 6.12.0
@@ -3525,6 +3527,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN21QGenericPluginFactory6createERK7QStringS2_@Qt_6 6.12.0
  _ZN21QGnomePortalInterface11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterface11qt_metacastEPKc@Qt_6_PRIVATE_API 6.12.0
+ _ZN21QGnomePortalInterface11s_interfaceE@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterface12updateMotionEN2Qt16MotionPreferenceE@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterface13motionChangedEN2Qt16MotionPreferenceE@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterface13querySettingsEv@Qt_6_PRIVATE_API 6.12.0
@@ -3535,6 +3538,8 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN21QGnomePortalInterface17updateColorSchemeEN2Qt11ColorSchemeE@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterface18colorSchemeChangedEN2Qt11ColorSchemeE@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterface18dbusSettingChangedEN13QDBusListener8ProviderENS0_7SettingERK8QVariant@Qt_6_PRIVATE_API 6.12.0
+ _ZN21QGnomePortalInterface6s_pathE@Qt_6_PRIVATE_API 6.12.0
+ _ZN21QGnomePortalInterface9s_serviceE@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterfaceC1EP7QObject@Qt_6_PRIVATE_API 6.12.0
  _ZN21QGnomePortalInterfaceC2EP7QObject@Qt_6_PRIVATE_API 6.12.0
  _ZN21QMessageDialogOptions10setOptionsE6QFlagsINS_6OptionEE@Qt_6_PRIVATE_API 6.12.0
@@ -3567,6 +3572,53 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN21QOpenGLContextPrivateD0Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN21QOpenGLContextPrivateD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN21QOpenGLContextPrivateD2Ev@Qt_6_PRIVATE_API 6.12.0
+ _ZN21QOpenGLExtraFunctions12glColorMaskiEjhhhh@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions12glGenQueriesEiPj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions12glReadBufferEj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions12glTexImage3DEjiiiiiijjPKv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions12glUniform1uiEij@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions13glDrawBuffersEiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions13glUniform2uivEiiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions13glUniform3uivEiiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions13glUniform4uivEiiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions13glUnmapBufferEj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions14glTexStorage2DEjijii@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions14glTexStorage3DEjijiii@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions15glDeleteQueriesEiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions15glGetIntegeri_vEjjPi@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions15glMemoryBarrierEj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions15glProgramBinaryEjjPKvi@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions15glTexSubImage3DEjiiiiiiijjPKv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions16glBindBufferBaseEjjj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions16glMapBufferRangeEjllj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glBindBufferRangeEjjjll@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glBindVertexArrayEj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glBlitFramebufferEiiiiiiiijj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glDispatchComputeEjjj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glGenVertexArraysEiPj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions17glPatchParameteriEji@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions18glBindImageTextureEjjihijj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions18glGetProgramBinaryEjiPiPjPv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions19glCopyTexSubImage3DEjiiiiiiii@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions19glGetQueryObjectuivEjjPj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions20glBlendFuncSeparateiEjjjjj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions20glDeleteVertexArraysEiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions20glDrawArraysIndirectEjPKv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions21glDrawArraysInstancedEjiii@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions21glVertexAttribDivisorEjj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions22glCompressedTexImage3DEjijiiiiiPKv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions22glDrawElementsIndirectEjjPKv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions22glVertexAttribIPointerEjijiPKv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions23glDrawElementsInstancedEjijPKvi@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions23glInvalidateFramebufferEjiPKj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions24glBlendEquationSeparateiEjjj@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions24glDrawElementsBaseVertexEjijPKvi@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions24glGetTexLevelParameterivEjijPi@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions25glCompressedTexSubImage3DEjiiiiiiijiPKv@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions25glFramebufferTextureLayerEjjjii@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions25glTexStorage2DMultisampleEjijiih@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions32glRenderbufferStorageMultisampleEjijii@Qt_6 6.12.0
+ _ZN21QOpenGLExtraFunctions33glDrawElementsInstancedBaseVertexEjijPKvii@Qt_6 6.12.0
  _ZN21QOpenGLExtraFunctionsC1EP14QOpenGLContext@Qt_6 6.12.0
  _ZN21QOpenGLExtraFunctionsC1Ev@Qt_6 6.12.0
  _ZN21QOpenGLExtraFunctionsC2EP14QOpenGLContext@Qt_6 6.12.0
@@ -4389,7 +4441,16 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN24QAccessibleTextInterfaceD1Ev@Qt_6 6.12.0
  _ZN24QAccessibleTextInterfaceD2Ev@Qt_6 6.12.0
  _ZN24QBlittablePlatformPixmap12setBlittableEP10QBlittable@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayEPK5QRecti@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayEPK6QPointi@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayEPK6QRectFi@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayEPK7QPointFi@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayERK11QVectorPath@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayERK12QPainterPath@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayERK6QRectF@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap17markRasterOverlayERK7QPointFRK9QTextItem@Qt_6_PRIVATE_API 6.12.0
  _ZN24QBlittablePlatformPixmap19setDevicePixelRatioEd@Qt_6_PRIVATE_API 6.12.0
+ _ZN24QBlittablePlatformPixmap19unmarkRasterOverlayERK6QRectF@Qt_6_PRIVATE_API 6.12.0
  _ZN24QBlittablePlatformPixmap4fillERK6QColor@Qt_6_PRIVATE_API 6.12.0
  _ZN24QBlittablePlatformPixmap6bufferEv@Qt_6_PRIVATE_API 6.12.0
  _ZN24QBlittablePlatformPixmap6resizeEii@Qt_6_PRIVATE_API 6.12.0
@@ -5206,6 +5267,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN6QImageD1Ev@Qt_6 6.12.0
  _ZN6QImageD2Ev@Qt_6 6.12.0
  _ZN6QImageaSERKS_@Qt_6 6.12.0
+ _ZN6QLineF9setLengthEd@Qt_6 6.12.0
  _ZN6QMovie10scaledSizeEv@Qt_6 6.12.0
  _ZN6QMovie11jumpToFrameEi@Qt_6 6.12.0
  _ZN6QMovie11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
@@ -5291,6 +5353,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN7QActionD0Ev@Qt_6 6.12.0
  _ZN7QActionD1Ev@Qt_6 6.12.0
  _ZN7QActionD2Ev@Qt_6 6.12.0
+ _ZN7QBezier12coefficientsEdRdS0_S0_S0_@Qt_6_PRIVATE_API 6.12.0
  _ZN7QBitmap10fromPixmapERK7QPixmap@Qt_6 6.12.0
  _ZN7QBitmap8fromDataERK5QSizePKhN6QImage6FormatE@Qt_6 6.12.0
  _ZN7QBitmap9fromImageEO6QImage6QFlagsIN2Qt19ImageConversionFlagEE@Qt_6 6.12.0
@@ -5730,26 +5793,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN8QSurfaceD0Ev@Qt_6 6.12.0
  _ZN8QSurfaceD1Ev@Qt_6 6.12.0
  _ZN8QSurfaceD2Ev@Qt_6 6.12.0
- _ZN8QX11Info10connectionEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info10setAppTimeEj@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info11appUserTimeEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info12getTimestampEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info13appRootWindowEi@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info13isPlatformX11Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info13nextStartupIdEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info14peekEventQueueEPFbP19xcb_generic_event_tPvES2_6QFlagsINS_10PeekOptionEEi@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info14removePeekerIdEi@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info14setAppUserTimeEj@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info16generatePeekerIdEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info16setNextStartupIdERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info27isCompositingManagerRunningEi@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info7appDpiXEi@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info7appDpiYEi@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info7appTimeEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info7displayEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11Info9appScreenEv@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11InfoC1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZN8QX11InfoC2Ev@Qt_6_PRIVATE_API 6.12.0
  _ZN9QFontInfoC1ERK5QFont@Qt_6 6.12.0
  _ZN9QFontInfoC1ERKS_@Qt_6 6.12.0
  _ZN9QFontInfoC2ERK5QFont@Qt_6 6.12.0
@@ -5842,6 +5885,15 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN9QPolygonFC1ERK8QPolygon@Qt_6 6.12.0
  _ZN9QPolygonFC2ERK6QRectF@Qt_6 6.12.0
  _ZN9QPolygonFC2ERK8QPolygon@Qt_6 6.12.0
+ _ZN9QRunnable6createIZ11handleSpansI15BlendSrcGenericEviPK11QT_FT_Span_PK9QSpanDataRK8OperatorEUlvE0_Lb1EEEPS_OT_@Qt_6_PRIVATE_API 6.12.0
+ _ZN9QRunnable6createIZ11handleSpansI20BlendSrcGenericRGB64EviPK11QT_FT_Span_PK9QSpanDataRK8OperatorEUlvE0_Lb1EEEPS_OT_@Qt_6_PRIVATE_API 6.12.0
+ _ZN9QRunnable6createIZ11handleSpansI20BlendSrcGenericRGBFPEviPK11QT_FT_Span_PK9QSpanDataRK8OperatorEUlvE0_Lb1EEEPS_OT_@Qt_6_PRIVATE_API 6.12.0
+ _ZN9QRunnable6createIZN11QImageScale27multithread_pixels_functionIZ33qt_qimageScaleAARGBA_down_xy_sse4ILb0EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEPS_OS8_@Qt_6 6.12.0
+ _ZN9QRunnable6createIZN11QImageScale27multithread_pixels_functionIZ33qt_qimageScaleAARGBA_down_xy_sse4ILb1EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEPS_OS8_@Qt_6 6.12.0
+ _ZN9QRunnable6createIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_down_x_up_y_sse4ILb0EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEPS_OS8_@Qt_6 6.12.0
+ _ZN9QRunnable6createIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_down_x_up_y_sse4ILb1EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEPS_OS8_@Qt_6 6.12.0
+ _ZN9QRunnable6createIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_up_x_down_y_sse4ILb0EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEPS_OS8_@Qt_6 6.12.0
+ _ZN9QRunnable6createIZN11QImageScale27multithread_pixels_functionIZ37qt_qimageScaleAARGBA_up_x_down_y_sse4ILb1EEvPNS1_15QImageScaleInfoEPjiiiiEUliiE_EEvS5_iRKT_EUlvE_Lb1EEEPS_OS8_@Qt_6 6.12.0
  _ZN9QShortcut10setContextEN2Qt15ShortcutContextE@Qt_6 6.12.0
  _ZN9QShortcut10setEnabledEb@Qt_6 6.12.0
  _ZN9QShortcut11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
@@ -5900,6 +5952,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZN9QtGuiTest27setEventPointGlobalPositionER11QEventPoint7QPointF@Qt_6 6.12.0
  _ZN9QtGuiTest29setEventPointEllipseDiametersER11QEventPoint6QSizeF@Qt_6 6.12.0
  _ZN9QtGuiTest31platformSupportsMultipleWindowsEv@Qt_6 6.12.0
+ _ZN9QtPrivate10getQObjectEPK14QObjectPrivate@Qt_6 6.12.0
  _ZN9QtPrivate22QPixelFormat_createYUVEN12QPixelFormat9YUVLayoutEhNS0_10AlphaUsageENS0_13AlphaPositionENS0_18AlphaPremultipliedENS0_18TypeInterpretationENS0_9ByteOrderE@Qt_6 6.12.0
  _ZNK10QBlittable12capabilitiesEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK10QBlittable4sizeEv@Qt_6_PRIVATE_API 6.12.0
@@ -6003,8 +6056,21 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK10QTextTable6rowEndERK11QTextCursor@Qt_6 6.12.0
  _ZNK10QTextTable7columnsEv@Qt_6 6.12.0
  _ZNK10QTextTable8rowStartERK11QTextCursor@Qt_6 6.12.0
+ _ZNK10QTransform10isIdentityEv@Qt_6 6.12.0
  _ZNK10QTransform10transposedEv@Qt_6 6.12.0
  _ZNK10QTransform12mapToPolygonERK5QRect@Qt_6 6.12.0
+ _ZNK10QTransform13isTranslatingEv@Qt_6 6.12.0
+ _ZNK10QTransform2dxEv@Qt_6 6.12.0
+ _ZNK10QTransform2dyEv@Qt_6 6.12.0
+ _ZNK10QTransform3m11Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m12Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m13Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m21Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m22Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m23Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m31Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m32Ev@Qt_6 6.12.0
+ _ZNK10QTransform3m33Ev@Qt_6 6.12.0
  _ZNK10QTransform3mapERK12QPainterPath@Qt_6 6.12.0
  _ZNK10QTransform3mapERK5QLine@Qt_6 6.12.0
  _ZNK10QTransform3mapERK6QLineF@Qt_6 6.12.0
@@ -6021,6 +6087,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK10QTransform7mapRectERK5QRect@Qt_6 6.12.0
  _ZNK10QTransform7mapRectERK6QRectF@Qt_6 6.12.0
  _ZNK10QTransform8invertedEPb@Qt_6 6.12.0
+ _ZNK10QTransform8isAffineEv@Qt_6 6.12.0
  _ZNK10QTransformcv8QVariantEv@Qt_6 6.12.0
  _ZNK10QTransformeqERKS_@Qt_6 6.12.0
  _ZNK10QTransformmlERKS_@Qt_6 6.12.0
@@ -6072,7 +6139,9 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK11QColorSpace7isValidEv@Qt_6 6.12.0
  _ZNK11QColorSpace9primariesEv@Qt_6 6.12.0
  _ZNK11QColorSpacecv8QVariantEv@Qt_6 6.12.0
- _ZNK11QEGLPbuffer7isValidEv@Qt_6_PRIVATE_API 6.12.0
+ _ZNK11QDataStream6deviceEv@Qt_6 6.12.0
+ _ZNK11QDataStream7versionEv@Qt_6 6.12.0
+ _ZNK11QDataStream9byteOrderEv@Qt_6 6.12.0
  _ZNK11QEnterEvent5cloneEv@Qt_6 6.12.0
  _ZNK11QEventPoint10isAcceptedEv@Qt_6 6.12.0
  _ZNK11QEventPoint12grabPositionEv@Qt_6 6.12.0
@@ -6162,6 +6231,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK11QIconLoader8loadIconERK7QString@Qt_6_PRIVATE_API 6.12.0
  _ZNK11QIconLoader9themeNameEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK11QInputEvent5cloneEv@Qt_6 6.12.0
+ _ZNK11QMetaObject10superClassEv@Qt_6 6.12.0
  _ZNK11QMouseEvent5cloneEv@Qt_6 6.12.0
  _ZNK11QMouseEvent5flagsEv@Qt_6 6.12.0
  _ZNK11QMouseEvent6sourceEv@Qt_6 6.12.0
@@ -6495,6 +6565,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK12QPaintDevice10redirectedEP6QPoint@Qt_6 6.12.0
  _ZNK12QPaintDevice11initPainterEP8QPainter@Qt_6 6.12.0
  _ZNK12QPaintDevice13sharedPainterEv@Qt_6 6.12.0
+ _ZNK12QPaintDevice14paintingActiveEv@Qt_6 6.12.0
  _ZNK12QPaintDevice16devicePixelRatioEv@Qt_6 6.12.0
  _ZNK12QPaintDevice17getDecodedMetricFENS_17PaintDeviceMetricES0_@Qt_6 6.12.0
  _ZNK12QPaintDevice6metricENS_17PaintDeviceMetricE@Qt_6 6.12.0
@@ -6840,6 +6911,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK14QSurfaceFormat15greenBufferSizeEv@Qt_6 6.12.0
  _ZNK14QSurfaceFormat17stencilBufferSizeEv@Qt_6 6.12.0
  _ZNK14QSurfaceFormat6equalsERKS_@Qt_6 6.12.0
+ _ZNK14QSurfaceFormat6stereoEv@Qt_6 6.12.0
  _ZNK14QSurfaceFormat7optionsEv@Qt_6 6.12.0
  _ZNK14QSurfaceFormat7profileEv@Qt_6 6.12.0
  _ZNK14QSurfaceFormat7samplesEv@Qt_6 6.12.0
@@ -7114,7 +7186,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK17QAccessiblePlugin10metaObjectEv@Qt_6 6.12.0
  _ZNK17QChildWindowEvent5cloneEv@Qt_6 6.12.0
  _ZNK17QContextMenuEvent5cloneEv@Qt_6 6.12.0
- _ZNK17QEglConfigChooser12filterConfigEPv@Qt_6_PRIVATE_API 6.12.0
  _ZNK17QFileInfoGatherer10isWatchingEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK17QFileInfoGatherer10metaObjectEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK17QFileInfoGatherer12iconProviderEv@Qt_6_PRIVATE_API 6.12.0
@@ -7325,10 +7396,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK19QColorDialogOptions11windowTitleEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK19QColorDialogOptions5cloneEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK19QColorDialogOptions7optionsEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK19QEGLPlatformContext10eglContextEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK19QEGLPlatformContext10eglDisplayEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK19QEGLPlatformContext6formatEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK19QEGLPlatformContext9eglConfigEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK19QFontconfigDatabase11defaultFontEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK19QFontconfigDatabase15setupFontEngineEP13QFontEngineFTRK8QFontDef@Qt_6_PRIVATE_API 6.12.0
  _ZNK19QFontconfigDatabase18fallbacksForFamilyERK7QStringN5QFont5StyleENS3_9StyleHintEN20QFontDatabasePrivate14ExtendedScriptE@Qt_6_PRIVATE_API 6.12.0
@@ -7410,8 +7477,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK20QPlatformTextureList8isLockedEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QPlatformThemePlugin10metaObjectEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QRhiGraphicsPipeline12resourceTypeEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QSpiAccessibleBridge10metaObjectEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK20QSpiAccessibleBridge14dBusConnectionEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QTextDocumentPrivate14objectForIndexEi@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QTextDocumentPrivate15objectForFormatERK11QTextFormat@Qt_6_PRIVATE_API 6.12.0
  _ZNK20QTextDocumentPrivate15objectForFormatEi@Qt_6_PRIVATE_API 6.12.0
@@ -7820,6 +7885,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK6QColor7getRgbFEPfS0_S0_S0_@Qt_6 6.12.0
  _ZNK6QColor7hslHueFEv@Qt_6 6.12.0
  _ZNK6QColor7hsvHueFEv@Qt_6 6.12.0
+ _ZNK6QColor7isValidEv@Qt_6 6.12.0
  _ZNK6QColor7lighterEi@Qt_6 6.12.0
  _ZNK6QColor7magentaEv@Qt_6 6.12.0
  _ZNK6QColor7yellowFEv@Qt_6 6.12.0
@@ -8303,22 +8369,75 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNKR6QImage16colorTransformedERK15QColorTransform@Qt_6 6.12.0
  _ZNKR6QImage16colorTransformedERK15QColorTransformNS_6FormatE6QFlagsIN2Qt19ImageConversionFlagEE@Qt_6 6.12.0
  _ZNKR6QImage21convertedToColorSpaceERK11QColorSpaceNS_6FormatE6QFlagsIN2Qt19ImageConversionFlagEE@Qt_6 6.12.0
+ _ZNKSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE14_M_lower_boundEPKSt13_Rb_tree_nodeIS4_EPKSt18_Rb_tree_node_baseRS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNKSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE4findERS2_@Qt_6_PRIVATE_API 6.12.0
+ _ZNKSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE14_M_lower_boundEPKSt13_Rb_tree_nodeIS5_EPKSt18_Rb_tree_node_baseRS2_@Qt_6_PRIVATE_API 6.12.0
+ _ZNKSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE4findERS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNO6QImage16colorTransformedERK15QColorTransform@Qt_6 6.12.0
  _ZNO6QImage16colorTransformedERK15QColorTransformNS_6FormatE6QFlagsIN2Qt19ImageConversionFlagEE@Qt_6 6.12.0
  _ZNO6QImage21convertedToColorSpaceERK11QColorSpaceNS_6FormatE6QFlagsIN2Qt19ImageConversionFlagEE@Qt_6 6.12.0
+ _ZNSt3_V28__rotateIPN22QPointingDevicePrivate14EventPointDataEEET_S4_S4_S4_St26random_access_iterator_tag@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt6vectorISt4pairIPN23QFileSystemModelPrivate15QFileSystemNodeEiESaIS4_EE12emplace_backIJS3_iEEERS4_DpOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt6vectorISt4pairIPN23QFileSystemModelPrivate15QFileSystemNodeEiESaIS4_EE17_M_realloc_insertIJS3_iEEEvN9__gnu_cxx17__normal_iteratorIPS4_S6_EEDpOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt6vectorISt4pairIPN23QFileSystemModelPrivate15QFileSystemNodeEiESaIS4_EE7reserveEm@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt7__cxx1110_List_baseIN11QFontEngine15GlyphCacheEntryESaIS2_EE8_M_clearEv@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE10_M_insert_IRKS4_NSA_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS4_EPSt18_Rb_tree_node_baseSI_OT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE10_M_insert_IS4_NSA_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS4_EPSt18_Rb_tree_node_baseSG_OT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE12_M_erase_auxESt23_Rb_tree_const_iteratorIS4_E@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE12_M_erase_auxESt23_Rb_tree_const_iteratorIS4_ESC_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE14_M_lower_boundEPSt13_Rb_tree_nodeIS4_EPSt18_Rb_tree_node_baseRS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE16_M_insert_uniqueIS4_EES1_ISt17_Rb_tree_iteratorIS4_EbEOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE17_M_insert_unique_IRKS4_NSA_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS4_ESt23_Rb_tree_const_iteratorIS4_EOT_RT0_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE24_M_get_insert_unique_posERS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS4_ERS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE4findERS2_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE7_M_copyILb0ENSA_11_Alloc_nodeEEEPSt13_Rb_tree_nodeIS4_ESF_PSt18_Rb_tree_node_baseRT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_11QShaderCodeESt10_Select1stIS4_ESt4lessIS0_ESaIS4_EE8_M_eraseEPSt13_Rb_tree_nodeIS4_E@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE10_M_insert_IRKS5_NSB_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS5_EPSt18_Rb_tree_node_baseSJ_OT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE10_M_insert_IS5_NSB_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS5_EPSt18_Rb_tree_node_baseSH_OT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE12_M_erase_auxESt23_Rb_tree_const_iteratorIS5_E@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE12_M_erase_auxESt23_Rb_tree_const_iteratorIS5_ESD_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE14_M_insert_nodeEPSt18_Rb_tree_node_baseSD_PSt13_Rb_tree_nodeIS5_E@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE14_M_lower_boundEPSt13_Rb_tree_nodeIS5_EPSt18_Rb_tree_node_baseRS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE16_M_insert_uniqueIS5_EES1_ISt17_Rb_tree_iteratorIS5_EbEOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE17_M_insert_unique_IRKS5_NSB_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS5_ESt23_Rb_tree_const_iteratorIS5_EOT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE22_M_emplace_hint_uniqueIJRKSt21piecewise_construct_tSt5tupleIJRS2_EESG_IJRKS4_EEEEESt17_Rb_tree_iteratorIS5_ESt23_Rb_tree_const_iteratorIS5_EDpOT_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE24_M_get_insert_unique_posERS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS5_ERS2_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE4findERS2_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE7_M_copyILb0ENSB_11_Alloc_nodeEEEPSt13_Rb_tree_nodeIS5_ESG_PSt18_Rb_tree_node_baseRT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeI10QShaderKeySt4pairIKS0_N7QShader16NativeShaderInfoEESt10_Select1stIS5_ESt4lessIS0_ESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE10_M_insert_IRKS5_NSB_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS5_EPSt18_Rb_tree_node_baseSJ_OT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE10_M_insert_IS5_NSB_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS5_EPSt18_Rb_tree_node_baseSH_OT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE12_M_erase_auxESt23_Rb_tree_const_iteratorIS5_E@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE12_M_erase_auxESt23_Rb_tree_const_iteratorIS5_ESD_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE14_M_insert_nodeEPSt18_Rb_tree_node_baseSD_PSt13_Rb_tree_nodeIS5_E@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE14_M_lower_boundEPSt13_Rb_tree_nodeIS5_EPSt18_Rb_tree_node_baseRS3_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE15_M_insert_equalIS5_EESt17_Rb_tree_iteratorIS5_EOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE15_M_insert_lowerIRKS5_EESt17_Rb_tree_iteratorIS5_EPSt18_Rb_tree_node_baseOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE15_M_insert_lowerIS5_EESt17_Rb_tree_iteratorIS5_EPSt18_Rb_tree_node_baseOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE16_M_insert_equal_IRKS5_NSB_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS5_ESt23_Rb_tree_const_iteratorIS5_EOT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE16_M_insert_equal_IS5_NSB_11_Alloc_nodeEEESt17_Rb_tree_iteratorIS5_ESt23_Rb_tree_const_iteratorIS5_EOT_RT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE20_M_insert_lower_nodeEPSt18_Rb_tree_node_basePSt13_Rb_tree_nodeIS5_E@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE21_M_emplace_hint_equalIJRS3_RKS4_EEESt17_Rb_tree_iteratorIS5_ESt23_Rb_tree_const_iteratorIS5_EDpOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE21_M_insert_equal_lowerIRKS5_EESt17_Rb_tree_iteratorIS5_EOT_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE21_M_insert_equal_lowerIS5_EESt17_Rb_tree_iteratorIS5_EOT_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE23_M_get_insert_equal_posERS3_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE26_M_insert_equal_lower_nodeEPSt13_Rb_tree_nodeIS5_E@Qt_6_PRIVATE_API 6.12.0
  _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE28_M_get_insert_hint_equal_posESt23_Rb_tree_const_iteratorIS5_ERS3_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE7_M_copyILb0ENSB_11_Alloc_nodeEEEPSt13_Rb_tree_nodeIS5_ESG_PSt18_Rb_tree_node_baseRT0_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt8_Rb_treeIN10QFontCache3KeyESt4pairIKS1_NS0_6EngineEESt10_Select1stIS5_ESt4lessIS1_ESaIS5_EE8_M_eraseEPSt13_Rb_tree_nodeIS5_E@Qt_6_PRIVATE_API 6.12.0
+ _ZSt11swap_rangesIPN22QPointingDevicePrivate14EventPointDataES2_ET0_T_S4_S3_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyIP18QMutableTouchEventS1_ET0_T_S3_S2_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyIPK15QRhiShaderStagePS0_ET0_T_S5_S4_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyIPK19QRhiColorAttachmentPS0_ET0_T_S5_S4_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyIPK22QRhiTextureUploadEntryPS0_ET0_T_S5_S4_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyIPK22QRhiVertexInputBindingPS0_ET0_T_S5_S4_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyIPK24QRhiVertexInputAttributePS0_ET0_T_S5_S4_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyIPKN20QRhiGraphicsPipeline11TargetBlendEPS1_ET0_T_S6_S5_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyISt13move_iteratorIPN22QPointingDevicePrivate14EventPointDataEES3_ET0_T_S6_S5_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyISt13move_iteratorIPSt10unique_ptrI13QPainterStateSt14default_deleteIS2_EEES6_ET0_T_S9_S8_@Qt_6_PRIVATE_API 6.12.0
+ _ZSt16__do_uninit_copyISt13move_iteratorIPSt8functionIFvP4QRhiEEES6_ET0_T_S9_S8_@Qt_6_PRIVATE_API 6.12.0
  _ZTI10QBasicDrag@Qt_6_PRIVATE_API 6.12.0
  _ZTI10QBlittable@Qt_6_PRIVATE_API 6.12.0
  _ZTI10QClipboard@Qt_6 6.12.0
@@ -8338,7 +8457,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTI10QUndoStack@Qt_6 6.12.0
  _ZTI10QValidator@Qt_6 6.12.0
  _ZTI11QCloseEvent@Qt_6 6.12.0
- _ZTI11QEGLPbuffer@Qt_6_PRIVATE_API 6.12.0
  _ZTI11QEnterEvent@Qt_6 6.12.0
  _ZTI11QFocusEvent@Qt_6 6.12.0
  _ZTI11QFontEngine@Qt_6_PRIVATE_API 6.12.0
@@ -8424,7 +8542,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTI17QAccessiblePlugin@Qt_6 6.12.0
  _ZTI17QChildWindowEvent@Qt_6 6.12.0
  _ZTI17QContextMenuEvent@Qt_6 6.12.0
- _ZTI17QEglConfigChooser@Qt_6_PRIVATE_API 6.12.0
  _ZTI17QFileInfoGatherer@Qt_6_PRIVATE_API 6.12.0
  _ZTI17QGenericUnixTheme@Qt_6_PRIVATE_API 6.12.0
  _ZTI17QIconEnginePlugin@Qt_6 6.12.0
@@ -8454,7 +8571,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTI19QAccessibilityHints@Qt_6 6.12.0
  _ZTI19QActionGroupPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTI19QBlitterPaintEngine@Qt_6_PRIVATE_API 6.12.0
- _ZTI19QEGLPlatformContext@Qt_6_PRIVATE_API 6.12.0
  _ZTI19QFontconfigDatabase@Qt_6_PRIVATE_API 6.12.0
  _ZTI19QInputDeviceManager@Qt_6_PRIVATE_API 6.12.0
  _ZTI19QInputDevicePrivate@Qt_6_PRIVATE_API 6.12.0
@@ -8472,7 +8588,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTI20QPlatformTextureList@Qt_6_PRIVATE_API 6.12.0
  _ZTI20QPlatformThemePlugin@Qt_6_PRIVATE_API 6.12.0
  _ZTI20QRhiGraphicsPipeline@Qt_6_PRIVATE_API 6.12.0
- _ZTI20QSpiAccessibleBridge@Qt_6_PRIVATE_API 6.12.0
  _ZTI20QTextDocumentPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTI20QTextFrameLayoutData@Qt_6 6.12.0
  _ZTI20QTextObjectInterface@Qt_6 6.12.0
@@ -8582,17 +8697,10 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTI9QShortcut@Qt_6 6.12.0
  _ZTI9QTextList@Qt_6 6.12.0
  _ZTIN11QAccessible18ActivationObserverE@Qt_6 6.12.0
- _ZTIN16QNativeInterface11QEGLContextE@Qt_6 6.12.0
- _ZTIN16QNativeInterface11QGLXContextE@Qt_6 6.12.0
  _ZTIN16QNativeInterface14QWaylandScreenE@Qt_6 6.12.0
- _ZTIN16QNativeInterface15QX11ApplicationE@Qt_6 6.12.0
  _ZTIN16QNativeInterface19QWaylandApplicationE@Qt_6 6.12.0
- _ZTIN16QNativeInterface7Private10QXcbScreenE@Qt_6_PRIVATE_API 6.12.0
- _ZTIN16QNativeInterface7Private10QXcbWindowE@Qt_6_PRIVATE_API 6.12.0
  _ZTIN16QNativeInterface7Private14QWaylandWindowE@Qt_6_PRIVATE_API 6.12.0
- _ZTIN16QNativeInterface7Private15QEGLIntegrationE@Qt_6_PRIVATE_API 6.12.0
  _ZTIN16QNativeInterface7Private15QEvdevKeyMapperE@Qt_6_PRIVATE_API 6.12.0
- _ZTIN16QNativeInterface7Private15QGLXIntegrationE@Qt_6_PRIVATE_API 6.12.0
  _ZTIN29QWindowSystemInterfacePrivate10CloseEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTIN29QWindowSystemInterfacePrivate10EnterEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTIN29QWindowSystemInterfacePrivate10InputEventE@Qt_6_PRIVATE_API 6.12.0
@@ -8629,51 +8737,34 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTIN4QCss13StyleSelectorE@Qt_6 6.12.0
  _ZTIN5QTest19QTouchEventSequenceE@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS5_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTIZN9QMetaType17registerConverterI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTIZN9QMetaType17registerConverterI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTIZN9QMetaType17registerConverterI5QListI10QSpiActionE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
- _ZTIZN9QMetaType17registerConverterI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
- _ZTIZN9QMetaType17registerConverterI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
- _ZTIZN9QMetaType17registerConverterI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTIZN9QMetaType17registerConverterI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI5QSizeE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI6QPointE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS6_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTIZN9QMetaType17registerConverterI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS6_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS2_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListIjE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS2_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterISt4pairI7QString9QFileInfoEN17QtMetaTypePrivate25QPairVariantInterfaceImplENS5_35QPairVariantInterfaceConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTIZN9QMetaType17registerConverterISt4pairIj5QListI19QSpiObjectReferenceEEN17QtMetaTypePrivate25QPairVariantInterfaceImplENS6_35QPairVariantInterfaceConvertFunctorIS5_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS5_EEEEbT1_EUlPvSD_E_@Qt_6 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI5QListI10QSpiActionE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI5QSizeE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI6QPointE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS6_EEEEbT1_EUlPvSE_E_@Qt_6 6.12.0
- _ZTIZN9QMetaType19registerMutableViewI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS6_EEEEbT1_EUlPvSE_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS2_EEEEbT1_EUlPvSA_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListIjE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS2_EEEEbT1_EUlPvSA_E_@Qt_6 6.12.0
  _ZTS10QBasicDrag@Qt_6_PRIVATE_API 6.12.0
@@ -8695,7 +8786,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTS10QUndoStack@Qt_6 6.12.0
  _ZTS10QValidator@Qt_6 6.12.0
  _ZTS11QCloseEvent@Qt_6 6.12.0
- _ZTS11QEGLPbuffer@Qt_6_PRIVATE_API 6.12.0
  _ZTS11QEnterEvent@Qt_6 6.12.0
  _ZTS11QFocusEvent@Qt_6 6.12.0
  _ZTS11QFontEngine@Qt_6_PRIVATE_API 6.12.0
@@ -8781,7 +8871,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTS17QAccessiblePlugin@Qt_6 6.12.0
  _ZTS17QChildWindowEvent@Qt_6 6.12.0
  _ZTS17QContextMenuEvent@Qt_6 6.12.0
- _ZTS17QEglConfigChooser@Qt_6_PRIVATE_API 6.12.0
  _ZTS17QFileInfoGatherer@Qt_6_PRIVATE_API 6.12.0
  _ZTS17QGenericUnixTheme@Qt_6_PRIVATE_API 6.12.0
  _ZTS17QIconEnginePlugin@Qt_6 6.12.0
@@ -8811,7 +8900,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTS19QAccessibilityHints@Qt_6 6.12.0
  _ZTS19QActionGroupPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTS19QBlitterPaintEngine@Qt_6_PRIVATE_API 6.12.0
- _ZTS19QEGLPlatformContext@Qt_6_PRIVATE_API 6.12.0
  _ZTS19QFontconfigDatabase@Qt_6_PRIVATE_API 6.12.0
  _ZTS19QInputDeviceManager@Qt_6_PRIVATE_API 6.12.0
  _ZTS19QInputDevicePrivate@Qt_6_PRIVATE_API 6.12.0
@@ -8829,7 +8917,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTS20QPlatformTextureList@Qt_6_PRIVATE_API 6.12.0
  _ZTS20QPlatformThemePlugin@Qt_6_PRIVATE_API 6.12.0
  _ZTS20QRhiGraphicsPipeline@Qt_6_PRIVATE_API 6.12.0
- _ZTS20QSpiAccessibleBridge@Qt_6_PRIVATE_API 6.12.0
  _ZTS20QTextDocumentPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTS20QTextFrameLayoutData@Qt_6 6.12.0
  _ZTS20QTextObjectInterface@Qt_6 6.12.0
@@ -8939,17 +9026,10 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTS9QShortcut@Qt_6 6.12.0
  _ZTS9QTextList@Qt_6 6.12.0
  _ZTSN11QAccessible18ActivationObserverE@Qt_6 6.12.0
- _ZTSN16QNativeInterface11QEGLContextE@Qt_6 6.12.0
- _ZTSN16QNativeInterface11QGLXContextE@Qt_6 6.12.0
  _ZTSN16QNativeInterface14QWaylandScreenE@Qt_6 6.12.0
- _ZTSN16QNativeInterface15QX11ApplicationE@Qt_6 6.12.0
  _ZTSN16QNativeInterface19QWaylandApplicationE@Qt_6 6.12.0
- _ZTSN16QNativeInterface7Private10QXcbScreenE@Qt_6_PRIVATE_API 6.12.0
- _ZTSN16QNativeInterface7Private10QXcbWindowE@Qt_6_PRIVATE_API 6.12.0
  _ZTSN16QNativeInterface7Private14QWaylandWindowE@Qt_6_PRIVATE_API 6.12.0
- _ZTSN16QNativeInterface7Private15QEGLIntegrationE@Qt_6_PRIVATE_API 6.12.0
  _ZTSN16QNativeInterface7Private15QEvdevKeyMapperE@Qt_6_PRIVATE_API 6.12.0
- _ZTSN16QNativeInterface7Private15QGLXIntegrationE@Qt_6_PRIVATE_API 6.12.0
  _ZTSN29QWindowSystemInterfacePrivate10CloseEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTSN29QWindowSystemInterfacePrivate10EnterEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTSN29QWindowSystemInterfacePrivate10InputEventE@Qt_6_PRIVATE_API 6.12.0
@@ -8986,51 +9066,34 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTSN4QCss13StyleSelectorE@Qt_6 6.12.0
  _ZTSN5QTest19QTouchEventSequenceE@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS5_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTSZN9QMetaType17registerConverterI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTSZN9QMetaType17registerConverterI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTSZN9QMetaType17registerConverterI5QListI10QSpiActionE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
- _ZTSZN9QMetaType17registerConverterI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
- _ZTSZN9QMetaType17registerConverterI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
- _ZTSZN9QMetaType17registerConverterI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTSZN9QMetaType17registerConverterI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI5QSizeE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI6QPointE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS6_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTSZN9QMetaType17registerConverterI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS6_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS2_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListIjE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS2_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterISt4pairI7QString9QFileInfoEN17QtMetaTypePrivate25QPairVariantInterfaceImplENS5_35QPairVariantInterfaceConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- _ZTSZN9QMetaType17registerConverterISt4pairIj5QListI19QSpiObjectReferenceEEN17QtMetaTypePrivate25QPairVariantInterfaceImplENS6_35QPairVariantInterfaceConvertFunctorIS5_EEEEbT1_EUlPKvPvE_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS5_EEEEbT1_EUlPvSD_E_@Qt_6 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI5QListI10QSpiActionE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI4QUrlE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI5QSizeE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI6QPointE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS6_EEEEbT1_EUlPvSE_E_@Qt_6 6.12.0
- _ZTSZN9QMetaType19registerMutableViewI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS6_EEEEbT1_EUlPvSE_E_@Qt_6_PRIVATE_API 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS2_EEEEbT1_EUlPvSA_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListIjE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS2_EEEEbT1_EUlPvSA_E_@Qt_6 6.12.0
  _ZTV10QBasicDrag@Qt_6_PRIVATE_API 6.12.0
@@ -9052,7 +9115,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTV10QUndoStack@Qt_6 6.12.0
  _ZTV10QValidator@Qt_6 6.12.0
  _ZTV11QCloseEvent@Qt_6 6.12.0
- _ZTV11QEGLPbuffer@Qt_6_PRIVATE_API 6.12.0
  _ZTV11QEnterEvent@Qt_6 6.12.0
  _ZTV11QFocusEvent@Qt_6 6.12.0
  _ZTV11QFontEngine@Qt_6_PRIVATE_API 6.12.0
@@ -9138,7 +9200,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTV17QAccessiblePlugin@Qt_6 6.12.0
  _ZTV17QChildWindowEvent@Qt_6 6.12.0
  _ZTV17QContextMenuEvent@Qt_6 6.12.0
- _ZTV17QEglConfigChooser@Qt_6_PRIVATE_API 6.12.0
  _ZTV17QFileInfoGatherer@Qt_6_PRIVATE_API 6.12.0
  _ZTV17QGenericUnixTheme@Qt_6_PRIVATE_API 6.12.0
  _ZTV17QIconEnginePlugin@Qt_6 6.12.0
@@ -9167,7 +9228,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTV19QAccessibilityHints@Qt_6 6.12.0
  _ZTV19QActionGroupPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTV19QBlitterPaintEngine@Qt_6_PRIVATE_API 6.12.0
- _ZTV19QEGLPlatformContext@Qt_6_PRIVATE_API 6.12.0
  _ZTV19QFontconfigDatabase@Qt_6_PRIVATE_API 6.12.0
  _ZTV19QInputDeviceManager@Qt_6_PRIVATE_API 6.12.0
  _ZTV19QInputDevicePrivate@Qt_6_PRIVATE_API 6.12.0
@@ -9185,7 +9245,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTV20QPlatformTextureList@Qt_6_PRIVATE_API 6.12.0
  _ZTV20QPlatformThemePlugin@Qt_6_PRIVATE_API 6.12.0
  _ZTV20QRhiGraphicsPipeline@Qt_6_PRIVATE_API 6.12.0
- _ZTV20QSpiAccessibleBridge@Qt_6_PRIVATE_API 6.12.0
  _ZTV20QTextDocumentPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZTV20QTextFrameLayoutData@Qt_6 6.12.0
  _ZTV20QTextObjectInterface@Qt_6 6.12.0
@@ -9295,19 +9354,13 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTV9QShortcut@Qt_6 6.12.0
  _ZTV9QTextList@Qt_6 6.12.0
  _ZTVN11QAccessible18ActivationObserverE@Qt_6 6.12.0
- _ZTVN16QNativeInterface11QEGLContextE@Qt_6 6.12.0
- _ZTVN16QNativeInterface11QGLXContextE@Qt_6 6.12.0
  _ZTVN16QNativeInterface14QWaylandScreenE@Qt_6 6.12.0
- _ZTVN16QNativeInterface15QX11ApplicationE@Qt_6 6.12.0
  _ZTVN16QNativeInterface19QWaylandApplicationE@Qt_6 6.12.0
- _ZTVN16QNativeInterface7Private10QXcbScreenE@Qt_6_PRIVATE_API 6.12.0
- _ZTVN16QNativeInterface7Private10QXcbWindowE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN16QNativeInterface7Private14QWaylandWindowE@Qt_6_PRIVATE_API 6.12.0
- _ZTVN16QNativeInterface7Private15QEGLIntegrationE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN16QNativeInterface7Private15QEvdevKeyMapperE@Qt_6_PRIVATE_API 6.12.0
- _ZTVN16QNativeInterface7Private15QGLXIntegrationE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate10CloseEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate10EnterEventE@Qt_6_PRIVATE_API 6.12.0
+ _ZTVN29QWindowSystemInterfacePrivate10InputEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate10LeaveEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate10MouseEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate10PaintEventE@Qt_6_PRIVATE_API 6.12.0
@@ -9316,6 +9369,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZTVN29QWindowSystemInterfacePrivate11ExposeEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate11TabletEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate12GestureEventE@Qt_6_PRIVATE_API 6.12.0
+ _ZTVN29QWindowSystemInterfacePrivate12PointerEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate13FileOpenEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate16ContextMenuEventE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN29QWindowSystemInterfacePrivate16FlushEventsEventE@Qt_6_PRIVATE_API 6.12.0
@@ -9353,11 +9407,6 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZThn16_N17QOffscreenSurfaceD1Ev@Qt_6 6.12.0
  _ZThn16_N17QTextImageHandler10drawObjectEP8QPainterRK6QRectFP13QTextDocumentiRK11QTextFormat@Qt_6_PRIVATE_API 6.12.0
  _ZThn16_N17QTextImageHandler13intrinsicSizeEP13QTextDocumentiRK11QTextFormat@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N19QEGLPlatformContextD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N19QEGLPlatformContextD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N20QSpiAccessibleBridge25notifyAccessibilityUpdateEP16QAccessibleEvent@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N20QSpiAccessibleBridgeD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N20QSpiAccessibleBridgeD1Ev@Qt_6_PRIVATE_API 6.12.0
  _ZThn16_N7QWindowD0Ev@Qt_6 6.12.0
  _ZThn16_N7QWindowD1Ev@Qt_6 6.12.0
  _ZThn16_NK10QPdfWriter11paintEngineEv@Qt_6 6.12.0
@@ -9377,51 +9426,34 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZThn40_NK18QPaintDeviceWindow6metricEN12QPaintDevice17PaintDeviceMetricE@Qt_6 6.12.0
  _ZZN19QInputDevicePrivateC4ERK7QStringxN12QInputDevice10DeviceTypeE6QFlagsINS3_10CapabilityEES2_E6nextId@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType21registerConverterImplI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType21registerConverterImplI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType21registerConverterImplI5QListI10QSpiActionE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZZN9QMetaType21registerConverterImplI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZZN9QMetaType21registerConverterImplI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZZN9QMetaType21registerConverterImplI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType21registerConverterImplI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI5QSizeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI6QPointE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType21registerConverterImplI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListIjE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplISt4pairI7QString9QFileInfoEN17QtMetaTypePrivate25QPairVariantInterfaceImplEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType21registerConverterImplISt4pairIj5QListI19QSpiObjectReferenceEEN17QtMetaTypePrivate25QPairVariantInterfaceImplEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI4QMapI7QStringS1_IS2_8QVariantEE9QIterableI16QMetaAssociationEEEbSt8functionIFbPvSA_EES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI4QMapI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI5QHashI7QStringS2_E9QIterableI16QMetaAssociationEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI5QListI10QSpiActionE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI13QDBusMenuItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI5QListI13QSpiTextRangeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI14QDBusMenuEventE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI17QDBusMenuItemKeysE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI5QListI17QSpiEventListenerE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI19QDBusMenuLayoutItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI5QListI19QSpiObjectReferenceE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI19QXdgDBusImageStructE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI23QDBusUnixFileDescriptorE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI5QListI23QSpiAccessibleCacheItemE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI5QSizeE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI6QPointE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListIS1_I7QStringEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListISt4pairI7QString9QFileInfoEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvSB_EES_S_E10unregister@Qt_6 6.12.0
- _ZZN9QMetaType23registerMutableViewImplI5QListISt4pairIjS1_I19QSpiObjectReferenceEEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvSB_EES_S_E10unregister@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS7_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListIjE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS7_EES_S_E10unregister@Qt_6 6.12.0
  _ZZNSt19_Sp_make_shared_tag5_S_tiEvE5__tag@Qt_6 6.12.0
@@ -9584,454 +9616,3 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZrsR11QDataStreamRN5QFont3TagE@Qt_6 6.12.0
  qt_inv_premul_factor@Qt_6 6.12.0
  qt_is_tty_app@Qt_6 6.12.0
-libQt6XcbQpa.so.6 libqt6gui6 #MINVER#
- _ZN10QXcbScreen10setMonitorEP24xcb_randr_monitor_info_tj@Base 6.12.0
- _ZN10QXcbScreen11defaultNameEv@Base 6.12.0
- _ZN10QXcbScreen11windowShownEP10QXcbWindow@Base 6.12.0
- _ZN10QXcbScreen13getOutputNameEP33xcb_randr_get_output_info_reply_t@Base 6.12.0
- _ZN10QXcbScreen14updateGeometryERK5QRecth@Base 6.12.0
- _ZN10QXcbScreen14updateGeometryEj@Base 6.12.0
- _ZN10QXcbScreen17updateRefreshRateEj@Base 6.12.0
- _ZN10QXcbScreen18isPrimaryInXScreenEv@Base 6.12.0
- _ZN10QXcbScreen23updateAvailableGeometryEv@Base 6.12.0
- _ZN10QXcbScreen23updateColorSpaceAndEdidEv@Base 6.12.0
- _ZN10QXcbScreen7getNameEP24xcb_randr_monitor_info_t@Base 6.12.0
- _ZN10QXcbScreen9setOutputEjP33xcb_randr_get_output_info_reply_t@Base 6.12.0
- _ZN10QXcbScreenC1EP14QXcbConnectionP18QXcbVirtualDesktopP24xcb_randr_monitor_info_tj@Base 6.12.0
- _ZN10QXcbScreenC1EP14QXcbConnectionP18QXcbVirtualDesktopjP33xcb_randr_get_output_info_reply_t@Base 6.12.0
- _ZN10QXcbScreenC2EP14QXcbConnectionP18QXcbVirtualDesktopP24xcb_randr_monitor_info_tj@Base 6.12.0
- _ZN10QXcbScreenC2EP14QXcbConnectionP18QXcbVirtualDesktopjP33xcb_randr_get_output_info_reply_t@Base 6.12.0
- _ZN10QXcbScreenD0Ev@Base 6.12.0
- _ZN10QXcbScreenD1Ev@Base 6.12.0
- _ZN10QXcbScreenD2Ev@Base 6.12.0
- _ZN10QXcbWindow10doFocusOutEv@Base 6.12.0
- _ZN10QXcbWindow10setOpacityEd@Base 6.12.0
- _ZN10QXcbWindow10setVisibleEb@Base 6.12.0
- _ZN10QXcbWindow11netWmStatesEv@Base 6.12.0
- _ZN10QXcbWindow11qt_metacallEN11QMetaObject4CallEiPPv@Base 6.12.0
- _ZN10QXcbWindow11qt_metacastEPKc@Base 6.12.0
- _ZN10QXcbWindow11setGeometryERK5QRect@Base 6.12.0
- _ZN10QXcbWindow11windowEventEP6QEvent@Base 6.12.0
- _ZN10QXcbWindow11windowTitleEPK14QXcbConnectionj@Base 6.12.0
- _ZN10QXcbWindow12createVisualEv@Base 6.12.0
- _ZN10QXcbWindow12parentScreenEv@Base 6.12.0
- _ZN10QXcbWindow13setAlertStateEb@Base 6.12.0
- _ZN10QXcbWindow13setNetWmStateE6QFlagsIN2Qt10WindowTypeEE@Base 6.12.0
- _ZN10QXcbWindow13setNetWmStateE6QFlagsIN2Qt11WindowStateEE@Base 6.12.0
- _ZN10QXcbWindow13setNetWmStateEbjj@Base 6.12.0
- _ZN10QXcbWindow13setWindowIconERK5QIcon@Base 6.12.0
- _ZN10QXcbWindow13setWindowRoleERK7QString@Base 6.12.0
- _ZN10QXcbWindow14setWindowFlagsE6QFlagsIN2Qt10WindowTypeEE@Base 6.12.0
- _ZN10QXcbWindow14setWindowStateE6QFlagsIN2Qt11WindowStateEE@Base 6.12.0
- _ZN10QXcbWindow14setWindowTitleEPK14QXcbConnectionjRK7QString@Base 6.12.0
- _ZN10QXcbWindow14setWindowTitleERK7QString@Base 6.12.0
- _ZN10QXcbWindow15setMotifWmHintsE6QFlagsIN2Qt10WindowTypeEE@Base 6.12.0
- _ZN10QXcbWindow15setWmWindowTypeE6QFlagsIN16QNativeInterface7Private10QXcbWindow10WindowTypeEES0_IN2Qt10WindowTypeEE@Base 6.12.0
- _ZN10QXcbWindow15startSystemMoveEv@Base 6.12.0
- _ZN10QXcbWindow16handleMouseEventEjRK6QPointS2_6QFlagsIN2Qt16KeyboardModifierEEN6QEvent4TypeENS4_16MouseEventSourceE@Base 6.12.0
- _ZN10QXcbWindow16staticMetaObjectE@Base 6.12.0
- _ZN10QXcbWindow17handleExposeEventEPK18xcb_expose_event_t@Base 6.12.0
- _ZN10QXcbWindow17handleNativeEventEP19xcb_generic_event_t@Base 6.12.0
- _ZN10QXcbWindow17sendXEmbedMessageEjjjjj@Base 6.12.0
- _ZN10QXcbWindow17setWindowIconTextERK7QString@Base 6.12.0
- _ZN10QXcbWindow17startSystemResizeE6QFlagsIN2Qt4EdgeEE@Base 6.12.0
- _ZN10QXcbWindow18handleFocusInEventEPK20xcb_focus_in_event_t@Base 6.12.0
- _ZN10QXcbWindow18handleXIEnterLeaveEP14xcb_ge_event_t@Base 6.12.0
- _ZN10QXcbWindow18handleXIMouseEventEP14xcb_ge_event_tN2Qt16MouseEventSourceE@Base 6.12.0
- _ZN10QXcbWindow18propagateSizeHintsEv@Base 6.12.0
- _ZN10QXcbWindow19handleFocusOutEventEPK20xcb_focus_in_event_t@Base 6.12.0
- _ZN10QXcbWindow19handleXEmbedMessageEPK26xcb_client_message_event_t@Base 6.12.0
- _ZN10QXcbWindow19setMouseGrabEnabledEb@Base 6.12.0
- _ZN10QXcbWindow19updateNetWmUserTimeEj@Base 6.12.0
- _ZN10QXcbWindow20handleMapNotifyEventEPK22xcb_map_notify_event_t@Base 6.12.0
- _ZN10QXcbWindow20updateWmTransientForEv@Base 6.12.0
- _ZN10QXcbWindow21postSyncWindowRequestEv@Base 6.12.0
- _ZN10QXcbWindow21requestActivateWindowEv@Base 6.12.0
- _ZN10QXcbWindow21startSystemMoveResizeERK6QPointi@Base 6.12.0
- _ZN10QXcbWindow22handleButtonPressEventEPK24xcb_button_press_event_t@Base 6.12.0
- _ZN10QXcbWindow22handleButtonPressEventEiiiii6QFlagsIN2Qt16KeyboardModifierEEjN6QEvent4TypeENS1_16MouseEventSourceE@Base 6.12.0
- _ZN10QXcbWindow22handleEnterNotifyEventEPK24xcb_enter_notify_event_t@Base 6.12.0
- _ZN10QXcbWindow22handleEnterNotifyEventEiiiihhj@Base 6.12.0
- _ZN10QXcbWindow22handleLeaveNotifyEventEPK24xcb_enter_notify_event_t@Base 6.12.0
- _ZN10QXcbWindow22handleLeaveNotifyEventEiihhj@Base 6.12.0
- _ZN10QXcbWindow22handleUnmapNotifyEventEPK24xcb_unmap_notify_event_t@Base 6.12.0
- _ZN10QXcbWindow22setKeyboardGrabEnabledEb@Base 6.12.0
- _ZN10QXcbWindow23doStartSystemMoveResizeERK6QPointi@Base 6.12.0
- _ZN10QXcbWindow23handleMotionNotifyEventEPK25xcb_motion_notify_event_t@Base 6.12.0
- _ZN10QXcbWindow23handleMotionNotifyEventEiiii6QFlagsIN2Qt16KeyboardModifierEEjN6QEvent4TypeENS1_16MouseEventSourceE@Base 6.12.0
- _ZN10QXcbWindow23setImageFormatForVisualEPK16xcb_visualtype_t@Base 6.12.0
- _ZN10QXcbWindow24handleButtonReleaseEventEPK24xcb_button_press_event_t@Base 6.12.0
- _ZN10QXcbWindow24handleButtonReleaseEventEiiiii6QFlagsIN2Qt16KeyboardModifierEEjN6QEvent4TypeENS1_16MouseEventSourceE@Base 6.12.0
- _ZN10QXcbWindow24handleClientMessageEventEPK26xcb_client_message_event_t@Base 6.12.0
- _ZN10QXcbWindow24updateDoesNotAcceptFocusEb@Base 6.12.0
- _ZN10QXcbWindow24updateSyncRequestCounterEv@Base 6.12.0
- _ZN10QXcbWindow25handlePropertyNotifyEventEPK27xcb_property_notify_event_t@Base 6.12.0
- _ZN10QXcbWindow26handleConfigureNotifyEventEPK28xcb_configure_notify_event_t@Base 6.12.0
- _ZN10QXcbWindow27registerWmTransientForChildEPS_@Base 6.12.0
- _ZN10QXcbWindow27requestSystemTrayWindowDockEv@Base 6.12.0
- _ZN10QXcbWindow27setParentRelativeBackPixmapEv@Base 6.12.0
- _ZN10QXcbWindow28setTransparentForMouseEventsEb@Base 6.12.0
- _ZN10QXcbWindow29setNetWmStateOnUnmappedWindowEv@Base 6.12.0
- _ZN10QXcbWindow4hideEv@Base 6.12.0
- _ZN10QXcbWindow4showEv@Base 6.12.0
- _ZN10QXcbWindow5lowerEv@Base 6.12.0
- _ZN10QXcbWindow5raiseEv@Base 6.12.0
- _ZN10QXcbWindow6createEv@Base 6.12.0
- _ZN10QXcbWindow7destroyEv@Base 6.12.0
- _ZN10QXcbWindow7setMaskERK7QRegion@Base 6.12.0
- _ZN10QXcbWindow8toWindowEv@Base 6.12.0
- _ZN10QXcbWindow9doFocusInEv@Base 6.12.0
- _ZN10QXcbWindow9setParentEPK15QPlatformWindow@Base 6.12.0
- _ZN10QXcbWindowC1EP7QWindow@Base 6.12.0
- _ZN10QXcbWindowC2EP7QWindow@Base 6.12.0
- _ZN10QXcbWindowD0Ev@Base 6.12.0
- _ZN10QXcbWindowD1Ev@Base 6.12.0
- _ZN10QXcbWindowD2Ev@Base 6.12.0
- _ZN14QXcbConnection10grabServerEv@Base 6.12.0
- _ZN14QXcbConnection10rootWindowEv@Base 6.12.0
- _ZN14QXcbConnection11qt_metacallEN11QMetaObject4CallEiPPv@Base 6.12.0
- _ZN14QXcbConnection11qt_metacastEPKc@Base 6.12.0
- _ZN14QXcbConnection12clientLeaderEv@Base 6.12.0
- _ZN14QXcbConnection12createScreenEP18QXcbVirtualDesktopRK25xcb_randr_output_change_tP33xcb_randr_get_output_info_reply_t@Base 6.12.0
- _ZN14QXcbConnection12getTimestampEv@Base 6.12.0
- _ZN14QXcbConnection12setStartupIdERK10QByteArray@Base 6.12.0
- _ZN14QXcbConnection12ungrabServerEv@Base 6.12.0
- _ZN14QXcbConnection12updateScreenEP10QXcbScreenRK25xcb_randr_output_change_t@Base 6.12.0
- _ZN14QXcbConnection13destroyScreenEP10QXcbScreen@Base 6.12.0
- _ZN14QXcbConnection13isTouchScreenEi@Base 6.12.0
- _ZN14QXcbConnection13printXcbErrorEPKcP19xcb_generic_error_t@Base 6.12.0
- _ZN14QXcbConnection13updateScreensEPK24xcb_randr_notify_event_t@Base 6.12.0
- _ZN14QXcbConnection14handleXcbErrorEP19xcb_generic_error_t@Base 6.12.0
- _ZN14QXcbConnection14handleXcbEventEP19xcb_generic_event_t@Base 6.12.0
- _ZN14QXcbConnection14setButtonStateEN2Qt11MouseButtonEb@Base 6.12.0
- _ZN14QXcbConnection14setFocusWindowEP7QWindow@Base 6.12.0
- _ZN14QXcbConnection14xi2HandleEventEP14xcb_ge_event_t@Base 6.12.0
- _ZN14QXcbConnection15setMouseGrabberEP10QXcbWindow@Base 6.12.0
- _ZN14QXcbConnection15xi2ProcessTouchEPvP10QXcbWindow@Base 6.12.0
- _ZN14QXcbConnection15xi2SetupDevicesEv@Base 6.12.0
- _ZN14QXcbConnection16processXcbEventsE6QFlagsIN10QEventLoop17ProcessEventsFlagEE@Base 6.12.0
- _ZN14QXcbConnection16qtSelectionOwnerEv@Base 6.12.0
- _ZN14QXcbConnection16staticMetaObjectE@Base 6.12.0
- _ZN14QXcbConnection16touchDeviceForIdEi@Base 6.12.0
- _ZN14QXcbConnection17initializeScreensEb@Base 6.12.0
- _ZN14QXcbConnection17xiToQtMouseButtonEj@Base 6.12.0
- _ZN14QXcbConnection18xrandrSelectEventsEv@Base 6.12.0
- _ZN14QXcbConnection19setMousePressWindowEP10QXcbWindow@Base 6.12.0
- _ZN14QXcbConnection19tabletDataForDeviceEi@Base 6.12.0
- _ZN14QXcbConnection20checkOutputIsPrimaryEjj@Base 6.12.0
- _ZN14QXcbConnection20platformWindowFromIdEj@Base 6.12.0
- _ZN14QXcbConnection20populateTouchDevicesEPvP26QXcbScrollingDevicePrivatePb@Base 6.12.0
- _ZN14QXcbConnection20scrollingDeviceForIdEi@Base 6.12.0
- _ZN14QXcbConnection20translateMouseButtonEh@Base 6.12.0
- _ZN14QXcbConnection20xi2HandleScrollEventEPvPK15QPointingDevice@Base 6.12.0
- _ZN14QXcbConnection20xi2HandleTabletEventEPKvPNS_10TabletDataE@Base 6.12.0
- _ZN14QXcbConnection20xi2ReportTabletEventEPKvPNS_10TabletDataE@Base 6.12.0
- _ZN14QXcbConnection20xi2SelectStateEventsEv@Base 6.12.0
- _ZN14QXcbConnection21abortSystemMoveResizeEj@Base 6.12.0
- _ZN14QXcbConnection21xi2SelectDeviceEventsEj@Base 6.12.0
- _ZN14QXcbConnection22addWindowEventListenerEjP23QXcbWindowEventListener@Base 6.12.0
- _ZN14QXcbConnection22xi2SetMouseGrabEnabledEjb@Base 6.12.0
- _ZN14QXcbConnection23xi2HandleHierarchyEventEPv@Base 6.12.0
- _ZN14QXcbConnection24findScreenForMonitorInfoERK5QListIP15QPlatformScreenEP24xcb_randr_monitor_info_t@Base 6.12.0
- _ZN14QXcbConnection24xi2GetValuatorValueIfSetEPKviPd@Base 6.12.0
- _ZN14QXcbConnection24xi2UpdateScrollingDeviceEP12QInputDevice@Base 6.12.0
- _ZN14QXcbConnection25removeWindowEventListenerEj@Base 6.12.0
- _ZN14QXcbConnection25setDuringSystemMoveResizeEb@Base 6.12.0
- _ZN14QXcbConnection25windowEventListenerFromIdEj@Base 6.12.0
- _ZN14QXcbConnection25xi2UpdateScrollingDevicesEv@Base 6.12.0
- _ZN14QXcbConnection26xi2HandleGesturePinchEventEPv@Base 6.12.0
- _ZN14QXcbConnection26xi2HandleGestureSwipeEventEPv@Base 6.12.0
- _ZN14QXcbConnection26xi2SetupSlavePointerDeviceEPvP15QPointingDevice@Base 6.12.0
- _ZN14QXcbConnection27initializeScreensFromOutputEP21xcb_screen_iterator_tiPP10QXcbScreen@Base 6.12.0
- _ZN14QXcbConnection27xi2HandleDeviceChangedEventEPv@Base 6.12.0
- _ZN14QXcbConnection28initializeScreensFromMonitorEP21xcb_screen_iterator_tiPP10QXcbScreenb@Base 6.12.0
- _ZN14QXcbConnection29startSystemMoveResizeForTouchEji@Base 6.12.0
- _ZN14QXcbConnection30initializeScreensWithoutXRandREP21xcb_screen_iterator_tiPP10QXcbScreen@Base 6.12.0
- _ZN14QXcbConnection4syncEv@Base 6.12.0
- _ZN14QXcbConnection5eventEP6QEvent@Base 6.12.0
- _ZN14QXcbConnectionC1EP19QXcbNativeInterfacebjPKc@Base 6.12.0
- _ZN14QXcbConnectionC2EP19QXcbNativeInterfacebjPKc@Base 6.12.0
- _ZN14QXcbConnectionD0Ev@Base 6.12.0
- _ZN14QXcbConnectionD1Ev@Base 6.12.0
- _ZN14QXcbConnectionD2Ev@Base 6.12.0
- _ZN15QXcbIntegration10initializeEv@Base 6.12.0
- _ZN15QXcbIntegration10m_instanceE@Base 6.12.0
- _ZN15QXcbIntegration12moveToScreenEP7QWindowi@Base 6.12.0
- _ZN15QXcbIntegration19setApplicationBadgeEx@Base 6.12.0
- _ZN15QXcbIntegration4syncEv@Base 6.12.0
- _ZN15QXcbIntegrationC1ERK5QListI7QStringERiPPc@Base 6.12.0
- _ZN15QXcbIntegrationC2ERK5QListI7QStringERiPPc@Base 6.12.0
- _ZN15QXcbIntegrationD0Ev@Base 6.12.0
- _ZN15QXcbIntegrationD1Ev@Base 6.12.0
- _ZN15QXcbIntegrationD2Ev@Base 6.12.0
- _ZN16QtPrivateLogging7lcQpaGlEv@Base 6.12.0
- _ZN17QXcbGlIntegration14handleXcbEventEP19xcb_generic_event_tj@Base 6.12.0
- _ZN17QXcbGlIntegrationC1Ev@Base 6.12.0
- _ZN17QXcbGlIntegrationC2Ev@Base 6.12.0
- _ZN17QXcbGlIntegrationD0Ev@Base 6.12.0
- _ZN17QXcbGlIntegrationD1Ev@Base 6.12.0
- _ZN17QXcbGlIntegrationD2Ev@Base 6.12.0
- _ZN19QXcbBasicConnection10internAtomEPKc@Base 6.12.0
- _ZN19QXcbBasicConnection11qt_metacallEN11QMetaObject4CallEiPPv@Base 6.12.0
- _ZN19QXcbBasicConnection11qt_metacastEPKc@Base 6.12.0
- _ZN19QXcbBasicConnection13initializeShmEv@Base 6.12.0
- _ZN19QXcbBasicConnection13initializeXKBEv@Base 6.12.0
- _ZN19QXcbBasicConnection15initializeXSyncEv@Base 6.12.0
- _ZN19QXcbBasicConnection16initializeXFixesEv@Base 6.12.0
- _ZN19QXcbBasicConnection16initializeXRandrEv@Base 6.12.0
- _ZN19QXcbBasicConnection16initializeXShapeEv@Base 6.12.0
- _ZN19QXcbBasicConnection16staticMetaObjectE@Base 6.12.0
- _ZN19QXcbBasicConnection17initializeXInput2Ev@Base 6.12.0
- _ZN19QXcbBasicConnection17initializeXRenderEv@Base 6.12.0
- _ZN19QXcbBasicConnection8atomNameEj@Base 6.12.0
- _ZN19QXcbBasicConnectionC1EPKc@Base 6.12.0
- _ZN19QXcbBasicConnectionC2EPKc@Base 6.12.0
- _ZN19QXcbBasicConnectionD0Ev@Base 6.12.0
- _ZN19QXcbBasicConnectionD1Ev@Base 6.12.0
- _ZN19QXcbBasicConnectionD2Ev@Base 6.12.0
- _ZN19QXcbNativeInterface10addHandlerEP26QXcbNativeInterfaceHandler@Base 6.12.0
- _ZN19QXcbNativeInterface10rootWindowEv@Base 6.12.0
- _ZN19QXcbNativeInterface10setAppTimeEP7QScreenj@Base 6.12.0
- _ZN19QXcbNativeInterface11appUserTimeEPK10QXcbScreen@Base 6.12.0
- _ZN19QXcbNativeInterface11qt_metacallEN11QMetaObject4CallEiPPv@Base 6.12.0
- _ZN19QXcbNativeInterface11qt_metacastEPKc@Base 6.12.0
- _ZN19QXcbNativeInterface12getTimestampEPK10QXcbScreen@Base 6.12.0
- _ZN19QXcbNativeInterface12setStartupIdEPKc@Base 6.12.0
- _ZN19QXcbNativeInterface13removeHandlerEP26QXcbNativeInterfaceHandler@Base 6.12.0
- _ZN19QXcbNativeInterface14peekEventQueueEPFbP19xcb_generic_event_tPvES2_6QFlagsIN14QXcbEventQueue10PeekOptionEEi@Base 6.12.0
- _ZN19QXcbNativeInterface14removePeekerIdEi@Base 6.12.0
- _ZN19QXcbNativeInterface14setAppUserTimeEP7QScreenj@Base 6.12.0
- _ZN19QXcbNativeInterface15screenForWindowEP7QWindow@Base 6.12.0
- _ZN19QXcbNativeInterface16displayForWindowEP7QWindow@Base 6.12.0
- _ZN19QXcbNativeInterface16generatePeekerIdEv@Base 6.12.0
- _ZN19QXcbNativeInterface16staticMetaObjectE@Base 6.12.0
- _ZN19QXcbNativeInterface19connectionForWindowEP7QWindow@Base 6.12.0
- _ZN19QXcbNativeInterface23nativeResourceForCursorERK10QByteArrayRK7QCursor@Base 6.12.0
- _ZN19QXcbNativeInterface23nativeResourceForScreenERK10QByteArrayP7QScreen@Base 6.12.0
- _ZN19QXcbNativeInterface23nativeResourceForWindowERK10QByteArrayP7QWindow@Base 6.12.0
- _ZN19QXcbNativeInterface23systemTrayWindowChangedEP7QScreen@Base 6.12.0
- _ZN19QXcbNativeInterface24nativeResourceForContextERK10QByteArrayP14QOpenGLContext@Base 6.12.0
- _ZN19QXcbNativeInterface24qPlatformScreenForWindowEP7QWindow@Base 6.12.0
- _ZN19QXcbNativeInterface28nativeResourceForIntegrationERK10QByteArray@Base 6.12.0
- _ZN19QXcbNativeInterface29nativeResourceForBackingStoreERK10QByteArrayP13QBackingStore@Base 6.12.0
- _ZN19QXcbNativeInterface31nativeResourceFunctionForScreenERK10QByteArray@Base 6.12.0
- _ZN19QXcbNativeInterface31nativeResourceFunctionForWindowERK10QByteArray@Base 6.12.0
- _ZN19QXcbNativeInterface32nativeResourceFunctionForContextERK10QByteArray@Base 6.12.0
- _ZN19QXcbNativeInterface36nativeResourceFunctionForIntegrationERK10QByteArray@Base 6.12.0
- _ZN19QXcbNativeInterface37nativeResourceFunctionForBackingStoreERK10QByteArray@Base 6.12.0
- _ZN19QXcbNativeInterface7appTimeEPK10QXcbScreen@Base 6.12.0
- _ZN19QXcbNativeInterface8atspiBusEv@Base 6.12.0
- _ZN19QXcbNativeInterface9startupIdEv@Base 6.12.0
- _ZN19QXcbNativeInterface9x11ScreenEv@Base 6.12.0
- _ZN19QXcbNativeInterfaceC1Ev@Base 6.12.0
- _ZN19QXcbNativeInterfaceC2Ev@Base 6.12.0
- _ZN23QXcbGlIntegrationPlugin11qt_metacallEN11QMetaObject4CallEiPPv@Base 6.12.0
- _ZN23QXcbGlIntegrationPlugin11qt_metacastEPKc@Base 6.12.0
- _ZN23QXcbGlIntegrationPlugin16staticMetaObjectE@Base 6.12.0
- _ZN26QXcbNativeInterfaceHandlerC1EP19QXcbNativeInterface@Base 6.12.0
- _ZN26QXcbNativeInterfaceHandlerC2EP19QXcbNativeInterface@Base 6.12.0
- _ZN26QXcbNativeInterfaceHandlerD0Ev@Base 6.12.0
- _ZN26QXcbNativeInterfaceHandlerD1Ev@Base 6.12.0
- _ZN26QXcbNativeInterfaceHandlerD2Ev@Base 6.12.0
- _ZNK10QXcbScreen10grabWindowEyiiii@Base 6.12.0
- _ZNK10QXcbScreen10logicalDpiEv@Base 6.12.0
- _ZNK10QXcbScreen10topLevelAtERK6QPoint@Base 6.12.0
- _ZNK10QXcbScreen11visualForIdEj@Base 6.12.0
- _ZNK10QXcbScreen12manufacturerEv@Base 6.12.0
- _ZNK10QXcbScreen12serialNumberEv@Base 6.12.0
- _ZNK10QXcbScreen16surfaceFormatForERK14QSurfaceFormat@Base 6.12.0
- _ZNK10QXcbScreen17availableGeometryEv@Base 6.12.0
- _ZNK10QXcbScreen17getOutputPropertyEj@Base 6.12.0
- _ZNK10QXcbScreen18sendStartupMessageERK10QByteArray@Base 6.12.0
- _ZNK10QXcbScreen5modelEv@Base 6.12.0
- _ZNK10QXcbScreen6cursorEv@Base 6.12.0
- _ZNK10QXcbScreen6formatEv@Base 6.12.0
- _ZNK10QXcbScreen7getEdidEv@Base 6.12.0
- _ZNK10QXcbScreen9forcedDpiEv@Base 6.12.0
- _ZNK10QXcbScreen9xSettingsEv@Base 6.12.0
- _ZNK10QXcbWindow10isEmbeddedEv@Base 6.12.0
- _ZNK10QXcbWindow10metaObjectEv@Base 6.12.0
- _ZNK10QXcbWindow11mapToGlobalERK6QPoint@Base 6.12.0
- _ZNK10QXcbWindow11windowTitleEv@Base 6.12.0
- _ZNK10QXcbWindow12frameMarginsEv@Base 6.12.0
- _ZNK10QXcbWindow13initialScreenEv@Base 6.12.0
- _ZNK10QXcbWindow13mapFromGlobalERK6QPoint@Base 6.12.0
- _ZNK10QXcbWindow13wmWindowTypesEv@Base 6.12.0
- _ZNK10QXcbWindow23relayFocusToModalWindowEv@Base 6.12.0
- _ZNK10QXcbWindow5winIdEv@Base 6.12.0
- _ZNK10QXcbWindow6formatEv@Base 6.12.0
- _ZNK10QXcbWindow8visualIdEv@Base 6.12.0
- _ZNK10QXcbWindow9isExposedEv@Base 6.12.0
- _ZNK10QXcbWindow9needsSyncEv@Base 6.12.0
- _ZNK10QXcbWindow9xcbScreenEv@Base 6.12.0
- _ZNK14QXcbConnection10metaObjectEv@Base 6.12.0
- _ZNK14QXcbConnection13compressEventEP19xcb_generic_event_t@Base 6.12.0
- _ZNK14QXcbConnection13glIntegrationEv@Base 6.12.0
- _ZNK14QXcbConnection13primaryScreenEv@Base 6.12.0
- _ZNK14QXcbConnection13printXcbEventERK16QLoggingCategoryPKcP19xcb_generic_event_t@Base 6.12.0
- _ZNK14QXcbConnection14formatForDepthEh@Base 6.12.0
- _ZNK14QXcbConnection14selectionOwnerEj@Base 6.12.0
- _ZNK14QXcbConnection16isUserInputEventEP19xcb_generic_event_t@Base 6.12.0
- _ZNK14QXcbConnection17findScreenForCrtcEjj@Base 6.12.0
- _ZNK14QXcbConnection17queryMouseButtonsEv@Base 6.12.0
- _ZNK14QXcbConnection17systemTrayTrackerEv@Base 6.12.0
- _ZNK14QXcbConnection17windowManagerNameEv@Base 6.12.0
- _ZNK14QXcbConnection19findScreenForOutputEjj@Base 6.12.0
- _ZNK14QXcbConnection23virtualDesktopForNumberEi@Base 6.12.0
- _ZNK14QXcbConnection24isDuringSystemMoveResizeEv@Base 6.12.0
- _ZNK14QXcbConnection27virtualDesktopForRootWindowEj@Base 6.12.0
- _ZNK14QXcbConnection9startupIdEv@Base 6.12.0
- _ZNK15QXcbIntegration10themeNamesEv@Base 6.12.0
- _ZNK15QXcbIntegration12fontDatabaseEv@Base 6.12.0
- _ZNK15QXcbIntegration12inputContextEv@Base 6.12.0
- _ZNK15QXcbIntegration13accessibilityEv@Base 6.12.0
- _ZNK15QXcbIntegration13hasCapabilityEN20QPlatformIntegration10CapabilityE@Base 6.12.0
- _ZNK15QXcbIntegration15nativeInterfaceEv@Base 6.12.0
- _ZNK15QXcbIntegration19createForeignWindowEP7QWindowy@Base 6.12.0
- _ZNK15QXcbIntegration19createOpenGLContextEP15__GLXcontextRecPvP14QOpenGLContext@Base 6.12.0
- _ZNK15QXcbIntegration19createOpenGLContextEPvS0_P14QOpenGLContext@Base 6.12.0
- _ZNK15QXcbIntegration19createPlatformThemeERK7QString@Base 6.12.0
- _ZNK15QXcbIntegration20createPlatformPixmapEN15QPlatformPixmap9PixelTypeE@Base 6.12.0
- _ZNK15QXcbIntegration20createPlatformWindowEP7QWindow@Base 6.12.0
- _ZNK15QXcbIntegration21createEventDispatcherEv@Base 6.12.0
- _ZNK15QXcbIntegration26createPlatformBackingStoreEP7QWindow@Base 6.12.0
- _ZNK15QXcbIntegration27createPlatformOpenGLContextEP14QOpenGLContext@Base 6.12.0
- _ZNK15QXcbIntegration28createPlatformSessionManagerERK7QStringS2_@Base 6.12.0
- _ZNK15QXcbIntegration28createPlatformVulkanInstanceEP15QVulkanInstance@Base 6.12.0
- _ZNK15QXcbIntegration30createPlatformOffscreenSurfaceEP17QOffscreenSurface@Base 6.12.0
- _ZNK15QXcbIntegration4beepEv@Base 6.12.0
- _ZNK15QXcbIntegration4dragEv@Base 6.12.0
- _ZNK15QXcbIntegration7wmClassEv@Base 6.12.0
- _ZNK15QXcbIntegration8servicesEv@Base 6.12.0
- _ZNK15QXcbIntegration9clipboardEv@Base 6.12.0
- _ZNK15QXcbIntegration9keyMapperEv@Base 6.12.0
- _ZNK15QXcbIntegration9styleHintEN20QPlatformIntegration9StyleHintE@Base 6.12.0
- _ZNK19QXcbBasicConnection10metaObjectEv@Base 6.12.0
- _ZNK19QXcbBasicConnection12isXFixesTypeEji@Base 6.12.0
- _ZNK19QXcbBasicConnection12isXRandrTypeEji@Base 6.12.0
- _ZNK19QXcbBasicConnection13hasBigRequestEv@Base 6.12.0
- _ZNK19QXcbBasicConnection19maxRequestDataBytesEm@Base 6.12.0
- _ZNK19QXcbBasicConnection8isXITypeEP19xcb_generic_event_tt@Base 6.12.0
- _ZNK19QXcbBasicConnection9isXIEventEP19xcb_generic_event_t@Base 6.12.0
- _ZNK19QXcbBasicConnection9isXkbTypeEj@Base 6.12.0
- _ZNK19QXcbNativeInterface10connectionEv@Base 6.12.0
- _ZNK19QXcbNativeInterface10metaObjectEv@Base 6.12.0
- _ZNK19QXcbNativeInterface16platformFunctionERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface17dumpNativeWindowsEy@Base 6.12.0
- _ZNK19QXcbNativeInterface23handlerPlatformFunctionERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface27dumpConnectionNativeWindowsEPK14QXcbConnectiony@Base 6.12.0
- _ZNK19QXcbNativeInterface30handlerNativeResourceForScreenERK10QByteArrayP7QScreen@Base 6.12.0
- _ZNK19QXcbNativeInterface30handlerNativeResourceForWindowERK10QByteArrayP7QWindow@Base 6.12.0
- _ZNK19QXcbNativeInterface31handlerNativeResourceForContextERK10QByteArrayP14QOpenGLContext@Base 6.12.0
- _ZNK19QXcbNativeInterface35handlerNativeResourceForIntegrationERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface36handlerNativeResourceForBackingStoreERK10QByteArrayP13QBackingStore@Base 6.12.0
- _ZNK19QXcbNativeInterface38handlerNativeResourceFunctionForScreenERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface38handlerNativeResourceFunctionForWindowERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface39handlerNativeResourceFunctionForContextERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface43handlerNativeResourceFunctionForIntegrationERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface44handlerNativeResourceFunctionForBackingStoreERK10QByteArray@Base 6.12.0
- _ZNK19QXcbNativeInterface7displayEv@Base 6.12.0
- _ZNK23QXcbGlIntegrationPlugin10metaObjectEv@Base 6.12.0
- _ZNK26QXcbNativeInterfaceHandler16platformFunctionERK10QByteArray@Base 6.12.0
- _ZNK26QXcbNativeInterfaceHandler31nativeResourceFunctionForScreenERK10QByteArray@Base 6.12.0
- _ZNK26QXcbNativeInterfaceHandler31nativeResourceFunctionForWindowERK10QByteArray@Base 6.12.0
- _ZNK26QXcbNativeInterfaceHandler32nativeResourceFunctionForContextERK10QByteArray@Base 6.12.0
- _ZNK26QXcbNativeInterfaceHandler36nativeResourceFunctionForIntegrationERK10QByteArray@Base 6.12.0
- _ZNK26QXcbNativeInterfaceHandler37nativeResourceFunctionForBackingStoreERK10QByteArray@Base 6.12.0
- _ZNSt8_Rb_treeIjSt4pairIKjhESt10_Select1stIS2_ESt4lessIjESaIS2_EE24_M_get_insert_unique_posERS1_@Base 6.12.0
- _ZNSt8_Rb_treeIjSt4pairIKjhESt10_Select1stIS2_ESt4lessIjESaIS2_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS2_ERS1_@Base 6.12.0
- _ZNSt8_Rb_treeIjSt4pairIKjiESt10_Select1stIS2_ESt4lessIjESaIS2_EE16_M_insert_uniqueIS2_EES0_ISt17_Rb_tree_iteratorIS2_EbEOT_@Base 6.12.0
- _ZNSt8_Rb_treeIjSt4pairIKjjESt10_Select1stIS2_ESt4lessIjESaIS2_EE24_M_get_insert_unique_posERS1_@Base 6.12.0
- _ZNSt8_Rb_treeIjSt4pairIKjjESt10_Select1stIS2_ESt4lessIjESaIS2_EE29_M_get_insert_hint_unique_posESt23_Rb_tree_const_iteratorIS2_ERS1_@Base 6.12.0
- _ZTI10QXcbScreen@Base 6.12.0
- _ZTI10QXcbWindow@Base 6.12.0
- _ZTI14QXcbConnection@Base 6.12.0
- _ZTI15QXcbIntegration@Base 6.12.0
- _ZTI17QXcbGlIntegration@Base 6.12.0
- _ZTI19QXcbBasicConnection@Base 6.12.0
- _ZTI19QXcbNativeInterface@Base 6.12.0
- _ZTI23QXcbGlIntegrationPlugin@Base 6.12.0
- _ZTI26QXcbNativeInterfaceHandler@Base 6.12.0
- _ZTS10QXcbScreen@Base 6.12.0
- _ZTS10QXcbWindow@Base 6.12.0
- _ZTS14QXcbConnection@Base 6.12.0
- _ZTS15QXcbIntegration@Base 6.12.0
- _ZTS17QXcbGlIntegration@Base 6.12.0
- _ZTS19QXcbBasicConnection@Base 6.12.0
- _ZTS19QXcbNativeInterface@Base 6.12.0
- _ZTS23QXcbGlIntegrationPlugin@Base 6.12.0
- _ZTS26QXcbNativeInterfaceHandler@Base 6.12.0
- _ZTV10QXcbScreen@Base 6.12.0
- _ZTV10QXcbWindow@Base 6.12.0
- _ZTV14QXcbConnection@Base 6.12.0
- _ZTV15QXcbIntegration@Base 6.12.0
- _ZTV17QXcbGlIntegration@Base 6.12.0
- _ZTV19QXcbBasicConnection@Base 6.12.0
- _ZTV19QXcbNativeInterface@Base 6.12.0
- _ZTV23QXcbGlIntegrationPlugin@Base 6.12.0
- _ZTV26QXcbNativeInterfaceHandler@Base 6.12.0
- _ZThn16_N15QXcbIntegrationD0Ev@Base 6.12.0
- _ZThn16_N15QXcbIntegrationD1Ev@Base 6.12.0
- _ZThn16_NK15QXcbIntegration19createOpenGLContextEPvS0_P14QOpenGLContext@Base 6.12.0
- _ZThn16_NK19QXcbNativeInterface10connectionEv@Base 6.12.0
- _ZThn16_NK19QXcbNativeInterface7displayEv@Base 6.12.0
- _ZThn24_N10QXcbScreenD0Ev@Base 6.12.0
- _ZThn24_N10QXcbScreenD1Ev@Base 6.12.0
- _ZThn24_N10QXcbWindow17handleExposeEventEPK18xcb_expose_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow17handleNativeEventEP19xcb_generic_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow18handleFocusInEventEPK20xcb_focus_in_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow18handleXIEnterLeaveEP14xcb_ge_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow18handleXIMouseEventEP14xcb_ge_event_tN2Qt16MouseEventSourceE@Base 6.12.0
- _ZThn24_N10QXcbWindow19handleFocusOutEventEPK20xcb_focus_in_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow20handleMapNotifyEventEPK22xcb_map_notify_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow22handleButtonPressEventEPK24xcb_button_press_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow22handleEnterNotifyEventEPK24xcb_enter_notify_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow22handleLeaveNotifyEventEPK24xcb_enter_notify_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow22handleUnmapNotifyEventEPK24xcb_unmap_notify_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow23handleMotionNotifyEventEPK25xcb_motion_notify_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow24handleButtonReleaseEventEPK24xcb_button_press_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow24handleClientMessageEventEPK26xcb_client_message_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow25handlePropertyNotifyEventEPK27xcb_property_notify_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow26handleConfigureNotifyEventEPK28xcb_configure_notify_event_t@Base 6.12.0
- _ZThn24_N10QXcbWindow8toWindowEv@Base 6.12.0
- _ZThn24_N10QXcbWindowD0Ev@Base 6.12.0
- _ZThn24_N10QXcbWindowD1Ev@Base 6.12.0
- _ZThn32_N10QXcbWindow10setOpacityEd@Base 6.12.0
- _ZThn32_N10QXcbWindow10setVisibleEb@Base 6.12.0
- _ZThn32_N10QXcbWindow11setGeometryERK5QRect@Base 6.12.0
- _ZThn32_N10QXcbWindow11windowEventEP6QEvent@Base 6.12.0
- _ZThn32_N10QXcbWindow13setAlertStateEb@Base 6.12.0
- _ZThn32_N10QXcbWindow13setWindowIconERK5QIcon@Base 6.12.0
- _ZThn32_N10QXcbWindow14setWindowFlagsE6QFlagsIN2Qt10WindowTypeEE@Base 6.12.0
- _ZThn32_N10QXcbWindow14setWindowStateE6QFlagsIN2Qt11WindowStateEE@Base 6.12.0
- _ZThn32_N10QXcbWindow14setWindowTitleERK7QString@Base 6.12.0
- _ZThn32_N10QXcbWindow15startSystemMoveEv@Base 6.12.0
- _ZThn32_N10QXcbWindow17startSystemResizeE6QFlagsIN2Qt4EdgeEE@Base 6.12.0
- _ZThn32_N10QXcbWindow18propagateSizeHintsEv@Base 6.12.0
- _ZThn32_N10QXcbWindow19setMouseGrabEnabledEb@Base 6.12.0
- _ZThn32_N10QXcbWindow21requestActivateWindowEv@Base 6.12.0
- _ZThn32_N10QXcbWindow22setKeyboardGrabEnabledEb@Base 6.12.0
- _ZThn32_N10QXcbWindow5lowerEv@Base 6.12.0
- _ZThn32_N10QXcbWindow5raiseEv@Base 6.12.0
- _ZThn32_N10QXcbWindow7setMaskERK7QRegion@Base 6.12.0
- _ZThn32_N10QXcbWindow9setParentEPK15QPlatformWindow@Base 6.12.0
- _ZThn32_N10QXcbWindowD0Ev@Base 6.12.0
- _ZThn32_N10QXcbWindowD1Ev@Base 6.12.0
- _ZThn32_NK10QXcbWindow10isEmbeddedEv@Base 6.12.0
- _ZThn32_NK10QXcbWindow11mapToGlobalERK6QPoint@Base 6.12.0
- _ZThn32_NK10QXcbWindow11windowTitleEv@Base 6.12.0
- _ZThn32_NK10QXcbWindow12frameMarginsEv@Base 6.12.0
- _ZThn32_NK10QXcbWindow13mapFromGlobalERK6QPoint@Base 6.12.0
- _ZThn32_NK10QXcbWindow5winIdEv@Base 6.12.0
- _ZThn32_NK10QXcbWindow6formatEv@Base 6.12.0
- _ZThn32_NK10QXcbWindow9isExposedEv@Base 6.12.0
- _ZThn56_N10QXcbWindow13setWindowRoleERK7QString@Base 6.12.0
- _ZThn56_N10QXcbWindow17setWindowIconTextERK7QString@Base 6.12.0
- _ZThn56_N10QXcbWindowD0Ev@Base 6.12.0
- _ZThn56_N10QXcbWindowD1Ev@Base 6.12.0
- _ZThn56_NK10QXcbWindow8visualIdEv@Base 6.12.0
- _ZThn8_N15QXcbIntegrationD0Ev@Base 6.12.0
- _ZThn8_N15QXcbIntegrationD1Ev@Base 6.12.0
- _ZThn8_NK15QXcbIntegration19createOpenGLContextEP15__GLXcontextRecPvP14QOpenGLContext@Base 6.12.0
- _ZZN19QInputDevicePrivateC4ERK7QStringxN12QInputDevice10DeviceTypeE6QFlagsINS3_10CapabilityEES2_E6nextId@Base 6.12.0
- _Zls6QDebugPK10QXcbScreen@Base 6.12.0

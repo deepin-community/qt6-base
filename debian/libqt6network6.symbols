@@ -242,6 +242,12 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZN10QUdpSocketD0Ev@Qt_6 6.12.0
  _ZN10QUdpSocketD1Ev@Qt_6 6.12.0
  _ZN10QUdpSocketD2Ev@Qt_6 6.12.0
+ _ZN11QDataStream10setVersionEi@Qt_6 6.12.0
+ _ZN11QDataStreamlsEh@Qt_6 6.12.0
+ _ZN11QDataStreamlsEt@Qt_6 6.12.0
+ _ZN11QDataStreamlsEy@Qt_6 6.12.0
+ _ZN11QDataStreamrsERh@Qt_6 6.12.0
+ _ZN11QDataStreamrsERt@Qt_6 6.12.0
  _ZN11QHstsPolicy21setIncludesSubDomainsEb@Qt_6 6.12.0
  _ZN11QHstsPolicy7setHostERK7QStringN4QUrl11ParsingModeE@Qt_6 6.12.0
  _ZN11QHstsPolicy9setExpiryERK9QDateTime@Qt_6 6.12.0
@@ -254,32 +260,6 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZN11QHstsPolicyD1Ev@Qt_6 6.12.0
  _ZN11QHstsPolicyD2Ev@Qt_6 6.12.0
  _ZN11QHstsPolicyaSERKS_@Qt_6 6.12.0
- _ZN11QSctpServer11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
- _ZN11QSctpServer11qt_metacastEPKc@Qt_6 6.12.0
- _ZN11QSctpServer16staticMetaObjectE@Qt_6 6.12.0
- _ZN11QSctpServer18incomingConnectionEx@Qt_6 6.12.0
- _ZN11QSctpServer22setMaximumChannelCountEi@Qt_6 6.12.0
- _ZN11QSctpServer29nextPendingDatagramConnectionEv@Qt_6 6.12.0
- _ZN11QSctpServerC1EP7QObject@Qt_6 6.12.0
- _ZN11QSctpServerC2EP7QObject@Qt_6 6.12.0
- _ZN11QSctpServerD0Ev@Qt_6 6.12.0
- _ZN11QSctpServerD1Ev@Qt_6 6.12.0
- _ZN11QSctpServerD2Ev@Qt_6 6.12.0
- _ZN11QSctpSocket11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
- _ZN11QSctpSocket11qt_metacastEPKc@Qt_6 6.12.0
- _ZN11QSctpSocket12readDatagramEv@Qt_6 6.12.0
- _ZN11QSctpSocket12readLineDataEPcx@Qt_6 6.12.0
- _ZN11QSctpSocket13writeDatagramERK16QNetworkDatagram@Qt_6 6.12.0
- _ZN11QSctpSocket16staticMetaObjectE@Qt_6 6.12.0
- _ZN11QSctpSocket18disconnectFromHostEv@Qt_6 6.12.0
- _ZN11QSctpSocket22setMaximumChannelCountEi@Qt_6 6.12.0
- _ZN11QSctpSocket5closeEv@Qt_6 6.12.0
- _ZN11QSctpSocket8readDataEPcx@Qt_6 6.12.0
- _ZN11QSctpSocketC1EP7QObject@Qt_6 6.12.0
- _ZN11QSctpSocketC2EP7QObject@Qt_6 6.12.0
- _ZN11QSctpSocketD0Ev@Qt_6 6.12.0
- _ZN11QSctpSocketD1Ev@Qt_6 6.12.0
- _ZN11QSctpSocketD2Ev@Qt_6 6.12.0
  _ZN11QTlsBackend11findBackendERK7QString@Qt_6_PRIVATE_API 6.12.0
  _ZN11QTlsBackend11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6_PRIVATE_API 6.12.0
  _ZN11QTlsBackend11qt_metacastEPKc@Qt_6_PRIVATE_API 6.12.0
@@ -747,6 +727,7 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZN16QHttp2Connection16handleRST_STREAMEv@Qt_6_PRIVATE_API 6.12.0
  _ZN16QHttp2Connection16sendSETTINGS_ACKEv@Qt_6_PRIVATE_API 6.12.0
  _ZN16QHttp2Connection16staticMetaObjectE@Qt_6_PRIVATE_API 6.12.0
+ _ZN16QHttp2Connection17GoawayGracePeriodE@Qt_6_PRIVATE_API 6.12.0
  _ZN16QHttp2Connection17newIncomingStreamEP12QHttp2Stream@Qt_6_PRIVATE_API 6.12.0
  _ZN16QHttp2Connection17newPromisedStreamEP12QHttp2Stream@Qt_6_PRIVATE_API 6.12.0
  _ZN16QHttp2Connection17pingFrameReceivedENS_9PingStateE@Qt_6_PRIVATE_API 6.12.0
@@ -969,8 +950,10 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZN17QSslConfiguration29setBackendConfigurationOptionERK10QByteArrayRK8QVariant@Qt_6 6.12.0
  _ZN17QSslConfiguration32setDtlsCookieVerificationEnabledEb@Qt_6 6.12.0
  _ZN17QSslConfiguration32setHandshakeMustInterruptOnErrorEb@Qt_6 6.12.0
+ _ZN17QSslConfigurationC1EP24QSslConfigurationPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZN17QSslConfigurationC1ERKS_@Qt_6 6.12.0
  _ZN17QSslConfigurationC1Ev@Qt_6 6.12.0
+ _ZN17QSslConfigurationC2EP24QSslConfigurationPrivate@Qt_6_PRIVATE_API 6.12.0
  _ZN17QSslConfigurationC2ERKS_@Qt_6 6.12.0
  _ZN17QSslConfigurationC2Ev@Qt_6 6.12.0
  _ZN17QSslConfigurationD1Ev@Qt_6 6.12.0
@@ -1598,6 +1581,7 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZN9QSslErrorD1Ev@Qt_6 6.12.0
  _ZN9QSslErrorD2Ev@Qt_6 6.12.0
  _ZN9QSslErroraSERKS_@Qt_6 6.12.0
+ _ZN9QtPrivate10getQObjectEPK14QObjectPrivate@Qt_6 6.12.0
  _ZNK10QDnsLookup10isFinishedEv@Qt_6 6.12.0
  _ZNK10QDnsLookup10metaObjectEv@Qt_6 6.12.0
  _ZNK10QDnsLookup10nameserverEv@Qt_6 6.12.0
@@ -1675,16 +1659,12 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZNK10QUdpSocket18multicastInterfaceEv@Qt_6 6.12.0
  _ZNK10QUdpSocket19hasPendingDatagramsEv@Qt_6 6.12.0
  _ZNK10QUdpSocket19pendingDatagramSizeEv@Qt_6 6.12.0
+ _ZNK11QDataStream7versionEv@Qt_6 6.12.0
  _ZNK11QHstsPolicy18includesSubDomainsEv@Qt_6 6.12.0
  _ZNK11QHstsPolicy4hostE6QFlagsIN4QUrl25ComponentFormattingOptionEE@Qt_6 6.12.0
  _ZNK11QHstsPolicy6expiryEv@Qt_6 6.12.0
  _ZNK11QHstsPolicy7isEqualERKS_@Qt_6 6.12.0
  _ZNK11QHstsPolicy9isExpiredEv@Qt_6 6.12.0
- _ZNK11QSctpServer10metaObjectEv@Qt_6 6.12.0
- _ZNK11QSctpServer19maximumChannelCountEv@Qt_6 6.12.0
- _ZNK11QSctpSocket10metaObjectEv@Qt_6 6.12.0
- _ZNK11QSctpSocket16isInDatagramModeEv@Qt_6 6.12.0
- _ZNK11QSctpSocket19maximumChannelCountEv@Qt_6 6.12.0
  _ZNK11QTlsBackend10metaObjectEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK11QTlsBackend12X509VerifierEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK11QTlsBackend13X509DerReaderEv@Qt_6_PRIVATE_API 6.12.0
@@ -2216,17 +2196,18 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZNK9QSslErroreqERKS_@Qt_6 6.12.0
  _ZNKR17QHttpHeaderParser7headersEv@Qt_6_PRIVATE_API 6.12.0
  _ZNO17QHttpHeaderParser7headersEv@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt6vectorIN24QNetworkReplyImplPrivate21InternalNotificationsESaIS1_EE12emplace_backIJS1_EEERS1_DpOT_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt6vectorIN24QNetworkReplyImplPrivate21InternalNotificationsESaIS1_EE17_M_realloc_insertIJRKS1_EEEvN9__gnu_cxx17__normal_iteratorIPS1_S3_EEDpOT_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt6vectorIN24QNetworkReplyImplPrivate21InternalNotificationsESaIS1_EE17_M_realloc_insertIJS1_EEEvN9__gnu_cxx17__normal_iteratorIPS1_S3_EEDpOT_@Qt_6_PRIVATE_API 6.12.0
  _ZNSt6vectorIP11QTlsBackendSaIS1_EE17_M_realloc_insertIJRKS1_EEEvN9__gnu_cxx17__normal_iteratorIPS1_S3_EEDpOT_@Qt_6_PRIVATE_API 6.12.0
+ _ZNSt6vectorIP11QTlsBackendSaIS1_EE8_M_eraseEN9__gnu_cxx17__normal_iteratorIPS1_S3_EE@Qt_6_PRIVATE_API 6.12.0
+ _ZSt12__niter_baseIPP11QTlsBackendSt6vectorIS1_SaIS1_EEET_N9__gnu_cxx17__normal_iteratorIS6_T0_EE@Qt_6_PRIVATE_API 6.12.0
  _ZTI10QDnsLookup@Qt_6 6.12.0
  _ZTI10QSslServer@Qt_6 6.12.0
  _ZTI10QSslSocket@Qt_6 6.12.0
  _ZTI10QTcpServer@Qt_6 6.12.0
  _ZTI10QTcpSocket@Qt_6 6.12.0
  _ZTI10QUdpSocket@Qt_6 6.12.0
- _ZTI11QSctpServer@Qt_6 6.12.0
- _ZTI11QSctpSocket@Qt_6 6.12.0
  _ZTI11QTlsBackend@Qt_6_PRIVATE_API 6.12.0
  _ZTI12QHttp2Stream@Qt_6_PRIVATE_API 6.12.0
  _ZTI12QLocalServer@Qt_6 6.12.0
@@ -2272,8 +2253,6 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZTS10QTcpServer@Qt_6 6.12.0
  _ZTS10QTcpSocket@Qt_6 6.12.0
  _ZTS10QUdpSocket@Qt_6 6.12.0
- _ZTS11QSctpServer@Qt_6 6.12.0
- _ZTS11QSctpSocket@Qt_6 6.12.0
  _ZTS11QTlsBackend@Qt_6_PRIVATE_API 6.12.0
  _ZTS12QHttp2Stream@Qt_6_PRIVATE_API 6.12.0
  _ZTS12QLocalServer@Qt_6 6.12.0
@@ -2319,8 +2298,6 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZTV10QTcpServer@Qt_6 6.12.0
  _ZTV10QTcpSocket@Qt_6 6.12.0
  _ZTV10QUdpSocket@Qt_6 6.12.0
- _ZTV11QSctpServer@Qt_6 6.12.0
- _ZTV11QSctpSocket@Qt_6 6.12.0
  _ZTV11QTlsBackend@Qt_6_PRIVATE_API 6.12.0
  _ZTV12QHttp2Stream@Qt_6_PRIVATE_API 6.12.0
  _ZTV12QLocalServer@Qt_6 6.12.0
@@ -2346,6 +2323,7 @@ libQt6Network.so.6 libqt6network6 #MINVER#
  _ZTV22QHttpNetworkConnection@Qt_6_PRIVATE_API 6.12.0
  _ZTV26QNetworkInformationBackend@Qt_6_PRIVATE_API 6.12.0
  _ZTV28QNetworkAccessBackendFactory@Qt_6_PRIVATE_API 6.12.0
+ _ZTV29QAbstractSocketEngineReceiver@Qt_6_PRIVATE_API 6.12.0
  _ZTV33QNetworkInformationBackendFactory@Qt_6_PRIVATE_API 6.12.0
  _ZTV5QDtls@Qt_6 6.12.0
  _ZTVN11QTlsPrivate14TlsCryptographE@Qt_6_PRIVATE_API 6.12.0
