@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 6.12.0 amd64
+# SymbolsHelper-Confirmed: 6.12.0 amd64 i386
 libQt6PrintSupport.so.6 libqt6printsupport6 #MINVER#
 | libqt6printsupport6 #MINVER#, qt6-base-private-abi (= 6.12.0)
 * Build-Depends-Package: qt6-base-dev
@@ -449,22 +449,16 @@ libQt6PrintSupport.so.6 libqt6printsupport6 #MINVER#
  _ZTV23QPlatformPrinterSupport@Qt_6_PRIVATE_API 6.12.0
  _ZTV29QPlatformPrinterSupportPlugin@Qt_6_PRIVATE_API 6.12.0
  _ZTV8QPrinter@Qt_6 6.12.0
- _ZThn16_N12QPrintDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N12QPrintDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N16QPageSetupDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N16QPageSetupDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N19QPrintPreviewDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N19QPrintPreviewDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N19QPrintPreviewWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N19QPrintPreviewWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N20QAbstractPrintDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N20QAbstractPrintDialogD1Ev@Qt_6 6.12.0
- _ZThn32_N15QPdfPrintEngine11setPropertyEN12QPrintEngine22PrintEnginePropertyKeyERK8QVariant@Qt_6_PRIVATE_API 6.12.0
- _ZThn32_N15QPdfPrintEngine7newPageEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn32_N15QPdfPrintEngineD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn32_N15QPdfPrintEngineD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn32_NK15QPdfPrintEngine6metricEN12QPaintDevice17PaintDeviceMetricE@Qt_6_PRIVATE_API 6.12.0
- _ZThn32_NK15QPdfPrintEngine8propertyEN12QPrintEngine22PrintEnginePropertyKeyE@Qt_6_PRIVATE_API 6.12.0
  _ZZN9QMetaType21registerConverterImplISt4pairI9QMarginsFN11QPageLayout4UnitEEN17QtMetaTypePrivate25QPairVariantInterfaceImplEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _Zls6QDebugRK12QPrintDevice@Qt_6_PRIVATE_API 6.12.0
  _Zls6QDebugRK12QPrinterInfo@Qt_6 6.12.0
+ (c++)"non-virtual thunk to QAbstractPrintDialog::~QAbstractPrintDialog()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QPageSetupDialog::~QPageSetupDialog()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QPdfPrintEngine::metric(QPaintDevice::PaintDeviceMetric) const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QPdfPrintEngine::newPage()@Qt_6_PRIVATE_API" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QPdfPrintEngine::property(QPrintEngine::PrintEnginePropertyKey) const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QPdfPrintEngine::setProperty(QPrintEngine::PrintEnginePropertyKey, QVariant const&)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QPdfPrintEngine::~QPdfPrintEngine()@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QPrintDialog::~QPrintDialog()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QPrintPreviewDialog::~QPrintPreviewDialog()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QPrintPreviewWidget::~QPrintPreviewWidget()@Qt_6" 6.12.0

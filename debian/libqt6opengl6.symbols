@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 6.12.0 amd64
+# SymbolsHelper-Confirmed: 6.12.0 amd64 i386
 libQt6EglFSDeviceIntegration.so.6 libqt6opengl6 #MINVER#
  NonQt@NonQt 6.12.0
  Qt_6@Qt_6 6.12.0
@@ -178,21 +178,20 @@ libQt6EglFSDeviceIntegration.so.6 libqt6opengl6 #MINVER#
  _ZTV21QEglFSOffscreenWindow@Qt_6_PRIVATE_API 6.12.0
  _ZTV23QEglFSDeviceIntegration@Qt_6_PRIVATE_API 6.12.0
  _ZTV29QEglFSDeviceIntegrationPlugin@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindow14endCompositingEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindow15setBackingStoreEP29QOpenGLCompositorBackingStore@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindowD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N12QEglFSWindowD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N17QEglFSIntegration10loadKeymapERK7QString@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_N17QEglFSIntegration10switchLangEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_NK12QEglFSWindow12sourceWindowEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn24_NK12QEglFSWindow8texturesEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn32_NK17QEglFSIntegration19createOpenGLContextEPvS0_P14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration23nativeResourceForScreenERK10QByteArrayP7QScreen@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration23nativeResourceForWindowERK10QByteArrayP7QWindow@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration24nativeResourceForContextERK10QByteArrayP14QOpenGLContext@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration28nativeResourceForIntegrationERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_N17QEglFSIntegration32nativeResourceFunctionForContextERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
- _ZThn8_NK17QEglFSIntegration16platformFunctionERK10QByteArray@Qt_6_PRIVATE_API 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::createOpenGLContext(void*, void*, QOpenGLContext*) const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::loadKeymap(QString const&)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::nativeResourceForContext(QByteArray const&, QOpenGLContext*)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::nativeResourceForIntegration(QByteArray const&)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::nativeResourceForScreen(QByteArray const&, QScreen*)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::nativeResourceForWindow(QByteArray const&, QWindow*)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::nativeResourceFunctionForContext(QByteArray const&)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::platformFunction(QByteArray const&) const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSIntegration::switchLang()@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSWindow::endCompositing()@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSWindow::setBackingStore(QOpenGLCompositorBackingStore*)@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSWindow::sourceWindow() const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSWindow::textures() const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QEglFSWindow::~QEglFSWindow()@Qt_6_PRIVATE_API" 6.12.0
 libQt6EglFsKmsGbmSupport.so.6 libqt6opengl6 #MINVER#
  NonQt@NonQt 6.12.0
  Qt_6@Qt_6 6.12.0
@@ -1422,15 +1421,12 @@ libQt6OpenGL.so.6 libqt6opengl6 #MINVER#
  _ZTV34QOpenGLFunctions_4_3_Compatibility@Qt_6 6.12.0
  _ZTV34QOpenGLFunctions_4_4_Compatibility@Qt_6 6.12.0
  _ZTV34QOpenGLFunctions_4_5_Compatibility@Qt_6 6.12.0
- _ZThn16_N13QOpenGLWindowD0Ev@Qt_6 6.12.0
- _ZThn16_N13QOpenGLWindowD1Ev@Qt_6 6.12.0
- _ZThn40_N13QOpenGLWindowD0Ev@Qt_6 6.12.0
- _ZThn40_N13QOpenGLWindowD1Ev@Qt_6 6.12.0
- _ZThn40_NK13QOpenGLWindow10redirectedEP6QPoint@Qt_6 6.12.0
- _ZThn40_NK13QOpenGLWindow6metricEN12QPaintDevice17PaintDeviceMetricE@Qt_6 6.12.0
  _Zls6QDebugN19QOpenGLDebugMessage4TypeE@Qt_6 6.12.0
  _Zls6QDebugN19QOpenGLDebugMessage6SourceE@Qt_6 6.12.0
  _Zls6QDebugN19QOpenGLDebugMessage8SeverityE@Qt_6 6.12.0
  _Zls6QDebugPK14QOpenGLTexture@Qt_6 6.12.0
  _Zls6QDebugRK19QOpenGLDebugMessage@Qt_6 6.12.0
  _Zls6QDebugRK21QOpenGLVersionProfile@Qt_6 6.12.0
+ (c++)"non-virtual thunk to QOpenGLWindow::metric(QPaintDevice::PaintDeviceMetric) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QOpenGLWindow::redirected(QPoint*) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QOpenGLWindow::~QOpenGLWindow()@Qt_6" 6.12.0

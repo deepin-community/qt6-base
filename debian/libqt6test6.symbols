@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 6.12.0 amd64
+# SymbolsHelper-Confirmed: 6.12.0 amd64 i386
 libQt6Test.so.6 libqt6test6 #MINVER#
 | libqt6test6 #MINVER#, qt6-base-private-abi (= 6.12.0)
 * Build-Depends-Package: qt6-base-dev
@@ -7,7 +7,7 @@ libQt6Test.so.6 libqt6test6 #MINVER#
  Qt_6_PRIVATE_API@Qt_6_PRIVATE_API 6.12.0
  _ZGVZN14QTestEventLoop8instanceEvE8testLoop@Qt_6 6.12.0
  _ZN10QSignalSpy10appendArgsEPPv@Qt_6 6.12.0
- _ZN10QSignalSpy4waitENSt6chrono8durationIlSt5ratioILl1ELl1000EEEE@Qt_6 6.12.0
+ (subst)_ZN10QSignalSpy4waitENSt6chrono8durationI{int64_t}St5ratioIL{int64_t}1EL{int64_t}1000EEEE@Qt_6 6.12.0
  _ZN10QSignalSpy6verifyEPK7QObject11QMetaMethod@Qt_6 6.12.0
  _ZN10QSignalSpy6verifyEPK7QObjectPKc@Qt_6 6.12.0
  _ZN10QSignalSpyC1ENS_12ObjectSignalE@Qt_6 6.12.0
@@ -63,7 +63,7 @@ libQt6Test.so.6 libqt6test6 #MINVER#
  _ZN11QTestResult7compareEbPKcffS1_S1_S1_i@Qt_6_PRIVATE_API 6.12.0
  _ZN11QTestResult7compareEbPKciiS1_S1_S1_i@Qt_6_PRIVATE_API 6.12.0
  _ZN11QTestResult7compareEbPKcjjS1_S1_S1_i@Qt_6_PRIVATE_API 6.12.0
- _ZN11QTestResult7compareEbPKcxxS1_S1_S1_i@Qt_6_PRIVATE_API 6.12.0
+ (arch=amd64)_ZN11QTestResult7compareEbPKcxxS1_S1_S1_i@Qt_6_PRIVATE_API 6.12.0
  _ZN12QTestPrivate14parseBlackListEv@Qt_6 6.12.0
  _ZN12QTestPrivate15checkBlackListsEPKcS1_S1_@Qt_6 6.12.0
  _ZN12QTestPrivate17blacklistKeywordsEv@Qt_6 6.12.0
@@ -125,7 +125,7 @@ libQt6Test.so.6 libqt6test6 #MINVER#
  _ZN5QTest12CrashHandler18FatalSignalHandlerC2Ev@Qt_6 6.12.0
  _ZN5QTest12CrashHandler18FatalSignalHandlerD1Ev@Qt_6 6.12.0
  _ZN5QTest12CrashHandler18FatalSignalHandlerD2Ev@Qt_6 6.12.0
- _ZN5QTest12formatStringEPKcS1_mz@Qt_6 6.12.0
+ (subst)_ZN5QTest12formatStringEPKcS1_{size_t}z@Qt_6 6.12.0
  _ZN5QTest12qElementDataEPKci@Qt_6 6.12.0
  _ZN5QTest12reportResultEbN3qxp12function_refIJFPKcvEEEES5_S3_S3_NS_19ComparisonOperationES3_i@Qt_6 6.12.0
  _ZN5QTest12reportResultEbPKvS1_PFPKcS1_ES5_S3_S3_NS_19ComparisonOperationES3_i@Qt_6 6.12.0
@@ -146,7 +146,7 @@ libQt6Test.so.6 libqt6test6 #MINVER#
  _ZN5QTest14setThrowOnFailEb@Qt_6 6.12.0
  _ZN5QTest14setThrowOnSkipEb@Qt_6 6.12.0
  _ZN5QTest15defaultKeyDelayEv@Qt_6 6.12.0
- _ZN5QTest15toPrettyCStringEPKcx@Qt_6 6.12.0
+ (subst)_ZN5QTest15toPrettyCStringEPKc{qptrdiff}@Qt_6 6.12.0
  _ZN5QTest15toPrettyUnicodeE11QStringView@Qt_6 6.12.0
  _ZN5QTest16qExtractTestDataERK7QString@Qt_6 6.12.0
  _ZN5QTest16qtest_qParseArgsEiPKPKcb@Qt_6 6.12.0
@@ -160,7 +160,7 @@ libQt6Test.so.6 libqt6test6 #MINVER#
  _ZN5QTest19compare_3way_helperEbPKcPKvS3_PFS1_S3_ES5_S1_S1_S5_S5_S3_S3_S1_S1_i@Qt_6 6.12.0
  _ZN5QTest19currentTestFunctionEv@Qt_6 6.12.0
  _ZN5QTest19currentTestResolvedEv@Qt_6 6.12.0
- _ZN5QTest19toHexRepresentationEPKcx@Qt_6 6.12.0
+ (subst)_ZN5QTest19toHexRepresentationEPKc{qptrdiff}@Qt_6 6.12.0
  _ZN5QTest20currentGlobalDataTagEv@Qt_6 6.12.0
  _ZN5QTest21compare_string_helperEPKcS1_S1_S1_S1_i@Qt_6 6.12.0
  _ZN5QTest23printAvailableFunctionsE@Qt_6 6.12.0
@@ -189,8 +189,8 @@ libQt6Test.so.6 libqt6test6 #MINVER#
  _ZN5QTest8Internal14noCrashHandlerE@Qt_6 6.12.0
  _ZN5QTest8Internal16maybeThrowOnFailEv@Qt_6 6.12.0
  _ZN5QTest8Internal16maybeThrowOnSkipEv@Qt_6 6.12.0
- _ZN5QTest8Internal28formatTryTimeoutDebugMessageE20QBasicUtf8StringViewILb0EENSt6chrono8durationIlSt5ratioILl1ELl1000EEEES7_@Qt_6 6.12.0
- _ZN5QTest8Internal31formatPropertyTestHelperFailureEPcmPKcS3_S3_S3_@Qt_6 6.12.0
+ (subst)_ZN5QTest8Internal28formatTryTimeoutDebugMessageE20QBasicUtf8StringViewILb0EENSt6chrono8durationI{int64_t}St5ratioIL{int64_t}1EL{int64_t}1000EEEES7_@Qt_6 6.12.0
+ (subst)_ZN5QTest8Internal31formatPropertyTestHelperFailureEPc{size_t}PKcS3_S3_S3_@Qt_6 6.12.0
  _ZN5QTest8qCleanupEv@Qt_6 6.12.0
  _ZN5QTest8qCompareE11QStringViewRK13QLatin1StringPKcS5_S5_i@Qt_6 6.12.0
  _ZN5QTest8qCompareE11QStringViewS0_PKcS2_S2_i@Qt_6 6.12.0
@@ -200,7 +200,7 @@ libQt6Test.so.6 libqt6test6 #MINVER#
  _ZN5QTest8qCompareERKfS1_PKcS3_S3_i@Qt_6 6.12.0
  _ZN5QTest8qCompareEiiPKcS1_S1_i@Qt_6 6.12.0
  _ZN5QTest8qCompareEjjPKcS1_S1_i@Qt_6 6.12.0
- _ZN5QTest8qCompareExxPKcS1_S1_i@Qt_6 6.12.0
+ (arch=amd64)_ZN5QTest8qCompareExxPKcS1_S1_i@Qt_6 6.12.0
  _ZN5QTest8testTagsE@Qt_6 6.12.0
  _ZN5QTest8toStringEPK7QObject@Qt_6 6.12.0
  _ZN5QTest8toStringEPKc@Qt_6 6.12.0

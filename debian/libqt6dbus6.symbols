@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 6.12.0 amd64
+# SymbolsHelper-Confirmed: 6.12.0 amd64 i386
 libQt6DBus.so.6 libqt6dbus6 #MINVER#
 | libqt6dbus6 #MINVER#, qt6-base-private-abi (= 6.12.0)
 * Build-Depends-Package: qt6-base-dev
@@ -254,7 +254,7 @@ libQt6DBus.so.6 libqt6dbus6 #MINVER#
  _ZN21QDBusPendingReplyBaseD1Ev@Qt_6 6.12.0
  _ZN21QDBusPendingReplyBaseD2Ev@Qt_6 6.12.0
  _ZN22QDBusAbstractInterface10setTimeoutEi@Qt_6 6.12.0
- _ZN22QDBusAbstractInterface11doAsyncCallERK7QStringPK8QVariantm@Qt_6 6.12.0
+ (subst)_ZN22QDBusAbstractInterface11doAsyncCallERK7QStringPK8QVariant{size_t}@Qt_6 6.12.0
  _ZN22QDBusAbstractInterface11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
  _ZN22QDBusAbstractInterface11qt_metacastEPKc@Qt_6 6.12.0
  _ZN22QDBusAbstractInterface13connectNotifyERK11QMetaMethod@Qt_6 6.12.0
@@ -266,7 +266,7 @@ libQt6DBus.so.6 libqt6dbus6 #MINVER#
  _ZN22QDBusAbstractInterface20callWithArgumentListEN5QDBus8CallModeERK7QStringRK5QListI8QVariantE@Qt_6 6.12.0
  _ZN22QDBusAbstractInterface25asyncCallWithArgumentListERK7QStringRK5QListI8QVariantE@Qt_6 6.12.0
  _ZN22QDBusAbstractInterface34setInteractiveAuthorizationAllowedEb@Qt_6 6.12.0
- _ZN22QDBusAbstractInterface6doCallEN5QDBus8CallModeERK7QStringPK8QVariantm@Qt_6 6.12.0
+ (subst)_ZN22QDBusAbstractInterface6doCallEN5QDBus8CallModeERK7QStringPK8QVariant{size_t}@Qt_6 6.12.0
  _ZN22QDBusAbstractInterfaceC1ER29QDBusAbstractInterfacePrivateP7QObject@Qt_6 6.12.0
  _ZN22QDBusAbstractInterfaceC1ERK7QStringS2_PKcRK15QDBusConnectionP7QObject@Qt_6 6.12.0
  _ZN22QDBusAbstractInterfaceC2ER29QDBusAbstractInterfacePrivateP7QObject@Qt_6 6.12.0

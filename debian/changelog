@@ -1,3 +1,21 @@
+qt6-base (6.12.0-1deepin1) unstable; urgency=medium
+
+  * Add i386 ABI support to the symbol files
+    - The Qt 6.12.0 symbol template was generated on amd64 only
+      ("SymbolsHelper-Confirmed: 6.12.0 amd64"), so every symbol whose
+      mangled name embeds size_t/qptrdiff/quintptr was recorded with the
+      64-bit encoding (m/x/y). On i386 those types are 32-bit, so
+      dpkg-gensymbols reported them as disappeared and dh_makeshlibs
+      aborted the build.
+    - Regenerate the affected files from the i386 build log with
+      pkgkde-symbolshelper batchpatch, which collapses the
+      architecture-dependent encodings into {size_t}/{qptrdiff}/
+      {quintptr} substitutions and pins the remaining genuinely
+      architecture-specific thunks with (arch=amd64)/(arch=i386).
+    - Amd64 coverage is unchanged; i386 now matches the built library.
+
+ -- lichenggang <lichenggang@uniontech.com>  Tue, 08 Dec 2026 20:46:58 +0800
+
 qt6-base (6.12.0-1) unstable; urgency=medium
 
   * Cleanroom rebuild against Qt 6.12.0 upstream tarball

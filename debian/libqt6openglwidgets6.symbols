@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 6.12.0 amd64
+# SymbolsHelper-Confirmed: 6.12.0 amd64 i386
 libQt6OpenGLWidgets.so.6 libqt6openglwidgets6 #MINVER#
 | libqt6openglwidgets6 #MINVER#, qt6-base-private-abi (= 6.12.0)
 * Build-Depends-Package: qt6-base-dev
@@ -46,8 +46,7 @@ libQt6OpenGLWidgets.so.6 libqt6openglwidgets6 #MINVER#
  _ZTI13QOpenGLWidget@Qt_6 6.12.0
  _ZTS13QOpenGLWidget@Qt_6 6.12.0
  _ZTV13QOpenGLWidget@Qt_6 6.12.0
- _ZThn16_N13QOpenGLWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N13QOpenGLWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_NK13QOpenGLWidget10redirectedEP6QPoint@Qt_6 6.12.0
- _ZThn16_NK13QOpenGLWidget11paintEngineEv@Qt_6 6.12.0
- _ZThn16_NK13QOpenGLWidget6metricEN12QPaintDevice17PaintDeviceMetricE@Qt_6 6.12.0
+ (c++)"non-virtual thunk to QOpenGLWidget::metric(QPaintDevice::PaintDeviceMetric) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QOpenGLWidget::paintEngine() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QOpenGLWidget::redirected(QPoint*) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QOpenGLWidget::~QOpenGLWidget()@Qt_6" 6.12.0

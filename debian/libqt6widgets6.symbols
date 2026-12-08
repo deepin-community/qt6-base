@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 6.12.0 amd64
+# SymbolsHelper-Confirmed: 6.12.0 amd64 i386
 libQt6Widgets.so.6 libqt6widgets6 #MINVER#
 | libqt6widgets6 #MINVER#, qt6-base-private-abi (= 6.12.0)
 * Build-Depends-Package: qt6-base-dev
@@ -2137,7 +2137,7 @@ libQt6Widgets.so.6 libqt6widgets6 #MINVER#
  (optional)_ZN14QWidgetPrivate6updateI7QRegionEEvT_@Qt_6_PRIVATE_API 6.12.0
  _ZN14QWidgetPrivate8hide_sysEv@Qt_6_PRIVATE_API 6.12.0
  _ZN14QWidgetPrivate8moveRectERK5QRectii@Qt_6_PRIVATE_API 6.12.0
- _ZN14QWidgetPrivate8setWinIdEy@Qt_6_PRIVATE_API 6.12.0
+ (subst)_ZN14QWidgetPrivate8setWinIdE{quintptr}@Qt_6_PRIVATE_API 6.12.0
  _ZN14QWidgetPrivate8show_sysEv@Qt_6_PRIVATE_API 6.12.0
  _ZN14QWidgetPrivate9lower_sysEv@Qt_6_PRIVATE_API 6.12.0
  _ZN14QWidgetPrivate9raise_sysEv@Qt_6_PRIVATE_API 6.12.0
@@ -2633,7 +2633,7 @@ libQt6Widgets.so.6 libqt6widgets6 #MINVER#
  _ZN16QKeySequenceEdit16staticMetaObjectE@Qt_6 6.12.0
  _ZN16QKeySequenceEdit18keySequenceChangedERK12QKeySequence@Qt_6 6.12.0
  _ZN16QKeySequenceEdit21setClearButtonEnabledEb@Qt_6 6.12.0
- _ZN16QKeySequenceEdit24setMaximumSequenceLengthEx@Qt_6 6.12.0
+ (subst)_ZN16QKeySequenceEdit24setMaximumSequenceLengthE{qptrdiff}@Qt_6 6.12.0
  _ZN16QKeySequenceEdit27setFinishingKeyCombinationsERK5QListI15QKeyCombinationE@Qt_6 6.12.0
  _ZN16QKeySequenceEdit5clearEv@Qt_6 6.12.0
  _ZN16QKeySequenceEdit5eventEP6QEvent@Qt_6 6.12.0
@@ -4394,7 +4394,7 @@ libQt6Widgets.so.6 libqt6widgets6 #MINVER#
  _ZN7QWidget11changeEventEP6QEvent@Qt_6 6.12.0
  _ZN7QWidget11createWinIdEv@Qt_6 6.12.0
  _ZN7QWidget11grabGestureEN2Qt11GestureTypeE6QFlagsINS0_11GestureFlagEE@Qt_6 6.12.0
- _ZN7QWidget11nativeEventERK10QByteArrayPvPx@Qt_6 6.12.0
+ (subst)_ZN7QWidget11nativeEventERK10QByteArrayPvP{qptrdiff}@Qt_6 6.12.0
  _ZN7QWidget11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
  _ZN7QWidget11qt_metacastEPKc@Qt_6 6.12.0
  _ZN7QWidget11resizeEventEP12QResizeEvent@Qt_6 6.12.0
@@ -4494,7 +4494,7 @@ libQt6Widgets.so.6 libqt6widgets6 #MINVER#
  _ZN7QWidget23setAccessibleIdentifierERK7QString@Qt_6 6.12.0
  _ZN7QWidget24setAccessibleDescriptionERK7QString@Qt_6 6.12.0
  _ZN7QWidget26customContextMenuRequestedERK6QPoint@Qt_6 6.12.0
- _ZN7QWidget4findEy@Qt_6 6.12.0
+ (subst)_ZN7QWidget4findE{quintptr}@Qt_6 6.12.0
  _ZN7QWidget4grabERK5QRect@Qt_6 6.12.0
  _ZN7QWidget4hideEv@Qt_6 6.12.0
  _ZN7QWidget4moveERK6QPoint@Qt_6 6.12.0
@@ -4503,7 +4503,7 @@ libQt6Widgets.so.6 libqt6widgets6 #MINVER#
  _ZN7QWidget5eventEP6QEvent@Qt_6 6.12.0
  _ZN7QWidget5lowerEv@Qt_6 6.12.0
  _ZN7QWidget5raiseEv@Qt_6 6.12.0
- _ZN7QWidget6createEybb@Qt_6 6.12.0
+ (subst)_ZN7QWidget6createE{quintptr}bb@Qt_6 6.12.0
  _ZN7QWidget6renderEP12QPaintDeviceRK6QPointRK7QRegion6QFlagsINS_10RenderFlagEE@Qt_6 6.12.0
  _ZN7QWidget6renderEP8QPainterRK6QPointRK7QRegion6QFlagsINS_10RenderFlagEE@Qt_6 6.12.0
  _ZN7QWidget6resizeERK5QSize@Qt_6 6.12.0
@@ -8243,313 +8243,6 @@ libQt6Widgets.so.6 libqt6widgets6 #MINVER#
  _ZTVN14QTabBarPrivate3Tab15TabBarAnimationE@Qt_6_PRIVATE_API 6.12.0
  (optional)_ZTVN16QTreeViewPrivate17AnimatedOperationE@Qt_6_PRIVATE_API 6.12.0
  _ZTVN5QTest25QTouchEventWidgetSequenceE@Qt_6 6.12.0
- _ZThn16_N10QBoxLayout10invalidateEv@Qt_6 6.12.0
- _ZThn16_N10QBoxLayout11setGeometryERK5QRect@Qt_6 6.12.0
- _ZThn16_N10QBoxLayoutD0Ev@Qt_6 6.12.0
- _ZThn16_N10QBoxLayoutD1Ev@Qt_6 6.12.0
- _ZThn16_N10QLCDNumberD0Ev@Qt_6 6.12.0
- _ZThn16_N10QLCDNumberD1Ev@Qt_6 6.12.0
- _ZThn16_N10QRhiWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N10QRhiWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N10QScrollBarD0Ev@Qt_6 6.12.0
- _ZThn16_N10QScrollBarD1Ev@Qt_6 6.12.0
- _ZThn16_N10QStatusBarD0Ev@Qt_6 6.12.0
- _ZThn16_N10QStatusBarD1Ev@Qt_6 6.12.0
- _ZThn16_N10QTabWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N10QTabWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N10QTableViewD0Ev@Qt_6 6.12.0
- _ZThn16_N10QTableViewD1Ev@Qt_6 6.12.0
- _ZThn16_N11QColumnViewD0Ev@Qt_6 6.12.0
- _ZThn16_N11QColumnViewD1Ev@Qt_6 6.12.0
- _ZThn16_N11QDockWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N11QDockWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N11QFileDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N11QFileDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N11QFocusFrameD0Ev@Qt_6 6.12.0
- _ZThn16_N11QFocusFrameD1Ev@Qt_6 6.12.0
- _ZThn16_N11QFontDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N11QFontDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N11QFormLayout10invalidateEv@Qt_6 6.12.0
- _ZThn16_N11QFormLayout11setGeometryERK5QRect@Qt_6 6.12.0
- _ZThn16_N11QFormLayoutD0Ev@Qt_6 6.12.0
- _ZThn16_N11QFormLayoutD1Ev@Qt_6 6.12.0
- _ZThn16_N11QGridLayout10invalidateEv@Qt_6 6.12.0
- _ZThn16_N11QGridLayout11setGeometryERK5QRect@Qt_6 6.12.0
- _ZThn16_N11QGridLayoutD0Ev@Qt_6 6.12.0
- _ZThn16_N11QGridLayoutD1Ev@Qt_6 6.12.0
- _ZThn16_N11QHBoxLayoutD0Ev@Qt_6 6.12.0
- _ZThn16_N11QHBoxLayoutD1Ev@Qt_6 6.12.0
- _ZThn16_N11QHeaderViewD0Ev@Qt_6 6.12.0
- _ZThn16_N11QHeaderViewD1Ev@Qt_6 6.12.0
- _ZThn16_N11QListWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N11QListWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N11QMainWindowD0Ev@Qt_6 6.12.0
- _ZThn16_N11QMainWindowD1Ev@Qt_6 6.12.0
- _ZThn16_N11QMessageBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N11QMessageBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N11QPushButtonD0Ev@Qt_6 6.12.0
- _ZThn16_N11QPushButtonD1Ev@Qt_6 6.12.0
- _ZThn16_N11QRubberBandD0Ev@Qt_6 6.12.0
- _ZThn16_N11QRubberBandD1Ev@Qt_6 6.12.0
- _ZThn16_N11QScrollAreaD0Ev@Qt_6 6.12.0
- _ZThn16_N11QScrollAreaD1Ev@Qt_6 6.12.0
- _ZThn16_N11QToolButtonD0Ev@Qt_6 6.12.0
- _ZThn16_N11QToolButtonD1Ev@Qt_6 6.12.0
- _ZThn16_N11QTreeWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N11QTreeWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N11QVBoxLayoutD0Ev@Qt_6 6.12.0
- _ZThn16_N11QVBoxLayoutD1Ev@Qt_6 6.12.0
- _ZThn16_N11QWizardPageD0Ev@Qt_6 6.12.0
- _ZThn16_N11QWizardPageD1Ev@Qt_6 6.12.0
- _ZThn16_N12QColorDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N12QColorDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N12QInputDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N12QInputDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N12QProgressBarD0Ev@Qt_6 6.12.0
- _ZThn16_N12QProgressBarD1Ev@Qt_6 6.12.0
- _ZThn16_N12QRadioButtonD0Ev@Qt_6 6.12.0
- _ZThn16_N12QRadioButtonD1Ev@Qt_6 6.12.0
- _ZThn16_N12QTableWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N12QTableWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N12QTextBrowserD0Ev@Qt_6 6.12.0
- _ZThn16_N12QTextBrowserD1Ev@Qt_6 6.12.0
- _ZThn16_N13QDateTimeEditD0Ev@Qt_6 6.12.0
- _ZThn16_N13QDateTimeEditD1Ev@Qt_6 6.12.0
- _ZThn16_N13QErrorMessageD0Ev@Qt_6 6.12.0
- _ZThn16_N13QErrorMessageD1Ev@Qt_6 6.12.0
- _ZThn16_N13QFontComboBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N13QFontComboBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N13QGraphicsViewD0Ev@Qt_6 6.12.0
- _ZThn16_N13QGraphicsViewD1Ev@Qt_6 6.12.0
- _ZThn16_N13QMdiSubWindowD0Ev@Qt_6 6.12.0
- _ZThn16_N13QMdiSubWindowD1Ev@Qt_6 6.12.0
- _ZThn16_N13QSplashScreenD0Ev@Qt_6 6.12.0
- _ZThn16_N13QSplashScreenD1Ev@Qt_6 6.12.0
- _ZThn16_N14QDoubleSpinBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N14QDoubleSpinBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N14QPlainTextEditD0Ev@Qt_6 6.12.0
- _ZThn16_N14QPlainTextEditD1Ev@Qt_6 6.12.0
- _ZThn16_N14QStackedLayout11setGeometryERK5QRect@Qt_6 6.12.0
- _ZThn16_N14QStackedLayoutD0Ev@Qt_6 6.12.0
- _ZThn16_N14QStackedLayoutD1Ev@Qt_6 6.12.0
- _ZThn16_N14QStackedWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N14QStackedWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N15QAbstractButtonD0Ev@Qt_6 6.12.0
- _ZThn16_N15QAbstractButtonD1Ev@Qt_6 6.12.0
- _ZThn16_N15QAbstractSliderD0Ev@Qt_6 6.12.0
- _ZThn16_N15QAbstractSliderD1Ev@Qt_6 6.12.0
- _ZThn16_N15QCalendarWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N15QCalendarWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N15QGraphicsObjectD0Ev@Qt_6 6.12.0
- _ZThn16_N15QGraphicsObjectD1Ev@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidget10itemChangeEN13QGraphicsItem18GraphicsItemChangeERK8QVariant@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidget10sceneEventEP6QEvent@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidget12focusInEventEP11QFocusEvent@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidget13focusOutEventEP11QFocusEvent@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidget14hoverMoveEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidget15hoverLeaveEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidget5paintEP8QPainterPK24QStyleOptionGraphicsItemP7QWidget@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N15QGraphicsWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N15QProgressDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N15QProgressDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N15QSplitterHandleD0Ev@Qt_6 6.12.0
- _ZThn16_N15QSplitterHandleD1Ev@Qt_6 6.12.0
- _ZThn16_N16QAbstractSpinBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N16QAbstractSpinBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N16QDialogButtonBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N16QDialogButtonBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N16QKeySequenceEditD0Ev@Qt_6 6.12.0
- _ZThn16_N16QKeySequenceEditD1Ev@Qt_6 6.12.0
- _ZThn16_N16QWindowContainerD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N16QWindowContainerD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N17QAbstractItemViewD0Ev@Qt_6 6.12.0
- _ZThn16_N17QAbstractItemViewD1Ev@Qt_6 6.12.0
- _ZThn16_N17QAccessibleWidget8doActionERK7QString@Qt_6 6.12.0
- _ZThn16_N17QAccessibleWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N17QAccessibleWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N17QDockWidgetLayout11setGeometryERK5QRect@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N17QDockWidgetLayoutD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N17QDockWidgetLayoutD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N17QGraphicsTextItem10sceneEventEP6QEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem12focusInEventEP11QFocusEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem12setExtensionEN13QGraphicsItem9ExtensionERK8QVariant@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem13dragMoveEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem13focusOutEventEP11QFocusEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem13keyPressEventEP9QKeyEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem14dragEnterEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem14dragLeaveEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem14hoverMoveEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem14mouseMoveEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem15hoverEnterEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem15hoverLeaveEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem15keyReleaseEventEP9QKeyEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem15mousePressEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem16contextMenuEventEP30QGraphicsSceneContextMenuEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem16inputMethodEventEP17QInputMethodEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem17mouseReleaseEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem21mouseDoubleClickEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem5paintEP8QPainterPK24QStyleOptionGraphicsItemP7QWidget@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItem9dropEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItemD0Ev@Qt_6 6.12.0
- _ZThn16_N17QGraphicsTextItemD1Ev@Qt_6 6.12.0
- _ZThn16_N18QCommandLinkButtonD0Ev@Qt_6 6.12.0
- _ZThn16_N18QCommandLinkButtonD1Ev@Qt_6 6.12.0
- _ZThn16_N19QAbstractScrollAreaD0Ev@Qt_6 6.12.0
- _ZThn16_N19QAbstractScrollAreaD1Ev@Qt_6 6.12.0
- _ZThn16_N19QAccessibleWidgetV2D0Ev@Qt_6 6.12.0
- _ZThn16_N19QAccessibleWidgetV2D1Ev@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget10itemChangeEN13QGraphicsItem18GraphicsItemChangeERK8QVariant@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget10wheelEventEP24QGraphicsSceneWheelEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget12focusInEventEP11QFocusEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget13dragMoveEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget13focusOutEventEP11QFocusEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget13keyPressEventEP9QKeyEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget14dragEnterEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget14dragLeaveEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget14hoverMoveEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget14mouseMoveEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget15hoverEnterEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget15hoverLeaveEventEP24QGraphicsSceneHoverEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget15keyReleaseEventEP9QKeyEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget15mousePressEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget16contextMenuEventEP30QGraphicsSceneContextMenuEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget16inputMethodEventEP17QInputMethodEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget17mouseReleaseEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget21mouseDoubleClickEventEP24QGraphicsSceneMouseEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget5paintEP8QPainterPK24QStyleOptionGraphicsItemP7QWidget@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidget9dropEventEP27QGraphicsSceneDragDropEvent@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N20QGraphicsProxyWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N25QComboBoxPrivateContainerD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N25QComboBoxPrivateContainerD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N5QDialD0Ev@Qt_6 6.12.0
- _ZThn16_N5QDialD1Ev@Qt_6 6.12.0
- _ZThn16_N5QMenuD0Ev@Qt_6 6.12.0
- _ZThn16_N5QMenuD1Ev@Qt_6 6.12.0
- _ZThn16_N6QFrameD0Ev@Qt_6 6.12.0
- _ZThn16_N6QFrameD1Ev@Qt_6 6.12.0
- _ZThn16_N6QLabelD0Ev@Qt_6 6.12.0
- _ZThn16_N6QLabelD1Ev@Qt_6 6.12.0
- _ZThn16_N7QDialogD0Ev@Qt_6 6.12.0
- _ZThn16_N7QDialogD1Ev@Qt_6 6.12.0
- _ZThn16_N7QLayout10invalidateEv@Qt_6 6.12.0
- _ZThn16_N7QLayout11setGeometryERK5QRect@Qt_6 6.12.0
- _ZThn16_N7QLayout6layoutEv@Qt_6 6.12.0
- _ZThn16_N7QLayoutD0Ev@Qt_6 6.12.0
- _ZThn16_N7QLayoutD1Ev@Qt_6 6.12.0
- _ZThn16_N7QSliderD0Ev@Qt_6 6.12.0
- _ZThn16_N7QSliderD1Ev@Qt_6 6.12.0
- _ZThn16_N7QTabBarD0Ev@Qt_6 6.12.0
- _ZThn16_N7QTabBarD1Ev@Qt_6 6.12.0
- _ZThn16_N7QWidgetD0Ev@Qt_6 6.12.0
- _ZThn16_N7QWidgetD1Ev@Qt_6 6.12.0
- _ZThn16_N7QWizardD0Ev@Qt_6 6.12.0
- _ZThn16_N7QWizardD1Ev@Qt_6 6.12.0
- _ZThn16_N8QMdiAreaD0Ev@Qt_6 6.12.0
- _ZThn16_N8QMdiAreaD1Ev@Qt_6 6.12.0
- _ZThn16_N8QMenuBarD0Ev@Qt_6 6.12.0
- _ZThn16_N8QMenuBarD1Ev@Qt_6 6.12.0
- _ZThn16_N8QSpinBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N8QSpinBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N8QToolBarD0Ev@Qt_6 6.12.0
- _ZThn16_N8QToolBarD1Ev@Qt_6 6.12.0
- _ZThn16_N8QToolBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N8QToolBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N9QCheckBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N9QCheckBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N9QComboBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N9QComboBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N9QDateEditD0Ev@Qt_6 6.12.0
- _ZThn16_N9QDateEditD1Ev@Qt_6 6.12.0
- _ZThn16_N9QGroupBoxD0Ev@Qt_6 6.12.0
- _ZThn16_N9QGroupBoxD1Ev@Qt_6 6.12.0
- _ZThn16_N9QLineEditD0Ev@Qt_6 6.12.0
- _ZThn16_N9QLineEditD1Ev@Qt_6 6.12.0
- _ZThn16_N9QListViewD0Ev@Qt_6 6.12.0
- _ZThn16_N9QListViewD1Ev@Qt_6 6.12.0
- _ZThn16_N9QSizeGripD0Ev@Qt_6 6.12.0
- _ZThn16_N9QSizeGripD1Ev@Qt_6 6.12.0
- _ZThn16_N9QSplitterD0Ev@Qt_6 6.12.0
- _ZThn16_N9QSplitterD1Ev@Qt_6 6.12.0
- _ZThn16_N9QTextEditD0Ev@Qt_6 6.12.0
- _ZThn16_N9QTextEditD1Ev@Qt_6 6.12.0
- _ZThn16_N9QTimeEditD0Ev@Qt_6 6.12.0
- _ZThn16_N9QTimeEditD1Ev@Qt_6 6.12.0
- _ZThn16_N9QTipLabelD0Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N9QTipLabelD1Ev@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_N9QTreeViewD0Ev@Qt_6 6.12.0
- _ZThn16_N9QTreeViewD1Ev@Qt_6 6.12.0
- _ZThn16_N9QUndoViewD0Ev@Qt_6 6.12.0
- _ZThn16_N9QUndoViewD1Ev@Qt_6 6.12.0
- _ZThn16_NK10QBoxLayout11maximumSizeEv@Qt_6 6.12.0
- _ZThn16_NK10QBoxLayout11minimumSizeEv@Qt_6 6.12.0
- _ZThn16_NK10QBoxLayout14heightForWidthEi@Qt_6 6.12.0
- _ZThn16_NK10QBoxLayout17hasHeightForWidthEv@Qt_6 6.12.0
- _ZThn16_NK10QBoxLayout19expandingDirectionsEv@Qt_6 6.12.0
- _ZThn16_NK10QBoxLayout21minimumHeightForWidthEi@Qt_6 6.12.0
- _ZThn16_NK10QBoxLayout8sizeHintEv@Qt_6 6.12.0
- _ZThn16_NK11QFormLayout11minimumSizeEv@Qt_6 6.12.0
- _ZThn16_NK11QFormLayout14heightForWidthEi@Qt_6 6.12.0
- _ZThn16_NK11QFormLayout17hasHeightForWidthEv@Qt_6 6.12.0
- _ZThn16_NK11QFormLayout19expandingDirectionsEv@Qt_6 6.12.0
- _ZThn16_NK11QFormLayout8sizeHintEv@Qt_6 6.12.0
- _ZThn16_NK11QGridLayout11maximumSizeEv@Qt_6 6.12.0
- _ZThn16_NK11QGridLayout11minimumSizeEv@Qt_6 6.12.0
- _ZThn16_NK11QGridLayout14heightForWidthEi@Qt_6 6.12.0
- _ZThn16_NK11QGridLayout17hasHeightForWidthEv@Qt_6 6.12.0
- _ZThn16_NK11QGridLayout19expandingDirectionsEv@Qt_6 6.12.0
- _ZThn16_NK11QGridLayout21minimumHeightForWidthEi@Qt_6 6.12.0
- _ZThn16_NK11QGridLayout8sizeHintEv@Qt_6 6.12.0
- _ZThn16_NK14QStackedLayout11minimumSizeEv@Qt_6 6.12.0
- _ZThn16_NK14QStackedLayout14heightForWidthEi@Qt_6 6.12.0
- _ZThn16_NK14QStackedLayout17hasHeightForWidthEv@Qt_6 6.12.0
- _ZThn16_NK14QStackedLayout8sizeHintEv@Qt_6 6.12.0
- _ZThn16_NK15QGraphicsWidget12boundingRectEv@Qt_6 6.12.0
- _ZThn16_NK15QGraphicsWidget4typeEv@Qt_6 6.12.0
- _ZThn16_NK15QGraphicsWidget5shapeEv@Qt_6 6.12.0
- _ZThn16_NK17QAccessibleWidget11actionNamesEv@Qt_6 6.12.0
- _ZThn16_NK17QAccessibleWidget20keyBindingsForActionERK7QString@Qt_6 6.12.0
- _ZThn16_NK17QDockWidgetLayout11maximumSizeEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_NK17QDockWidgetLayout11minimumSizeEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_NK17QDockWidgetLayout8sizeHintEv@Qt_6_PRIVATE_API 6.12.0
- _ZThn16_NK17QGraphicsTextItem10opaqueAreaEv@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem12boundingRectEv@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem12isObscuredByEPK13QGraphicsItem@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem16inputMethodQueryEN2Qt16InputMethodQueryE@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem17supportsExtensionEN13QGraphicsItem9ExtensionE@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem4typeEv@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem5shapeEv@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem8containsERK7QPointF@Qt_6 6.12.0
- _ZThn16_NK17QGraphicsTextItem9extensionERK8QVariant@Qt_6 6.12.0
- _ZThn16_NK20QGraphicsProxyWidget16inputMethodQueryEN2Qt16InputMethodQueryE@Qt_6 6.12.0
- _ZThn16_NK20QGraphicsProxyWidget4typeEv@Qt_6 6.12.0
- _ZThn16_NK7QLayout11maximumSizeEv@Qt_6 6.12.0
- _ZThn16_NK7QLayout11minimumSizeEv@Qt_6 6.12.0
- _ZThn16_NK7QLayout12controlTypesEv@Qt_6 6.12.0
- _ZThn16_NK7QLayout19expandingDirectionsEv@Qt_6 6.12.0
- _ZThn16_NK7QLayout7isEmptyEv@Qt_6 6.12.0
- _ZThn16_NK7QLayout8geometryEv@Qt_6 6.12.0
- _ZThn16_NK7QWidget10redirectedEP6QPoint@Qt_6 6.12.0
- _ZThn16_NK7QWidget11initPainterEP8QPainter@Qt_6 6.12.0
- _ZThn16_NK7QWidget11paintEngineEv@Qt_6 6.12.0
- _ZThn16_NK7QWidget13sharedPainterEv@Qt_6 6.12.0
- _ZThn16_NK7QWidget6metricEN12QPaintDevice17PaintDeviceMetricE@Qt_6 6.12.0
- _ZThn16_NK7QWidget7devTypeEv@Qt_6 6.12.0
- _ZThn32_N15QGraphicsWidget11setGeometryERK6QRectF@Qt_6 6.12.0
- _ZThn32_N15QGraphicsWidget14updateGeometryEv@Qt_6 6.12.0
- _ZThn32_N15QGraphicsWidgetD0Ev@Qt_6 6.12.0
- _ZThn32_N15QGraphicsWidgetD1Ev@Qt_6 6.12.0
- _ZThn32_N19QAccessibleWidgetV2D0Ev@Qt_6 6.12.0
- _ZThn32_N19QAccessibleWidgetV2D1Ev@Qt_6 6.12.0
- _ZThn32_N20QGraphicsProxyWidget11setGeometryERK6QRectF@Qt_6 6.12.0
- _ZThn32_N20QGraphicsProxyWidgetD0Ev@Qt_6 6.12.0
- _ZThn32_N20QGraphicsProxyWidgetD1Ev@Qt_6 6.12.0
- _ZThn32_NK15QGraphicsWidget18getContentsMarginsEPdS0_S0_S0_@Qt_6 6.12.0
- _ZThn32_NK15QGraphicsWidget8sizeHintEN2Qt8SizeHintERK6QSizeF@Qt_6 6.12.0
- _ZThn32_NK19QAccessibleWidgetV213attributeKeysEv@Qt_6 6.12.0
- _ZThn32_NK19QAccessibleWidgetV214attributeValueEN11QAccessible9AttributeE@Qt_6 6.12.0
- _ZThn32_NK20QGraphicsProxyWidget8sizeHintEN2Qt8SizeHintERK6QSizeF@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI4QUrlE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI6QRectFE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListIN2Qt3KeyEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
@@ -8579,4 +8272,215 @@ libQt6Widgets.so.6 libqt6widgets6 #MINVER#
  _ZrsR11QDataStreamR15QListWidgetItem@Qt_6 6.12.0
  _ZrsR11QDataStreamR15QTreeWidgetItem@Qt_6 6.12.0
  _ZrsR11QDataStreamR16QTableWidgetItem@Qt_6 6.12.0
+ (c++)"non-virtual thunk to QAbstractButton::~QAbstractButton()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QAbstractItemView::~QAbstractItemView()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QAbstractScrollArea::~QAbstractScrollArea()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QAbstractSlider::~QAbstractSlider()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QAbstractSpinBox::~QAbstractSpinBox()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QAccessibleWidget::actionNames() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QAccessibleWidget::doAction(QString const&)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QAccessibleWidget::keyBindingsForAction(QString const&) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QAccessibleWidget::~QAccessibleWidget()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QAccessibleWidgetV2::attributeKeys() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QAccessibleWidgetV2::attributeValue(QAccessible::Attribute) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QAccessibleWidgetV2::~QAccessibleWidgetV2()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QBoxLayout::expandingDirections() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QBoxLayout::hasHeightForWidth() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QBoxLayout::heightForWidth(int) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QBoxLayout::invalidate()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QBoxLayout::maximumSize() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QBoxLayout::minimumHeightForWidth(int) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QBoxLayout::minimumSize() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QBoxLayout::setGeometry(QRect const&)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QBoxLayout::sizeHint() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QBoxLayout::~QBoxLayout()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QCalendarWidget::~QCalendarWidget()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QCheckBox::~QCheckBox()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QColorDialog::~QColorDialog()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QColumnView::~QColumnView()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QComboBox::~QComboBox()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QComboBoxPrivateContainer::~QComboBoxPrivateContainer()@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QCommandLinkButton::~QCommandLinkButton()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QDateEdit::~QDateEdit()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QDateTimeEdit::~QDateTimeEdit()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QDial::~QDial()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QDialog::~QDialog()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QDialogButtonBox::~QDialogButtonBox()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QDockWidget::~QDockWidget()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QDockWidgetLayout::maximumSize() const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QDockWidgetLayout::minimumSize() const@Qt_6_PRIVATE_API" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QDockWidgetLayout::setGeometry(QRect const&)@Qt_6_PRIVATE_API" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QDockWidgetLayout::sizeHint() const@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QDockWidgetLayout::~QDockWidgetLayout()@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QDoubleSpinBox::~QDoubleSpinBox()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QErrorMessage::~QErrorMessage()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFileDialog::~QFileDialog()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFocusFrame::~QFocusFrame()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFontComboBox::~QFontComboBox()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFontDialog::~QFontDialog()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QFormLayout::expandingDirections() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFormLayout::hasHeightForWidth() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QFormLayout::heightForWidth(int) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QFormLayout::invalidate()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFormLayout::minimumSize() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QFormLayout::setGeometry(QRect const&)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFormLayout::sizeHint() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QFormLayout::~QFormLayout()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QFrame::~QFrame()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsObject::~QGraphicsObject()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::contextMenuEvent(QGraphicsSceneContextMenuEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::dragEnterEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::dragLeaveEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::dragMoveEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::dropEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::focusInEvent(QFocusEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::focusOutEvent(QFocusEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::hoverEnterEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::hoverLeaveEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::hoverMoveEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::inputMethodEvent(QInputMethodEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::inputMethodQuery(Qt::InputMethodQuery) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::itemChange(QGraphicsItem::GraphicsItemChange, QVariant const&)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::keyPressEvent(QKeyEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::keyReleaseEvent(QKeyEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::mouseDoubleClickEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::mouseMoveEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::mousePressEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::mouseReleaseEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::paint(QPainter*, QStyleOptionGraphicsItem const*, QWidget*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::setGeometry(QRectF const&)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::sizeHint(Qt::SizeHint, QSizeF const&) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::type() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsProxyWidget::wheelEvent(QGraphicsSceneWheelEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsProxyWidget::~QGraphicsProxyWidget()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::boundingRect() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::contains(QPointF const&) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::contextMenuEvent(QGraphicsSceneContextMenuEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::dragEnterEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::dragLeaveEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::dragMoveEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::dropEvent(QGraphicsSceneDragDropEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::extension(QVariant const&) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::focusInEvent(QFocusEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::focusOutEvent(QFocusEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::hoverEnterEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::hoverLeaveEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::hoverMoveEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::inputMethodEvent(QInputMethodEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::inputMethodQuery(Qt::InputMethodQuery) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::isObscuredBy(QGraphicsItem const*) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::keyPressEvent(QKeyEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::keyReleaseEvent(QKeyEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::mouseDoubleClickEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::mouseMoveEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::mousePressEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::mouseReleaseEvent(QGraphicsSceneMouseEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::opaqueArea() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::paint(QPainter*, QStyleOptionGraphicsItem const*, QWidget*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::sceneEvent(QEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::setExtension(QGraphicsItem::Extension, QVariant const&)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::shape() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsTextItem::supportsExtension(QGraphicsItem::Extension) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::type() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsTextItem::~QGraphicsTextItem()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsView::~QGraphicsView()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::boundingRect() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::focusInEvent(QFocusEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::focusOutEvent(QFocusEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::getContentsMargins(double*, double*, double*, double*) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::hoverLeaveEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::hoverMoveEvent(QGraphicsSceneHoverEvent*)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::itemChange(QGraphicsItem::GraphicsItemChange, QVariant const&)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::paint(QPainter*, QStyleOptionGraphicsItem const*, QWidget*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsWidget::sceneEvent(QEvent*)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsWidget::setGeometry(QRectF const&)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::shape() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::sizeHint(Qt::SizeHint, QSizeF const&) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGraphicsWidget::type() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsWidget::updateGeometry()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGraphicsWidget::~QGraphicsWidget()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGridLayout::expandingDirections() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::hasHeightForWidth() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::heightForWidth(int) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGridLayout::invalidate()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::maximumSize() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::minimumHeightForWidth(int) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::minimumSize() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::setGeometry(QRect const&)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::sizeHint() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QGridLayout::~QGridLayout()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QGroupBox::~QGroupBox()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QHBoxLayout::~QHBoxLayout()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QHeaderView::~QHeaderView()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QInputDialog::~QInputDialog()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QKeySequenceEdit::~QKeySequenceEdit()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLCDNumber::~QLCDNumber()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLabel::~QLabel()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QLayout::controlTypes() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QLayout::expandingDirections() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLayout::geometry() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLayout::invalidate()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QLayout::isEmpty() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLayout::layout()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QLayout::maximumSize() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLayout::minimumSize() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QLayout::setGeometry(QRect const&)@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLayout::~QLayout()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QLineEdit::~QLineEdit()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QListView::~QListView()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QListWidget::~QListWidget()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QMainWindow::~QMainWindow()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QMdiArea::~QMdiArea()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QMdiSubWindow::~QMdiSubWindow()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QMenu::~QMenu()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QMenuBar::~QMenuBar()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QMessageBox::~QMessageBox()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QPlainTextEdit::~QPlainTextEdit()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QProgressBar::~QProgressBar()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QProgressDialog::~QProgressDialog()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QPushButton::~QPushButton()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QRadioButton::~QRadioButton()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QRhiWidget::~QRhiWidget()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QRubberBand::~QRubberBand()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QScrollArea::~QScrollArea()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QScrollBar::~QScrollBar()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QSizeGrip::~QSizeGrip()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QSlider::~QSlider()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QSpinBox::~QSpinBox()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QSplashScreen::~QSplashScreen()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QSplitter::~QSplitter()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QSplitterHandle::~QSplitterHandle()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QStackedLayout::hasHeightForWidth() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QStackedLayout::heightForWidth(int) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QStackedLayout::minimumSize() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QStackedLayout::setGeometry(QRect const&)@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QStackedLayout::sizeHint() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QStackedLayout::~QStackedLayout()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QStackedWidget::~QStackedWidget()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QStatusBar::~QStatusBar()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTabBar::~QTabBar()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTabWidget::~QTabWidget()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTableView::~QTableView()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QTableWidget::~QTableWidget()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTextBrowser::~QTextBrowser()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTextEdit::~QTextEdit()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTimeEdit::~QTimeEdit()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTipLabel::~QTipLabel()@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QToolBar::~QToolBar()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QToolBox::~QToolBox()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QToolButton::~QToolButton()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTreeView::~QTreeView()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QTreeWidget::~QTreeWidget()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QUndoView::~QUndoView()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QVBoxLayout::~QVBoxLayout()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QWidget::devType() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QWidget::initPainter(QPainter*) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QWidget::metric(QPaintDevice::PaintDeviceMetric) const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QWidget::paintEngine() const@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QWidget::redirected(QPoint*) const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QWidget::sharedPainter() const@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QWidget::~QWidget()@Qt_6" 6.12.0
+ (c++|arch=amd64)"non-virtual thunk to QWindowContainer::~QWindowContainer()@Qt_6_PRIVATE_API" 6.12.0
+ (c++)"non-virtual thunk to QWizard::~QWizard()@Qt_6" 6.12.0
+ (c++)"non-virtual thunk to QWizardPage::~QWizardPage()@Qt_6" 6.12.0
  qt_button_down@Qt_6 6.12.0

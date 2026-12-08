@@ -1,4 +1,4 @@
-# SymbolsHelper-Confirmed: 6.12.0 amd64
+# SymbolsHelper-Confirmed: 6.12.0 amd64 i386
 libQt6Sql.so.6 libqt6sql6 #MINVER#
 | libqt6sql6 #MINVER#, qt6-base-private-abi (= 6.12.0)
 * Build-Depends-Package: qt6-base-dev
@@ -434,7 +434,7 @@ libQt6Sql.so.6 libqt6sql6 #MINVER#
  _ZNK14QSqlTableModel9tableNameEv@Qt_6 6.12.0
  _ZNK16QSqlCachedResult8colCountEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK16QSqlDriverPlugin10metaObjectEv@Qt_6 6.12.0
- _ZNK17QSqlResultPrivate11fieldSerialEx@Qt_6_PRIVATE_API 6.12.0
+ (subst)_ZNK17QSqlResultPrivate11fieldSerialE{qptrdiff}@Qt_6_PRIVATE_API 6.12.0
  _ZNK17QSqlResultPrivate24positionalToNamedBindingERK7QString@Qt_6_PRIVATE_API 6.12.0
  _ZNK17QSqlResultPrivate8holderAtEi@Qt_6_PRIVATE_API 6.12.0
  _ZNK23QSqlCachedResultPrivate7canSeekEi@Qt_6_PRIVATE_API 6.12.0
