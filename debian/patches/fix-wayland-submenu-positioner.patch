@@ -1,0 +1,126 @@
+Description: widgets: populate Wayland xdg_positioner anchor and flip_x for QMenu submenus
+ On Wayland, QMenu submenus do not know their true global screen position and
+ qtwayland defaults to a 1x1 anchor rect with slide-only constraint adjustment.
+ When a submenu overflows the screen edge (such as from a right-edge panel or
+ deeply nested menus with negative client coordinates), compositors slide it
+ back on top of its parent menu instead of flipping it beside the parent.
+ .
+ Populate qtwayland's _q_waylandPopup* properties before QMenuPrivate::popup()
+ calls setGeometry() from the parent popup QMenu's local actionRect() with
+ flip_x enabled so compositors can flip overflowing submenus cleanly beside
+ their parent menu. Respect explicit application-provided _q_waylandPopup*
+ properties, skip non-popup torn-off parent menus, and clear managed properties
+ in QMenu::hideEvent() or when reused as a top-level menu.
+Author: pengwenhao <pengwenhao@uniontech.com>
+Forwarded: no
+Last-Update: 2026-12-10
+---
+diff --git a/src/widgets/widgets/qmenu.cpp b/src/widgets/widgets/qmenu.cpp
+index db00f8a65..5da83d658 100644
+--- a/src/widgets/widgets/qmenu.cpp
++++ b/src/widgets/widgets/qmenu.cpp
+@@ -48,6 +48,88 @@ QT_BEGIN_NAMESPACE
+ 
+ QMenu *QMenuPrivate::mouseDown = nullptr;
+ 
++namespace {
++constexpr char waylandPopupAnchorRectProp[] = "_q_waylandPopupAnchorRect";
++constexpr char waylandPopupAnchorProp[] = "_q_waylandPopupAnchor";
++constexpr char waylandPopupGravityProp[] = "_q_waylandPopupGravity";
++constexpr char waylandPopupConstraintAdjustmentProp[] = "_q_waylandPopupConstraintAdjustment";
++constexpr char waylandSubMenuAnchorManagedProp[] = "_q_waylandSubMenuAnchorManaged";
++
++void clearWaylandSubMenuPopupProperties(QWindow *win)
++{
++    if (!win || !win->property(waylandSubMenuAnchorManagedProp).toBool())
++        return;
++
++    win->setProperty(waylandPopupAnchorRectProp, QVariant());
++    win->setProperty(waylandPopupAnchorProp, QVariant());
++    win->setProperty(waylandPopupGravityProp, QVariant());
++    win->setProperty(waylandPopupConstraintAdjustmentProp, QVariant());
++    win->setProperty(waylandSubMenuAnchorManagedProp, QVariant());
++}
++
++void updateWaylandSubMenuPopupProperties(QMenu *menu, QMenuPrivate *menuPrivate, QMenu *caused,
++                                         QAction *causedAction, int subMenuOffset)
++{
++    QWindow *win = menu->windowHandle();
++    if (!win || !QGuiApplication::platformName().startsWith(QLatin1StringView("wayland")))
++        return;
++
++    const bool isPopupSubMenu = caused && caused != menu && caused->windowType() == Qt::Popup;
++    if (!isPopupSubMenu) {
++        clearWaylandSubMenuPopupProperties(win);
++        return;
++    }
++
++    const bool managed = win->property(waylandSubMenuAnchorManagedProp).toBool();
++    const bool hasExplicitProps = win->property(waylandPopupAnchorRectProp).isValid()
++        || win->property(waylandPopupAnchorProp).isValid()
++        || win->property(waylandPopupGravityProp).isValid()
++        || win->property(waylandPopupConstraintAdjustmentProp).isValid();
++    if (!managed && hasExplicitProps)
++        return;
++
++    auto *causedPrivate = QMenuPrivate::get(caused);
++    QAction *action = causedAction ? causedAction : causedPrivate->currentAction;
++    QRect anchorRect = action ? causedPrivate->actionRect(action) : QRect();
++    if (!anchorRect.isValid())
++        anchorRect = QRect(0, 0, qMax(1, caused->width()), 1);
++
++    int subMenuYOffset = 0;
++    const auto menuActions = menu->actions();
++    for (QAction *act : menuActions) {
++        const QRect rect = menuPrivate->actionRect(act);
++        if (rect.isValid()) {
++            subMenuYOffset = rect.top();
++            break;
++        }
++    }
++
++    int anchorX = anchorRect.left();
++    int anchorW = qMax(1, anchorRect.width());
++    if (anchorRect.width() + 2 * subMenuOffset >= 1) {
++        anchorX = anchorRect.left() - subMenuOffset;
++        anchorW = anchorRect.width() + 2 * subMenuOffset;
++    }
++    const int anchorY = anchorRect.top() - subMenuYOffset;
++    const int anchorH = qMax(1, anchorRect.height());
++
++    const Qt::Edges anchor = menu->isRightToLeft()
++        ? (Qt::TopEdge | Qt::LeftEdge)
++        : (Qt::TopEdge | Qt::RightEdge);
++    const Qt::Edges gravity = menu->isRightToLeft()
++        ? (Qt::BottomEdge | Qt::LeftEdge)
++        : (Qt::BottomEdge | Qt::RightEdge);
++    // xdg_positioner::constraint_adjustment: slide_x(1) | slide_y(2) | flip_x(4)
++    constexpr uint constraintAdjustment = 1u | 2u | 4u;
++
++    win->setProperty(waylandPopupAnchorRectProp, QRect(anchorX, anchorY, anchorW, anchorH));
++    win->setProperty(waylandPopupAnchorProp, QVariant::fromValue(anchor));
++    win->setProperty(waylandPopupGravityProp, QVariant::fromValue(gravity));
++    win->setProperty(waylandPopupConstraintAdjustmentProp, constraintAdjustment);
++    win->setProperty(waylandSubMenuAnchorManagedProp, true);
++}
++} // namespace
++
+ /* QMenu code */
+ // internal class used for the torn off popup
+ class QTornOffMenu : public QMenu
+@@ -2534,6 +2616,7 @@ void QMenuPrivate::popup(const QPoint &p, QAction *atAction, PositionFunction po
+         }
+     }
+     popupScreen = QGuiApplication::screenAt(pos);
++    updateWaylandSubMenuPopupProperties(q, this, caused, causedPopup.action.data(), subMenuOffset);
+     q->setGeometry(QRect(pos, size));
+ #if QT_CONFIG(effects)
+     int hGuess = q->isRightToLeft() ? QEffects::LeftScroll : QEffects::RightScroll;
+@@ -2732,6 +2815,7 @@ void QMenu::hideEvent(QHideEvent *)
+         d->hideMenu(d->activeMenu);
+     d->causedPopup.widget = nullptr;
+     d->causedPopup.action = nullptr;
++    clearWaylandSubMenuPopupProperties(windowHandle());
+     if (d->scroll)
+         d->scroll->scrollTimer.stop(); //make sure the timer stops
+ }
