@@ -1,3 +1,10 @@
+qt6-base (6.8.0+dfsg-0deepin49) unstable; urgency=medium
+
+  * Add fix-wayland-submenu-positioner.patch to populate Wayland
+    xdg_positioner anchor and flip_x properties for QMenu submenus.
+
+ -- pengwenhao <pengwenhao@uniontech.com>  Thu, 10 Dec 2026 19:13:00 +0800
+
 qt6-base (6.8.0+dfsg-0deepin48) unstable; urgency=medium
 
   * Add CVE-2026-141936, CVE-2026-141946 and CVE-2026-141939 security patches.
