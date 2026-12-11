@@ -1,0 +1,66 @@
+Author: zhanghongyuan <zhanghongyuan@uniontech.com>
+Date:   四 12月 10 21:59:07 2026
+Subject: QBackingStoreDefaultCompositor: copy only the dirty part for upload
+Upstream: https://github.com/qt/qtbase/commit/78b521d694544fd800e77c059fe6bf216306ba18
+Reviewed-at: https://codereview.qt-project.org/c/qt/qtbase/+/785193
+Reviewed-at: https://codereview.qt-project.org/q/Ie47f1ab5708f15328c360198aa0a28ec4d0f2002
+
+From 78b521d694544fd800e77c059fe6bf216306ba18 Mon Sep 17 00:00:00 2001
+From: Eirik Aavitsland <eirik.aavitsland@qt.io>
+Date: Sun, 1 Nov 2026 23:13:24 +0100
+Subject: [PATCH] QBackingStoreDefaultCompositor: copy only the dirty part for
+ upload
+
+On partial updates, toTexture() would do a deep copy, and possibly
+format conversion, of the whole backing store image, although only the
+dirty rect is uploaded. For improved performance, copy and convert
+just that subpart of the image instead.
+
+Fixes: QTBUG-151881
+Pick-to: 6.12
+Change-Id: Ie47f1ab5708f15328c360198aa0a28ec4d0f2002
+Reviewed-by: Laszlo Agocs <laszlo.agocs@qt.io>
+---
+ .../qbackingstoredefaultcompositor.cpp        | 23 +++++++++++--------
+ 1 file changed, 13 insertions(+), 10 deletions(-)
+
+diff --git a/src/gui/painting/qbackingstoredefaultcompositor.cpp b/src/gui/painting/qbackingstoredefaultcompositor.cpp
+index 0b24f8a2cf9e..265dd34d3bc5 100644
+--- a/src/gui/painting/qbackingstoredefaultcompositor.cpp
++++ b/src/gui/painting/qbackingstoredefaultcompositor.cpp
+@@ -100,12 +100,12 @@ QRhiTexture *QBackingStoreDefaultCompositor::toTexture(const QImage &sourceImage
+     if (dirtyRegion.isEmpty() && !resized)
+         return m_texture.get();
+ 
+-    if (needsConversion)
+-        image = image.convertToFormat(QImage::Format_RGBA8888);
+-    else
+-        image.detach(); // if it was just wrapping data, that's no good, we need ownership, so detach
+-
+     if (resized) {
++        if (needsConversion)
++            image = image.convertToFormat(QImage::Format_RGBA8888);
++        else
++            image.detach(); // if it was just wrapping data, that's no good, we need ownership, so detach
++
+         if (!m_texture)
+             m_texture.reset(rhi->newTexture(QRhiTexture::RGBA8, image.size()));
+         else
+@@ -112,9 +112,12 @@ QRhiTexture *QBackingStoreDefaultCompositor::toTexture(const QImage &sourceImage
+     } else {
+-        QRect imageRect = image.rect();
+-        QRect rect = dirtyRegion.boundingRect() & imageRect;
+-        QRhiTextureSubresourceUploadDescription subresDesc(image);
+-        subresDesc.setSourceTopLeft(rect.topLeft());
+-        subresDesc.setSourceSize(rect.size());
++        const QRect rect = dirtyRegion.boundingRect() & image.rect();
++        if (rect.isEmpty())
++            return m_texture.get();
++        // The upload is deferred, so take ownership, but only of the dirty part
++        QImage dirtyImage = image.copy(rect);
++        if (needsConversion)
++            dirtyImage.convertTo(QImage::Format_RGBA8888);
++        QRhiTextureSubresourceUploadDescription subresDesc(dirtyImage);
+         subresDesc.setDestinationTopLeft(rect.topLeft());
+         QRhiTextureUploadDescription uploadDesc(QRhiTextureUploadEntry(0, 0, subresDesc));
+         resourceUpdates->uploadTexture(m_texture.get(), uploadDesc);
