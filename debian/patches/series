@@ -115,3 +115,4 @@ CVE-2026-131915_qxmlstreamreader-don-t-leak-attribute-defaults-from-doc-to-d.pat
 CVE-2026-141936_cosmetic-stroker-avoid-int-overflow-in-pixel-offset.patch
 CVE-2026-141946_qimage-fix-createalphamask-for-formats-other-than-indexed8-a.patch
 CVE-2026-141939_avoid-integer-overflow-in-image-scale-and-transform.patch
+QTBUG-785193_backingstore-compositor-copy-only-dirty-part-for-upload.patch
