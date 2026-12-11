@@ -1,3 +1,9 @@
+qt6-base (6.8.0+dfsg-0deepin51) unstable; urgency=medium
+
+  * Add CVE-2026-146452, CVE-2026-146466 and CVE-2026-146473 security patches.
+
+ -- zhanghongyuan <zhanghongyuan@uniontech.com>  Fri, 11 Dec 2026 16:13:08 +0800
+
 qt6-base (6.8.0+dfsg-0deepin50) unstable; urgency=medium
 
   * Add QTBUG-785193 security patches.
