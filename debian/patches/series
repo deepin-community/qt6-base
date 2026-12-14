@@ -119,3 +119,4 @@ QTBUG-785193_backingstore-compositor-copy-only-dirty-part-for-upload.patch
 CVE-2026-146452_gif-format-handler-add-minor-hardening-fixes.patch
 CVE-2026-146466_fix-overflow-when-parsing-html-with-large-cell-counts.patch
 CVE-2026-146473_qtextimagehandler-handle-non-finite-and-huge-image-sizes.patch
+CVE-2026-108081_raster-text-don-t-reserve-glyph-cache-space-for-oversized-gl.patch
