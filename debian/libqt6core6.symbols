@@ -88,13 +88,13 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _Z18qt_isCaseSensitiveRK16QFileSystemEntryR19QFileSystemMetaData@Qt_6_PRIVATE_API 6.12.0
  (subst)_Z19qCalculateBlockSize{qptrdiff}{qptrdiff}{qptrdiff}@Qt_6 6.12.0
  _Z19qSetGlobalQHashSeedi@Qt_6 6.12.0
- (arch=amd64)_Z19qint128toBasicLatinni@Qt_6 6.12.0
+ (arch=amd64)_Z19qint128toBasicLatinni@Qt_6 6.12.0-1deepin2
  _Z20processOpenModeFlags6QFlagsIN13QIODeviceBase12OpenModeFlagEE@Qt_6 6.12.0
  _Z20qEnvironmentVariablePKc@Qt_6 6.12.0
  _Z20qEnvironmentVariablePKcRK7QString@Qt_6 6.12.0
  _Z20qt_qFindChild_helperPK7QObject14QAnyStringViewRK11QMetaObject6QFlagsIN2Qt15FindChildOptionEE@Qt_6 6.12.0
  _Z20qt_qFindChild_helperPK7QObjectRK7QStringRK11QMetaObject6QFlagsIN2Qt15FindChildOptionEE@Qt_6 6.12.0
- (arch=amd64)_Z20quint128toBasicLatinoi@Qt_6 6.12.0
+ (arch=amd64)_Z20quint128toBasicLatinoi@Qt_6 6.12.0-1deepin2
  _Z21qRegisterResourceDataiPKhS0_S0_@Qt_6 6.12.0
  _Z21qt_call_post_routinesv@Qt_6 6.12.0
  _Z21qt_cbor_simpletype_id15QCborSimpleType@Qt_6 6.12.0
@@ -113,8 +113,8 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _Z29qRegisterStaticPluginFunction13QStaticPlugin@Qt_6 6.12.0
  (arch=i386)_Z30qt_QMetaEnum_flagDebugOperatorR6QDebugjj@Qt_6 6.12.0
  (arch=i386)_Z30qt_QMetaEnum_flagDebugOperatorR6QDebugjy@Qt_6 6.12.0
- (arch=amd64)_Z30qt_QMetaEnum_flagDebugOperatorR6QDebugmj@Qt_6 6.12.0
- (arch=amd64)_Z30qt_QMetaEnum_flagDebugOperatorR6QDebugmy@Qt_6 6.12.0
+ (arch=amd64)_Z30qt_QMetaEnum_flagDebugOperatorR6QDebugmj@Qt_6 6.12.0-1deepin2
+ (arch=amd64)_Z30qt_QMetaEnum_flagDebugOperatorR6QDebugmy@Qt_6 6.12.0-1deepin2
  _Z30qt_QMetaEnum_flagDebugOperatorR6QDebugyPK11QMetaObjectPKc@Qt_6 6.12.0
  (subst)_Z30qt_QMetaEnum_flagDebugOperatorR6QDebug{size_t}i@Qt_6 6.12.0
  _Z32qEnvironmentVariableIntegerValuePKc@Qt_6 6.12.0
@@ -204,12 +204,12 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _Z9qunsetenvPKc@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListI11QModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- (arch=i386)_ZGVZN9QMetaType21registerConverterImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
+ (optional=templinst|arch=amd64 arm64 i386)_ZGVZN9QMetaType21registerConverterImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0-1deepin2
  _ZGVZN9QMetaType21registerConverterImplI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType21registerConverterImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListI11QModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- (arch=i386)_ZGVZN9QMetaType23registerMutableViewImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
+ (optional=templinst|arch=amd64 arm64 i386)_ZGVZN9QMetaType23registerMutableViewImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0-1deepin2
  _ZGVZN9QMetaType23registerMutableViewImplI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.12.0
  _ZGVZN9QMetaType23registerMutableViewImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS7_EES_S_E10unregister@Qt_6 6.12.0
  (subst)_ZN10QArrayData10deallocateEPS_{qptrdiff}{qptrdiff}@Qt_6 6.12.0
@@ -978,7 +978,7 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZN13QMetaSequence12MetaSequenceI10QByteArrayE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI10QByteArrayEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI11QModelIndexEE5valueE@Qt_6 6.12.0
- (arch=i386)_ZN13QMetaSequence12MetaSequenceI5QListI21QPersistentModelIndexEE5valueE@Qt_6 6.12.0
+ (arch=amd64 arm64 i386)_ZN13QMetaSequence12MetaSequenceI5QListI21QPersistentModelIndexEE5valueE@Qt_6 6.12.0-1deepin2
  _ZN13QMetaSequence12MetaSequenceI5QListI7QStringEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListI8QVariantEE5valueE@Qt_6 6.12.0
  _ZN13QMetaSequence12MetaSequenceI5QListIN2Qt9DayOfWeekEEE5valueE@Qt_6 6.12.0
@@ -1764,7 +1764,7 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZN17QVariantAnimationD1Ev@Qt_6 6.12.0
  _ZN17QVariantAnimationD2Ev@Qt_6 6.12.0
  (arch=i386)_ZN17QtTemporalPattern8supportsE6QFlagsINS_12DateTimePartEE5QSpanIKNS_13TemporalFieldELj4294967295EEb@Qt_6 6.12.0
- (arch=amd64)_ZN17QtTemporalPattern8supportsE6QFlagsINS_12DateTimePartEE5QSpanIKNS_13TemporalFieldELm18446744073709551615EEb@Qt_6 6.12.0
+ (arch=amd64)_ZN17QtTemporalPattern8supportsE6QFlagsINS_12DateTimePartEE5QSpanIKNS_13TemporalFieldELm18446744073709551615EEb@Qt_6 6.12.0-1deepin2
  _ZN18QAbstractAnimation11qt_metacallEN11QMetaObject4CallEiPPv@Qt_6 6.12.0
  _ZN18QAbstractAnimation11qt_metacastEPKc@Qt_6 6.12.0
  _ZN18QAbstractAnimation11updateStateENS_5StateES0_@Qt_6 6.12.0
@@ -1926,7 +1926,7 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  (subst)_ZN18QCryptographicHash7addDataEPKc{qptrdiff}@Qt_6 6.12.0
  _ZN18QCryptographicHash7addDataERK10QByteArray@Qt_6 6.12.0
  (arch=i386)_ZN18QCryptographicHash8hashIntoE5QSpanISt4byteLj4294967295EES0_IK14QByteArrayViewLj4294967295EENS_9AlgorithmE@Qt_6 6.12.0
- (arch=amd64)_ZN18QCryptographicHash8hashIntoE5QSpanISt4byteLm18446744073709551615EES0_IK14QByteArrayViewLm18446744073709551615EENS_9AlgorithmE@Qt_6 6.12.0
+ (arch=amd64)_ZN18QCryptographicHash8hashIntoE5QSpanISt4byteLm18446744073709551615EES0_IK14QByteArrayViewLm18446744073709551615EENS_9AlgorithmE@Qt_6 6.12.0-1deepin2
  _ZN18QCryptographicHashC1ENS_9AlgorithmE@Qt_6 6.12.0
  _ZN18QCryptographicHashC2ENS_9AlgorithmE@Qt_6 6.12.0
  _ZN18QCryptographicHashD1Ev@Qt_6 6.12.0
@@ -2616,13 +2616,13 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZN22QRandomAccessAsyncFile5writeExO10QByteArray@Qt_6_PRIVATE_API 6.12.0
  _ZN22QRandomAccessAsyncFile5writeExRK10QByteArray@Qt_6_PRIVATE_API 6.12.0
  (arch=i386)_ZN22QRandomAccessAsyncFile8readIntoEx5QSpanIKS0_ISt4byteLj4294967295EELj4294967295EE@Qt_6_PRIVATE_API 6.12.0
- (arch=amd64)_ZN22QRandomAccessAsyncFile8readIntoEx5QSpanIKS0_ISt4byteLm18446744073709551615EELm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0
+ (arch=amd64)_ZN22QRandomAccessAsyncFile8readIntoEx5QSpanIKS0_ISt4byteLm18446744073709551615EELm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0-1deepin2
  (arch=i386)_ZN22QRandomAccessAsyncFile8readIntoEx5QSpanISt4byteLj4294967295EE@Qt_6_PRIVATE_API 6.12.0
- (arch=amd64)_ZN22QRandomAccessAsyncFile8readIntoEx5QSpanISt4byteLm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0
+ (arch=amd64)_ZN22QRandomAccessAsyncFile8readIntoEx5QSpanISt4byteLm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0-1deepin2
  (arch=i386)_ZN22QRandomAccessAsyncFile9writeFromEx5QSpanIKS0_IKSt4byteLj4294967295EELj4294967295EE@Qt_6_PRIVATE_API 6.12.0
- (arch=amd64)_ZN22QRandomAccessAsyncFile9writeFromEx5QSpanIKS0_IKSt4byteLm18446744073709551615EELm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0
+ (arch=amd64)_ZN22QRandomAccessAsyncFile9writeFromEx5QSpanIKS0_IKSt4byteLm18446744073709551615EELm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0-1deepin2
  (arch=i386)_ZN22QRandomAccessAsyncFile9writeFromEx5QSpanIKSt4byteLj4294967295EE@Qt_6_PRIVATE_API 6.12.0
- (arch=amd64)_ZN22QRandomAccessAsyncFile9writeFromEx5QSpanIKSt4byteLm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0
+ (arch=amd64)_ZN22QRandomAccessAsyncFile9writeFromEx5QSpanIKSt4byteLm18446744073709551615EE@Qt_6_PRIVATE_API 6.12.0-1deepin2
  _ZN22QRandomAccessAsyncFileC1EP7QObject@Qt_6_PRIVATE_API 6.12.0
  _ZN22QRandomAccessAsyncFileC2EP7QObject@Qt_6_PRIVATE_API 6.12.0
  _ZN22QRandomAccessAsyncFileD0Ev@Qt_6_PRIVATE_API 6.12.0
@@ -2952,7 +2952,7 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  (subst)_ZN26QMessageAuthenticationCode7addDataEPKc{qptrdiff}@Qt_6 6.12.0
  _ZN26QMessageAuthenticationCode7addDataERK10QByteArray@Qt_6 6.12.0
  (arch=i386)_ZN26QMessageAuthenticationCode8hashIntoE5QSpanISt4byteLj4294967295EES0_IK14QByteArrayViewLj4294967295EES3_N18QCryptographicHash9AlgorithmE@Qt_6 6.12.0
- (arch=amd64)_ZN26QMessageAuthenticationCode8hashIntoE5QSpanISt4byteLm18446744073709551615EES0_IK14QByteArrayViewLm18446744073709551615EES3_N18QCryptographicHash9AlgorithmE@Qt_6 6.12.0
+ (arch=amd64)_ZN26QMessageAuthenticationCode8hashIntoE5QSpanISt4byteLm18446744073709551615EES0_IK14QByteArrayViewLm18446744073709551615EES3_N18QCryptographicHash9AlgorithmE@Qt_6 6.12.0-1deepin2
  _ZN26QMessageAuthenticationCodeC1EN18QCryptographicHash9AlgorithmE14QByteArrayView@Qt_6 6.12.0
  _ZN26QMessageAuthenticationCodeC1EN18QCryptographicHash9AlgorithmERK10QByteArray@Qt_6 6.12.0
  _ZN26QMessageAuthenticationCodeC2EN18QCryptographicHash9AlgorithmE14QByteArrayView@Qt_6 6.12.0
@@ -3344,17 +3344,17 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZN7QBufferD0Ev@Qt_6 6.12.0
  _ZN7QBufferD1Ev@Qt_6 6.12.0
  _ZN7QBufferD2Ev@Qt_6 6.12.0
- (arch=i386)_ZN7QIORing14sharedInstanceEv@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORing14submitRequestsEv@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORing14waitForRequestEPNS_16RequestHandleTagE14QDeadlineTimer@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORing16initializeIORingEv@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORing17supportsOperationEN9QtPrivate9OperationE@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORing18GenericRequestType12cleanupExtraEN9QtPrivate9OperationEPv@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORing20queueRequestInternalERNS_18GenericRequestTypeE@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORingC1Ejj@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORingC2Ejj@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORingD1Ev@Qt_6_PRIVATE_API 6.12.0
- (arch=i386)_ZN7QIORingD2Ev@Qt_6_PRIVATE_API 6.12.0
+ (arch=amd64 arm64 i386)_ZN7QIORing14sharedInstanceEv@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORing14submitRequestsEv@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORing14waitForRequestEPNS_16RequestHandleTagE14QDeadlineTimer@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORing16initializeIORingEv@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORing17supportsOperationEN9QtPrivate9OperationE@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORing18GenericRequestType12cleanupExtraEN9QtPrivate9OperationEPv@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORing20queueRequestInternalERNS_18GenericRequestTypeE@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORingC1Ejj@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORingC2Ejj@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORingD1Ev@Qt_6_PRIVATE_API 6.12.0-1deepin2
+ (arch=amd64 arm64 i386)_ZN7QIORingD2Ev@Qt_6_PRIVATE_API 6.12.0-1deepin2
  _ZN7QLatin118convertFromUnicodeEPc11QStringView@Qt_6_PRIVATE_API 6.12.0
  _ZN7QLocale10setDefaultERKS_@Qt_6 6.12.0
  _ZN7QLocale12codeToScriptE11QStringView@Qt_6 6.12.0
@@ -3837,12 +3837,12 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZN8QVariantD2Ev@Qt_6 6.12.0
  _ZN8QVariantaSERKS_@Qt_6 6.12.0
  _ZN8QtFuture19makeReadyVoidFutureEv@Qt_6 6.12.0
- (arch=i386)_ZN8qfloat1610roundtableE@Qt_6 6.12.0
- (arch=i386)_ZN8qfloat1610shifttableE@Qt_6 6.12.0
- (arch=i386)_ZN8qfloat1611offsettableE@Qt_6 6.12.0
- (arch=i386)_ZN8qfloat1613exponenttableE@Qt_6 6.12.0
- (arch=i386)_ZN8qfloat1613mantissatableE@Qt_6 6.12.0
- (arch=i386)_ZN8qfloat169basetableE@Qt_6 6.12.0
+ (arch=amd64 i386)_ZN8qfloat1610roundtableE@Qt_6 6.12.0-1deepin2
+ (arch=amd64 i386)_ZN8qfloat1610shifttableE@Qt_6 6.12.0-1deepin2
+ (arch=amd64 i386)_ZN8qfloat1611offsettableE@Qt_6 6.12.0-1deepin2
+ (arch=amd64 i386)_ZN8qfloat1613exponenttableE@Qt_6 6.12.0-1deepin2
+ (arch=amd64 i386)_ZN8qfloat1613mantissatableE@Qt_6 6.12.0-1deepin2
+ (arch=amd64 i386)_ZN8qfloat169basetableE@Qt_6 6.12.0-1deepin2
  (subst)_ZN9QBitArray4fillEb{qptrdiff}{qptrdiff}@Qt_6 6.12.0
  (subst)_ZN9QBitArray6resizeE{qptrdiff}@Qt_6 6.12.0
  (subst)_ZN9QBitArray8fromBitsEPKc{qptrdiff}@Qt_6 6.12.0
@@ -3963,7 +3963,7 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZN9QIODevice12bytesWrittenEx@Qt_6 6.12.0
  _ZN9QIODevice12readLineDataEPcx@Qt_6 6.12.0
  (arch=i386)_ZN9QIODevice12readLineIntoE5QSpanISt4byteLj4294967295EE@Qt_6 6.12.0
- (arch=amd64)_ZN9QIODevice12readLineIntoE5QSpanISt4byteLm18446744073709551615EE@Qt_6 6.12.0
+ (arch=amd64)_ZN9QIODevice12readLineIntoE5QSpanISt4byteLm18446744073709551615EE@Qt_6 6.12.0-1deepin2
  _ZN9QIODevice12readLineIntoEP10QByteArrayx@Qt_6 6.12.0
  _ZN9QIODevice14setErrorStringERK7QString@Qt_6 6.12.0
  _ZN9QIODevice16channelReadyReadEi@Qt_6 6.12.0
@@ -4799,14 +4799,14 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZN9QtPrivate18ResultIteratorBaseppEv@Qt_6 6.12.0
  _ZN9QtPrivate18convertToLocal8BitE11QStringView@Qt_6 6.12.0
  _ZN9QtPrivate19QByteArrayList_joinEPK5QListI10QByteArrayEPKci@Qt_6 6.12.0
- (arch=amd64)_ZN9QtPrivate19QByteArrayList_joinEPK5QListI10QByteArrayEPKcx@Qt_6 6.12.0
+ (arch=amd64)_ZN9QtPrivate19QByteArrayList_joinEPK5QListI10QByteArrayEPKcx@Qt_6 6.12.0-1deepin2
  _ZN9QtPrivate19QMetaTypeCopyTraits23warnAboutDeprecatedCopyEPKc@Qt_6 6.12.0
  (subst)_ZN9QtPrivate19QStringList_indexOfEPK5QListI7QStringERK18QRegularExpression{qptrdiff}@Qt_6 6.12.0
  (subst)_ZN9QtPrivate19QStringList_indexOfERK5QListI7QStringE11QStringView{qptrdiff}N2Qt15CaseSensitivityE@Qt_6 6.12.0
  (subst)_ZN9QtPrivate19QStringList_indexOfERK5QListI7QStringE13QLatin1String{qptrdiff}N2Qt15CaseSensitivityE@Qt_6 6.12.0
  _ZN9QtPrivate19QVariantTypeCoercer6coerceERK8QVariantRK9QMetaType@Qt_6 6.12.0
  _ZN9QtPrivate19QVariantTypeCoercer7convertERK8QVariantRK9QMetaType@Qt_6 6.12.0
- (arch=i386)_ZN9QtPrivate19testMaxReadWriteLenE@Qt_6 6.12.0
+ (arch=amd64 arm64 i386)_ZN9QtPrivate19testMaxReadWriteLenE@Qt_6 6.12.0-1deepin2
  _ZN9QtPrivate20QPropertyBindingData10setBindingERK23QUntypedPropertyBindingP20QUntypedPropertyDataPFvS5_EPFb9QMetaTypeS5_NS_24QPropertyBindingFunctionEE@Qt_6 6.12.0
  _ZN9QtPrivate20QPropertyBindingData20removeBinding_helperEv@Qt_6 6.12.0
  _ZN9QtPrivate20QPropertyBindingDataC1EOS0_@Qt_6 6.12.0
@@ -6225,7 +6225,7 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZNK27QAbstractFileEngineIterator7filtersEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK27QDynamicPropertyChangeEvent5cloneEv@Qt_6 6.12.0
  _ZNK27QStaticByteArrayMatcherBase9indexOfInEPKcjS1_ii@Qt_6 6.12.0
- (arch=amd64)_ZNK27QStaticByteArrayMatcherBase9indexOfInEPKcmS1_xx@Qt_6 6.12.0
+ (arch=amd64)_ZNK27QStaticByteArrayMatcherBase9indexOfInEPKcmS1_xx@Qt_6 6.12.0-1deepin2
  _ZNK28QConcatenateTablesProxyModel10headerDataEiN2Qt11OrientationEi@Qt_6 6.12.0
  _ZNK28QConcatenateTablesProxyModel10metaObjectEv@Qt_6 6.12.0
  _ZNK28QConcatenateTablesProxyModel11columnCountERK11QModelIndex@Qt_6 6.12.0
@@ -6281,7 +6281,7 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZNK4QDir9entryListERK5QListI7QStringE6QFlagsINS_6FilterEES5_INS_8SortFlagEE@Qt_6 6.12.0
  _ZNK4QDireqERKS_@Qt_6 6.12.0
  _ZNK4QDirixEi@Qt_6 6.12.0
- (arch=amd64)_ZNK4QDirixEx@Qt_6 6.12.0
+ (arch=amd64)_ZNK4QDirixEx@Qt_6 6.12.0-1deepin2
  _ZNK4QUrl10isDetachedEv@Qt_6 6.12.0
  _ZNK4QUrl10isParentOfERKS_@Qt_6 6.12.0
  _ZNK4QUrl10isRelativeEv@Qt_6 6.12.0
@@ -7092,12 +7092,12 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZTIN9QtPrivate15ResultStoreBaseE@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListI11QModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- (arch=i386)_ZTIZN9QMetaType17registerConverterI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
+ (arch=amd64 arm64 i386)_ZTIZN9QMetaType17registerConverterI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0-1deepin2
  _ZTIZN9QMetaType17registerConverterI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType17registerConverterI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS2_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListI11QModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- (arch=i386)_ZTIZN9QMetaType19registerMutableViewI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
+ (arch=amd64 arm64 i386)_ZTIZN9QMetaType19registerMutableViewI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0-1deepin2
  _ZTIZN9QMetaType19registerMutableViewI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.12.0
  _ZTIZN9QMetaType19registerMutableViewI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS2_EEEEbT1_EUlPvSA_E_@Qt_6 6.12.0
  _ZTS10QEventLoop@Qt_6 6.12.0
@@ -7216,12 +7216,12 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZTSN9QtPrivate15ResultStoreBaseE@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEN9QtPrivate34QAssociativeIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListI11QModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
- (arch=i386)_ZTSZN9QMetaType17registerConverterI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
+ (arch=amd64 arm64 i386)_ZTSZN9QMetaType17registerConverterI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS3_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0-1deepin2
  _ZTSZN9QMetaType17registerConverterI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS4_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType17registerConverterI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate33QSequentialIterableConvertFunctorIS2_EEEEbT1_EUlPKvPvE_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEN9QtPrivate38QAssociativeIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListI11QModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
- (arch=i386)_ZTSZN9QMetaType19registerMutableViewI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0
+ (arch=amd64 arm64 i386)_ZTSZN9QMetaType19registerMutableViewI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS3_EEEEbT1_EUlPvSB_E_@Qt_6 6.12.0-1deepin2
  _ZTSZN9QMetaType19registerMutableViewI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS4_EEEEbT1_EUlPvSC_E_@Qt_6 6.12.0
  _ZTSZN9QMetaType19registerMutableViewI5QListIiE9QIterableI13QMetaSequenceEN9QtPrivate37QSequentialIterableMutableViewFunctorIS2_EEEEbT1_EUlPvSA_E_@Qt_6 6.12.0
  _ZTV10QEventLoop@Qt_6 6.12.0
@@ -7339,12 +7339,12 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  _ZTVN9QtPrivate15ResultStoreBaseE@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListI11QModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
- (optional=templinst|arch=i386)_ZZN9QMetaType21registerConverterImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
+ (optional=templinst|arch=amd64 arm64 i386)_ZZN9QMetaType21registerConverterImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0-1deepin2
  _ZZN9QMetaType21registerConverterImplI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType21registerConverterImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPKvPvEES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QHashIi10QByteArrayE9QIterableI16QMetaAssociationEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListI11QModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
- (optional=templinst|arch=i386)_ZZN9QMetaType23registerMutableViewImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0
+ (optional=templinst|arch=amd64 arm64 i386)_ZZN9QMetaType23registerMutableViewImplI5QListI21QPersistentModelIndexE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS8_EES_S_E10unregister@Qt_6 6.12.0-1deepin2
  _ZZN9QMetaType23registerMutableViewImplI5QListIN2Qt9DayOfWeekEE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS9_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QMetaType23registerMutableViewImplI5QListIiE9QIterableI13QMetaSequenceEEEbSt8functionIFbPvS7_EES_S_E10unregister@Qt_6 6.12.0
  _ZZN9QtPrivate16QMetaTypeForTypeI10QByteArrayE10getCopyCtrEvENUlPKNS_18QMetaTypeInterfaceEPvPKvE_4_FUNES5_S6_S8_@Qt_6 6.12.0
@@ -7621,3 +7621,8 @@ libQt6Core.so.6 libqt6core6 #MINVER#
  qt_version_tag_6_7@Qt_6 6.12.0
  qt_version_tag_6_8@Qt_6 6.12.0
  qt_version_tag_6_9@Qt_6 6.12.0
+
+ (arch=amd64)_Z10qvsnprintfPcmPKcP13__va_list_tag@Qt_6 6.12.0-1deepin2
+ (arch=amd64)_ZN7QString9vasprintfEPKcP13__va_list_tag@Qt_6 6.12.0-1deepin2
+ (arch=arm64)_Z10qvsnprintfPcmPKcSt9__va_list@Qt_6 6.12.0-1deepin2
+ (arch=arm64)_ZN7QString9vasprintfEPKcSt9__va_list@Qt_6 6.12.0-1deepin2

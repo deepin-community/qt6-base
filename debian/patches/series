@@ -18,3 +18,34 @@ forkfd_grow_stack_upwards_on_hppa.patch
 enable_skip_plugins.patch
 0001-deepin-sw_64-support.patch
 clone-file-fallback-on-midstream-einval.patch
+
+# Security backports from 6.8 packaging (2026-12, deepin48; order verified via
+# worktree apply; built and verified on arm64/loong64 devices)
+CVE-2026-105943_qauthenticator-pass-spn-to-sspi-for-ntlm.patch
+CVE-2026-134930_qdecompresshelper-don-t-decode-with-a-freed-decoder-after-a.patch
+CVE-2026-134929_qdecompresshelper-reset-the-unread-brotli-output-in-clear.patch
+# CVE-2026-131915 x7 (in-series order matters)
+CVE-2026-131915_qxmlstreamreader-don-t-resolve-the-dtd-before-it-is-complete.patch
+CVE-2026-131915_qxmlstreamreader-clear-entityreferencestack-in-init.patch
+CVE-2026-131915_qxmlstreamreader-clear-entitylength-in-init.patch
+CVE-2026-131915_qxmlstreamreader-fix-entities-leaking-from-one-doc-to-the-ne.patch
+CVE-2026-131915_qxmlstreamreader-fix-parameter-entities-leaking-from-one-doc.patch
+CVE-2026-131915_qxmlstreamreader-don-t-leak-dtd-material-from-one-doc-to-the.patch
+CVE-2026-131915_qxmlstreamreader-don-t-leak-attribute-defaults-from-doc-to-d.patch
+CVE-2026-141936_cosmetic-stroker-avoid-int-overflow-in-pixel-offset.patch
+CVE-2026-141946_qimage-fix-createalphamask-for-formats-other-than-indexed8-a.patch
+CVE-2026-141939_avoid-integer-overflow-in-image-scale-and-transform.patch
+fix-xcb-do-not-delete-input-devices-twice-on-hierarchy-changes.patch
+fix-xcb-read-input-device-names-using-their-length.patch
+
+# Functional patches (8 of 14, per zero-patch defect verification report v6 on
+# aarch64 10.8.12.65; A1 trimmed of QScrollerProperties overrides, B1/D1/E3
+# hunks rewritten for 6.12)
+add-single-finger-to-scroll-under-the-touch-screen.patch
+fix-single-finger-to-scroll-under-the-touch-screen.patch
+QTBUG-85978-85985-QlineEdit-Fix-the-problem-under-the-touch-screen.patch
+add-ivs-variation-selector-support.patch
+fix-ivs-harfbuzz-run-boundaries.patch
+Fix-Optimized-Happy-Eyeballs-processing-in-HTTPS-mode.patch
+fix-orphaned-timer-on-threadchange.patch
+QT_FORCE_OPENGL_TYPE.patch
