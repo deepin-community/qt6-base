@@ -6684,7 +6684,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK13QBackingStore6handleEv@Qt_6 6.12.0
  _ZNK13QBackingStore6windowEv@Qt_6 6.12.0
  _ZNK13QFontEngineFT10glyphCountEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK13QFontEngineFT10glyphIndexEj@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZNK13QFontEngineFT10glyphIndexEj@Qt_6_PRIVATE_API 6.12.0
  _ZNK13QFontEngineFT10propertiesEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK13QFontEngineFT10unlockFaceEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK13QFontEngineFT11synthesizedEv@Qt_6_PRIVATE_API 6.12.0
@@ -7173,7 +7173,7 @@ libQt6Gui.so.6 libqt6gui6 #MINVER#
  _ZNK16QFileSystemModel9mimeTypesEv@Qt_6 6.12.0
  _ZNK16QFileSystemModel9roleNamesEv@Qt_6 6.12.0
  _ZNK16QFontEngineMulti10glyphCountEv@Qt_6_PRIVATE_API 6.12.0
- _ZNK16QFontEngineMulti10glyphIndexEj@Qt_6_PRIVATE_API 6.12.0
+ (optional)_ZNK16QFontEngineMulti10glyphIndexEj@Qt_6_PRIVATE_API 6.12.0
  _ZNK16QFontEngineMulti12emSquareSizeEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK16QFontEngineMulti12maxCharWidthEv@Qt_6_PRIVATE_API 6.12.0
  _ZNK16QFontEngineMulti12stringToCMapEPK5QChariP12QGlyphLayoutPi6QFlagsIN11QFontEngine10ShaperFlagEE@Qt_6_PRIVATE_API 6.12.0

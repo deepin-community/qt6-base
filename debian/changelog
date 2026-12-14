@@ -1,3 +1,19 @@
+qt6-base (6.12.0-1deepin3) unstable; urgency=medium
+
+  * Mark the replaced single-argument glyphIndex overrides optional
+    - The IVS variation-selector backport extends the private API to
+      glyphIndex(uint, uint) and registers the two-argument spelling as a
+      new symbol, but the superseded one-argument entries were left
+      untagged in libqt6gui6.symbols.
+    - dpkg-gensymbols therefore reported
+      _ZNK13QFontEngineFT10glyphIndexEj and
+      _ZNK16QFontEngineMulti10glyphIndexEj as disappeared on both amd64
+      and i386 and dh_makeshlibs aborted the build.
+    - Tag only the two superseded entries optional; the new two-argument
+      symbols remain strictly checked on amd64/arm64.
+
+ -- lichenggang <lichenggang@uniontech.com>  Mon, 14 Dec 2026 19:22:35 +0800
+
 qt6-base (6.12.0-1deepin2) unstable; urgency=medium
 
   * Mark the std::_Sp_counted typeinfo names optional in libqt6test6
