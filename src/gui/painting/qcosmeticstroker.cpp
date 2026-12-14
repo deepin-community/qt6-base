@@ -1,5 +1,6 @@
 // Copyright (C) 2016 The Qt Company Ltd.
 // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+// Qt-Security score:significant reason:default
 
 #include "qcosmeticstroker_p.h"
 #include "private/qpainterpath_p.h"
@@ -144,7 +145,7 @@ inline void drawPixelARGB32(QCosmeticStroker *stroker, int x, int y, int coverag
     if (x < cl.x() || x > cl.right() || y < cl.y() || y > cl.bottom())
         return;
 
-    int offset = x + stroker->ppl*y;
+    const qsizetype offset = x + qsizetype(stroker->ppl) * y;
     uint c = BYTE_MUL(stroker->color, coverage);
     stroker->pixels[offset] = sourceOver(stroker->pixels[offset], c);
 }
@@ -155,7 +156,7 @@ inline void drawPixelARGB32Opaque(QCosmeticStroker *stroker, int x, int y, int)
     if (x < cl.x() || x > cl.right() || y < cl.y() || y > cl.bottom())
         return;
 
-    int offset = x + stroker->ppl*y;
+    const qsizetype offset = x + qsizetype(stroker->ppl) * y;
     stroker->pixels[offset] = sourceOver(stroker->pixels[offset], stroker->color);
 }
 

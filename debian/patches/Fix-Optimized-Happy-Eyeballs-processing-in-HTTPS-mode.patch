@@ -1,15 +1,8 @@
-Author: Tian Shilin<tianshilin@uniontech.com>
-Date:   Thu Oct 04 21:20:24 2025
-Subject:Fix Improve Happy Eyeballs for HTTPS and HTTP/2 to avoid stalls
-Upstream: https://codereview.qt-project.org/c/qt/qtbase/+/680136,https://codereview.qt-project.org/c/qt/qtbase/+/679505
-
----
-
-Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
-===================================================================
---- qt6-base.orig/src/network/access/qhttpnetworkconnection.cpp
-+++ qt6-base/src/network/access/qhttpnetworkconnection.cpp
-@@ -173,14 +173,49 @@ bool QHttpNetworkConnectionPrivate::shou
+diff --git a/src/network/access/qhttpnetworkconnection.cpp b/src/network/access/qhttpnetworkconnection.cpp
+index 6a26921b..42260d67 100644
+--- a/src/network/access/qhttpnetworkconnection.cpp
++++ b/src/network/access/qhttpnetworkconnection.cpp
+@@ -178,14 +178,49 @@ bool QHttpNetworkConnectionPrivate::shouldEmitChannelError(QIODevice *socket)
      // If the IPv4 connection still isn't started we need to start it now.
      if (delayedConnectionTimer.isActive()) {
          delayedConnectionTimer.stop();
@@ -64,7 +57,7 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
      } else {
          if (networkLayerState == HostLookupPending || networkLayerState == IPv4or6) {
              if (channels[otherSocket].isSocketBusy() && (channels[otherSocket].state != QHttpNetworkConnectionChannel::ClosingState)) {
-@@ -195,8 +230,9 @@ bool QHttpNetworkConnectionPrivate::shou
+@@ -200,8 +235,9 @@ bool QHttpNetworkConnectionPrivate::shouldEmitChannelError(QIODevice *socket)
                  emitError = true;
              }
          } else {
@@ -76,7 +69,7 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
                  // First connection worked so this is the second one to complete and it failed.
                  channels[i].close();
                  QMetaObject::invokeMethod(q, "_q_startNextRequest", Qt::QueuedConnection);
-@@ -646,7 +682,8 @@ QHttpNetworkReply* QHttpNetworkConnectio
+@@ -663,7 +699,8 @@ QHttpNetworkReply* QHttpNetworkConnectionPrivate::queueRequest(const QHttpNetwor
      else { // HTTP/2 ('h2' mode)
          if (!pair.second->d_func()->requestIsPrepared)
              prepareRequest(pair);
@@ -86,7 +79,7 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
      }
  
      // For Happy Eyeballs the networkLayerState is set to Unknown
-@@ -671,10 +708,12 @@ QHttpNetworkReply* QHttpNetworkConnectio
+@@ -688,10 +725,12 @@ QHttpNetworkReply* QHttpNetworkConnectionPrivate::queueRequest(const QHttpNetwor
  
  void QHttpNetworkConnectionPrivate::fillHttp2Queue()
  {
@@ -100,7 +93,7 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
      }
  
      highPriorityQueue.clear();
-@@ -682,7 +721,7 @@ void QHttpNetworkConnectionPrivate::fill
+@@ -699,7 +738,7 @@ void QHttpNetworkConnectionPrivate::fillHttp2Queue()
      for (auto &pair : lowPriorityQueue) {
          if (!pair.second->d_func()->requestIsPrepared)
              prepareRequest(pair);
@@ -109,49 +102,18 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
      }
  
      lowPriorityQueue.clear();
-@@ -1079,28 +1118,30 @@ void QHttpNetworkConnectionPrivate::_q_s
+@@ -1103,7 +1142,9 @@ void QHttpNetworkConnectionPrivate::_q_startNextRequest()
      }
      case QHttpNetworkConnection::ConnectionTypeHTTP2Direct:
      case QHttpNetworkConnection::ConnectionTypeHTTP2: {
--        if (channels[0].h2RequestsToSend.isEmpty() && !channels[0].reply
+-        auto &channel = channels[0];
 +        if (h2Index < 0 || h2Index >= channelCount)
 +            return;
-+        if (channels[h2Index].h2RequestsToSend.isEmpty() && !channels[h2Index].reply
++        auto &channel = channels[h2Index];
+         if (channel.h2RequestsToSend.isEmpty() && !channel.reply
              && highPriorityQueue.isEmpty() && lowPriorityQueue.isEmpty()) {
              return;
-         }
- 
-         if (networkLayerState == IPv4)
--            channels[0].networkLayerPreference = QAbstractSocket::IPv4Protocol;
-+            channels[h2Index].networkLayerPreference = QAbstractSocket::IPv4Protocol;
-         else if (networkLayerState == IPv6)
--            channels[0].networkLayerPreference = QAbstractSocket::IPv6Protocol;
--        channels[0].ensureConnection();
--        if (auto *s = channels[0].socket; s
-+            channels[h2Index].networkLayerPreference = QAbstractSocket::IPv6Protocol;
-+        channels[h2Index].ensureConnection();
-+        if (auto *s = channels[h2Index].socket; s
-             && QSocketAbstraction::socketState(s) == QAbstractSocket::ConnectedState
--            && !channels[0].pendingEncrypt) {
--            if (channels[0].h2RequestsToSend.size()) {
--                channels[0].sendRequest();
--            } else if (!channels[0].reply && !channels[0].switchedToHttp2) {
-+            && !channels[h2Index].pendingEncrypt) {
-+            if (channels[h2Index].h2RequestsToSend.size()) {
-+                channels[h2Index].sendRequest();
-+            } else if (!channels[h2Index].reply && !channels[h2Index].switchedToHttp2) {
-                 // This covers an edge-case where we're already connected and the "connected"
-                 // signal was already sent, but we didn't have any request available at the time,
-                 // so it was missed. As such we need to dequeue a request and send it now that we
-                 // have one.
--                dequeueRequest(channels[0].socket);
--                channels[0].sendRequest();
-+                dequeueRequest(channels[h2Index].socket);
-+                channels[h2Index].sendRequest();
-             }
-         }
-         break;
-@@ -1315,12 +1356,18 @@ void QHttpNetworkConnectionPrivate::_q_h
+@@ -1345,12 +1386,18 @@ void QHttpNetworkConnectionPrivate::_q_hostLookupFinished(const QHostInfo &info)
  // connection will then be disconnected.
  void QHttpNetworkConnectionPrivate::startNetworkLayerStateLookup()
  {
@@ -170,7 +132,7 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
  
          channels[0].networkLayerPreference = QAbstractSocket::IPv4Protocol;
          channels[1].networkLayerPreference = QAbstractSocket::IPv6Protocol;
-@@ -1333,6 +1380,7 @@ void QHttpNetworkConnectionPrivate::star
+@@ -1363,6 +1410,7 @@ void QHttpNetworkConnectionPrivate::startNetworkLayerStateLookup()
              channels[0].ensureConnection();
      } else {
          networkLayerState = IPv4or6;
@@ -178,7 +140,7 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
          channels[0].networkLayerPreference = QAbstractSocket::AnyIPProtocol;
          channels[0].ensureConnection();
      }
-@@ -1340,7 +1388,28 @@ void QHttpNetworkConnectionPrivate::star
+@@ -1370,7 +1418,28 @@ void QHttpNetworkConnectionPrivate::startNetworkLayerStateLookup()
  
  void QHttpNetworkConnectionPrivate::networkLayerDetected(QAbstractSocket::NetworkLayerProtocol protocol)
  {
@@ -207,13 +169,13 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection.cpp
          if ((channels[i].networkLayerPreference != protocol) && (channels[i].state == QHttpNetworkConnectionChannel::ConnectingState)) {
              channels[i].close();
          }
-Index: qt6-base/src/network/access/qhttpnetworkconnection_p.h
-===================================================================
---- qt6-base.orig/src/network/access/qhttpnetworkconnection_p.h
-+++ qt6-base/src/network/access/qhttpnetworkconnection_p.h
+diff --git a/src/network/access/qhttpnetworkconnection_p.h b/src/network/access/qhttpnetworkconnection_p.h
+index 3f60c5b3..ddb2e56e 100644
+--- a/src/network/access/qhttpnetworkconnection_p.h
++++ b/src/network/access/qhttpnetworkconnection_p.h
 @@ -261,6 +261,9 @@ public:
-     // early).
-     QNetworkConnectionMonitor connectionMonitor;
+ 
+     QTcpKeepAliveConfiguration tcpKeepAliveConfiguration = {};
  
 +    // HTTP/2 Happy Eyeballs: pre-computed target channel index
 +    int h2Index = 0;
@@ -221,11 +183,11 @@ Index: qt6-base/src/network/access/qhttpnetworkconnection_p.h
      friend class QHttpNetworkConnectionChannel;
  };
  
-Index: qt6-base/src/network/access/qhttpnetworkconnectionchannel.cpp
-===================================================================
---- qt6-base.orig/src/network/access/qhttpnetworkconnectionchannel.cpp
-+++ qt6-base/src/network/access/qhttpnetworkconnectionchannel.cpp
-@@ -887,35 +887,55 @@ void QHttpNetworkConnectionChannel::_q_d
+diff --git a/src/network/access/qhttpnetworkconnectionchannel.cpp b/src/network/access/qhttpnetworkconnectionchannel.cpp
+index 249b2406..8af6b3f2 100644
+--- a/src/network/access/qhttpnetworkconnectionchannel.cpp
++++ b/src/network/access/qhttpnetworkconnectionchannel.cpp
+@@ -946,35 +946,55 @@ void QHttpNetworkConnectionChannel::_q_disconnected()
  
  void QHttpNetworkConnectionChannel::_q_connected_abstract_socket(QAbstractSocket *absSocket)
  {
@@ -297,7 +259,7 @@ Index: qt6-base/src/network/access/qhttpnetworkconnectionchannel.cpp
      }
  
      // improve performance since we get the request sent by the kernel ASAP
-@@ -1229,6 +1249,19 @@ void QHttpNetworkConnectionChannel::_q_e
+@@ -1299,6 +1319,19 @@ void QHttpNetworkConnectionChannel::_q_encrypted()
      QSslSocket *sslSocket = qobject_cast<QSslSocket *>(socket);
      Q_ASSERT(sslSocket);
  

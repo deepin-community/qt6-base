@@ -230,6 +230,36 @@ static const hb_script_t _qtscript_to_hbscript[] = {
     HB_SCRIPT_KAWI,
     HB_SCRIPT_NAG_MUNDARI,
 #endif
+
+    // Unicode 16.0 additions (not present in harfbuzz-ng 9.0.0 and earlier)
+#if !HB_VERSION_ATLEAST(9, 1, 0)
+    hb_script_t(HB_TAG('G','a','r','a')), // Script_Garay
+    hb_script_t(HB_TAG('G','u','k','h')), // Script_GurungKhema
+    hb_script_t(HB_TAG('K','r','a','i')), // Script_KiratRai
+    hb_script_t(HB_TAG('O','n','a','o')), // Script_OlOnal
+    hb_script_t(HB_TAG('S','u','n','u')), // Script_Sunuwar
+    hb_script_t(HB_TAG('T','o','d','r')), // Script_Todhri
+    hb_script_t(HB_TAG('T','u','t','g')), // Script_TuluTigalari
+#else
+    HB_SCRIPT_GARAY,
+    HB_SCRIPT_GURUNG_KHEMA,
+    HB_SCRIPT_KIRAT_RAI,
+    HB_SCRIPT_OL_ONAL,
+    HB_SCRIPT_SUNUWAR,
+    HB_SCRIPT_TODHRI,
+    HB_SCRIPT_TULU_TIGALARI,
+#endif
+#if !HB_VERSION_ATLEAST(11, 5, 0)
+    hb_script_t(HB_TAG('B','e','r','f')), // Script_BeriaErfe
+    hb_script_t(HB_TAG('S','i','d','t')), // Script_Sidetic
+    hb_script_t(HB_TAG('T','a','y','o')), // Script_TaiYo
+    hb_script_t(HB_TAG('T','o','l','s')), // Script_TolongSiki
+#else
+    HB_SCRIPT_BERIA_ERFE,
+    HB_SCRIPT_SIDETIC,
+    HB_SCRIPT_TAI_YO,
+    HB_SCRIPT_TOLONG_SIKI,
+#endif
 };
 static_assert(QChar::ScriptCount == sizeof(_qtscript_to_hbscript) / sizeof(_qtscript_to_hbscript[0]));
 
@@ -454,15 +484,14 @@ _hb_qt_font_get_nominal_glyph(hb_font_t * /*font*/, void *font_data,
 
 static hb_bool_t
 _hb_qt_font_get_variation_glyph(hb_font_t * /*font*/, void *font_data,
-                                hb_codepoint_t unicode, hb_codepoint_t /*variation_selector*/,
+                                hb_codepoint_t unicode, hb_codepoint_t variation_selector,
                                 hb_codepoint_t *glyph,
                                 void * /*user_data*/)
 {
     QFontEngine *fe = static_cast<QFontEngine *>(font_data);
     Q_ASSERT(fe);
 
-    // ### TODO add support for variation selectors
-    *glyph = fe->glyphIndex(unicode);
+    *glyph = fe->glyphIndex(unicode, variation_selector);
 
     return *glyph != 0;
 }

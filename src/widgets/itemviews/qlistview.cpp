@@ -1,6 +1,7 @@
 // Copyright (C) 2016 The Qt Company Ltd.
 // Copyright (C) 2013 Samuel Gaist <samuel.gaist@deltech.ch>
 // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+// Qt-Security score:significant reason:default
 
 #include "qlistview.h"
 
@@ -21,6 +22,7 @@
 #include <qrubberband.h>
 #endif
 #include <qscrollbar.h>
+#include <qscroller.h>
 #include <qstyle.h>
 #include <private/qapplication_p.h>
 #include <private/qlistview_p.h>
@@ -41,7 +43,7 @@ extern bool qt_sendSpontaneousEvent(QObject *receiver, QEvent *event);
     \ingroup advanced
     \inmodule QtWidgets
 
-    \image windows-listview.png
+    \image fusion-listview.png {List of weather icons}
 
     A QListView presents items stored in a model, either as a simple
     non-hierarchical list, or as a collection of icons. This class is used
@@ -132,7 +134,6 @@ extern bool qt_sendSpontaneousEvent(QObject *receiver, QEvent *event);
 */
 
 /*!
-  \since 4.2
   \fn void QListView::indexesMoved(const QModelIndexList &indexes)
 
   This signal is emitted when the specified \a indexes are moved in the view.
@@ -150,6 +151,9 @@ QListView::QListView(QWidget *parent)
     setAttribute(Qt::WA_MacShowFocusRect);
     Q_D(QListView);               // We rely on a qobject_cast for PM_DefaultFrameWidth to change
     d->updateStyledFrameWidths(); // hence we have to force an update now that the object has been constructed
+
+    horizontalScrollBar()->installEventFilter(this);
+    verticalScrollBar()->installEventFilter(this);
 }
 
 /*!
@@ -163,6 +167,9 @@ QListView::QListView(QListViewPrivate &dd, QWidget *parent)
     setAttribute(Qt::WA_MacShowFocusRect);
     Q_D(QListView);               // We rely on a qobject_cast for PM_DefaultFrameWidth to change
     d->updateStyledFrameWidths(); // hence we have to force an update now that the object has been constructed
+
+    horizontalScrollBar()->installEventFilter(this);
+    verticalScrollBar()->installEventFilter(this);
 }
 
 /*!
@@ -355,8 +362,6 @@ int QListView::spacing() const
     set to \l Batched.
 
     The default value is 100.
-
-    \since 4.2
 */
 
 void QListView::setBatchSize(int batchSize)
@@ -583,7 +588,8 @@ void QListViewPrivate::selectAll(QItemSelectionModel::SelectionFlags command)
     QModelIndex topLeft;
     int row = 0;
     const int colCount = model->columnCount(root);
-    for(; row < model->rowCount(root); ++row) {
+    const int rowCount = model->rowCount(root);
+    for ( ; row < rowCount; ++row) {
         if (isHidden(row)) {
             //it might be the end of a selection range
             if (topLeft.isValid()) {
@@ -607,6 +613,12 @@ void QListViewPrivate::selectAll(QItemSelectionModel::SelectionFlags command)
     if (!selection.isEmpty())
         selectionModel->select(selection, command);
 }
+
+/*!
+    \class QListViewPrivate
+    \inmodule QtWidgets
+    \internal
+*/
 
 /*!
   \reimp
@@ -740,6 +752,27 @@ void QListView::rowsAboutToBeRemoved(const QModelIndex &parent, int start, int e
     d->doDelayedItemsLayout();
 }
 
+void QListView::mousePressEvent(QMouseEvent *e)
+{
+    Q_D(QListView);
+
+    if (e->source() == Qt::MouseEventSynthesizedByQt) {
+        if (e->button() == Qt::LeftButton) {
+
+            if (QScroller::hasScroller(this)) {
+                QScroller::scroller(this)->deleteLater();
+            }
+
+            d->touchSlideTimer.start(QApplication::doubleClickInterval(), this);
+        }
+    } else {
+        if (QScroller::hasScroller(this)) {
+            QScroller::scroller(this)->deleteLater();
+        }
+    }
+    QAbstractItemView::mousePressEvent(e);
+}
+
 /*!
   \reimp
 */
@@ -748,6 +781,34 @@ void QListView::mouseMoveEvent(QMouseEvent *e)
     if (!isVisible())
         return;
     Q_D(QListView);
+    if (e->source() == Qt::MouseEventSynthesizedByQt) {
+        if (QScroller::hasScroller(this)) {
+            return;
+        }
+
+        if (d->touchSlideTimer.isActive() && (d->pressedPosition - d->offset() - e->pos()).manhattanLength() > 1.5 * QApplication::startDragDistance()) {
+            // #### move this implementation into a dynamic class
+            if (d->showElasticBand && d->elasticBand.isValid()) {
+                d->viewport->update(d->mapToViewport(d->elasticBand));
+                d->elasticBand = QRect();
+            }
+
+            this->setVerticalScrollMode(ScrollPerPixel);
+            this->setHorizontalScrollMode(ScrollPerPixel);
+            QScroller::grabGesture(this, QScroller::LeftMouseButtonGesture);
+
+            QScroller *scroller = QScroller::scroller(this);
+            scroller->handleInput(QScroller::InputPress, e->localPos(), static_cast<qint64>(e->timestamp()));
+            scroller->handleInput(QScroller::InputMove, e->localPos(), static_cast<qint64>(e->timestamp()));
+            return;
+        }
+
+    } else {
+        if (QScroller::hasScroller(this)) {
+            QScroller::ungrabGesture(this);
+            QScroller::scroller(this)->deleteLater();
+        }
+    }
     QAbstractItemView::mouseMoveEvent(e);
     if (state() == DragSelectingState
         && d->showElasticBand
@@ -820,6 +881,8 @@ void QListView::timerEvent(QTimerEvent *e)
             updateGeometries();
             d->viewport->update();
         }
+    } else if (e->timerId() == d->touchSlideTimer.timerId()) {
+        d->touchSlideTimer.stop();
     }
     QAbstractItemView::timerEvent(e);
 }
@@ -886,8 +949,9 @@ void QListView::dropEvent(QDropEvent *event)
 {
     Q_D(QListView);
 
-    if (event->source() == this && (event->dropAction() == Qt::MoveAction ||
-                                    dragDropMode() == QAbstractItemView::InternalMove)) {
+    const bool moveAction = event->dropAction() == Qt::MoveAction
+                         || dragDropMode() == QAbstractItemView::InternalMove;
+    if (event->source() == this && moveAction) {
         QModelIndex topIndex;
         bool topIndexDropped = false;
         int col = -1;
@@ -913,8 +977,7 @@ void QListView::dropEvent(QDropEvent *event)
 
                 int r = row == -1 ? model()->rowCount() : (dropRow.row() >= 0 ? dropRow.row() : row);
                 bool dataMoved = false;
-                for (int i = 0; i < persIndexes.size(); ++i) {
-                    const QPersistentModelIndex &pIndex = persIndexes.at(i);
+                for (const QPersistentModelIndex &pIndex : std::as_const(persIndexes)) {
                     // only generate a move when not same row or behind itself
                     if (r != pIndex.row() && r != pIndex.row() + 1) {
                         // try to move (preserves selection)
@@ -941,7 +1004,7 @@ void QListView::dropEvent(QDropEvent *event)
 
     if (!d->commonListView->filterDropEvent(event) || !d->dropEventMoved) {
         // icon view didn't move the data, and moveRows not implemented, so fall back to default
-        if (!d->dropEventMoved)
+        if (!d->dropEventMoved && moveAction)
             event->ignore();
         QAbstractItemView::dropEvent(event);
     }
@@ -982,6 +1045,7 @@ void QListView::initViewItemOption(QStyleOptionViewItem *option) const
     if (d->gridSize().isValid()) {
         option->rect.setSize(d->gridSize());
     }
+    option->viewItemPosition = QStyleOptionViewItem::OnlyOne;
 }
 
 
@@ -1002,12 +1066,10 @@ void QListView::paintEvent(QPaintEvent *e)
 
     const QModelIndex current = currentIndex();
     const QModelIndex hover = d->hover;
-    const QAbstractItemModel *itemModel = d->model;
     const QItemSelectionModel *selections = d->selectionModel;
     const bool focus = (hasFocus() || d->viewport->hasFocus()) && current.isValid();
     const bool alternate = d->alternatingColors;
     const QStyle::State state = option.state;
-    const QAbstractItemView::State viewState = this->state();
     const bool enabled = (state & QStyle::State_Enabled) != 0;
 
     bool alternateBase = false;
@@ -1017,38 +1079,25 @@ void QListView::paintEvent(QPaintEvent *e)
         ? qMax(viewport()->size().width(), d->contentsSize().width()) - 2 * d->spacing()
         : qMax(viewport()->size().height(), d->contentsSize().height()) - 2 * d->spacing();
 
-    QList<QModelIndex>::const_iterator end = toBeRendered.constEnd();
-    for (QList<QModelIndex>::const_iterator it = toBeRendered.constBegin(); it != end; ++it) {
-        Q_ASSERT((*it).isValid());
-        option.rect = visualRect(*it);
+    for (const QModelIndex &index : toBeRendered) {
+        Q_ASSERT(index.isValid());
+        option.rect = visualRect(index);
 
         if (flow() == TopToBottom)
             option.rect.setWidth(qMin(maxSize, option.rect.width()));
         else
             option.rect.setHeight(qMin(maxSize, option.rect.height()));
 
+        const bool itemIsEnabled = enabled && index.flags().testFlag(Qt::ItemIsEnabled);
         option.state = state;
-        if (selections && selections->isSelected(*it))
-            option.state |= QStyle::State_Selected;
-        if (enabled) {
-            QPalette::ColorGroup cg;
-            if ((itemModel->flags(*it) & Qt::ItemIsEnabled) == 0) {
-                option.state &= ~QStyle::State_Enabled;
-                cg = QPalette::Disabled;
-            } else {
-                cg = QPalette::Normal;
-            }
-            option.palette.setCurrentColorGroup(cg);
-        }
-        if (focus && current == *it) {
-            option.state |= QStyle::State_HasFocus;
-            if (viewState == EditingState)
-                option.state |= QStyle::State_Editing;
-        }
-        option.state.setFlag(QStyle::State_MouseOver, *it == hover);
+        option.state.setFlag(QStyle::State_Selected, selections && selections->isSelected(index));
+        option.state.setFlag(QStyle::State_Enabled, itemIsEnabled);
+        option.state.setFlag(QStyle::State_HasFocus, focus && current == index);
+        option.state.setFlag(QStyle::State_MouseOver, index == hover);
+        option.palette.setCurrentColorGroup(itemIsEnabled ? QPalette::Normal : QPalette::Disabled);
 
         if (alternate) {
-            int row = (*it).row();
+            int row = index.row();
             if (row != previousRow + 1) {
                 // adjust alternateBase according to rows in the "gap"
                 if (!d->hiddenRows.isEmpty()) {
@@ -1073,7 +1122,7 @@ void QListView::paintEvent(QPaintEvent *e)
             previousRow = row;
         }
 
-        itemDelegateForIndex(*it)->paint(&painter, option, *it);
+        itemDelegateForIndex(index)->paint(&painter, option, index);
     }
 
 #if QT_CONFIG(draganddrop)
@@ -1233,18 +1282,8 @@ QModelIndex QListView::moveCursor(CursorAction cursorAction, Qt::KeyboardModifie
     case MoveUp:
         while (intersectVector.isEmpty()) {
             rect.translate(0, -rect.height());
-            if (rect.bottom() <= 0) {
-#ifdef QT_KEYPAD_NAVIGATION
-                if (QApplicationPrivate::keypadNavigationEnabled()) {
-                    int row = d->batchStartRow() - 1;
-                    while (row >= 0 && d->isHiddenOrDisabled(row))
-                        --row;
-                    if (row >= 0)
-                        return d->model->index(row, d->column, d->root);
-                }
-#endif
+            if (rect.bottom() <= 0)
                 return current;
-            }
             if (rect.top() < 0)
                 rect.setTop(0);
             intersectVector = d->intersectingSet(rect);
@@ -1278,19 +1317,8 @@ QModelIndex QListView::moveCursor(CursorAction cursorAction, Qt::KeyboardModifie
     case MoveDown:
         while (intersectVector.isEmpty()) {
             rect.translate(0, rect.height());
-            if (rect.top() >= contents.height()) {
-#ifdef QT_KEYPAD_NAVIGATION
-                if (QApplicationPrivate::keypadNavigationEnabled()) {
-                    int rowCount = d->model->rowCount(d->root);
-                    int row = 0;
-                    while (row < rowCount && d->isHiddenOrDisabled(row))
-                        ++row;
-                    if (row < rowCount)
-                        return d->model->index(row, d->column, d->root);
-                }
-#endif
+            if (rect.top() >= contents.height())
                 return current;
-            }
             if (rect.bottom() > contents.height())
                 rect.setBottom(contents.height());
             intersectVector = d->intersectingSet(rect);
@@ -1317,8 +1345,6 @@ QRect QListView::rectForIndex(const QModelIndex &index) const
 }
 
 /*!
-    \since 4.1
-
     Sets the contents position of the item at \a index in the model to the given
     \a position.
     If the list view's movement mode is Static or its view mode is ListView,
@@ -1645,7 +1671,6 @@ int QListView::modelColumn() const
 /*!
     \property QListView::uniformItemSizes
     \brief whether all items in the listview have the same size
-    \since 4.1
 
     This property should only be set to true if it is guaranteed that all items
     in the view have the same size. This enables the view to do some
@@ -1668,7 +1693,6 @@ bool QListView::uniformItemSizes() const
 /*!
     \property QListView::wordWrap
     \brief the item text word-wrapping policy
-    \since 4.2
 
     If this property is \c true then the item text is wrapped where
     necessary at word-breaks; otherwise it is not wrapped at all.
@@ -1697,7 +1721,6 @@ bool QListView::wordWrap() const
 /*!
     \property QListView::selectionRectVisible
     \brief if the selection rectangle should be visible
-    \since 4.3
 
     If this property is \c true then the selection rectangle is visible;
     otherwise it will be hidden.
@@ -1753,8 +1776,26 @@ Qt::Alignment QListView::itemAlignment() const
 */
 bool QListView::event(QEvent *e)
 {
+    QScrollEvent *mouseEvent = static_cast<QScrollEvent *>(e);
+    if (mouseEvent->scrollState() == QScrollEvent::ScrollFinished && QScroller::hasScroller(this)) {
+        QScroller::scroller(this)->deleteLater();
+    }
     return QAbstractItemView::event(e);
 }
+
+bool QListView::eventFilter(QObject *obj, QEvent *e)
+{
+
+    if ((obj == horizontalScrollBar() || obj == verticalScrollBar()) && (e->type() == QEvent::MouseButtonPress || e->type() == QEvent::MouseMove)) {
+
+        QMouseEvent *mouseEvent = static_cast<QMouseEvent *>(e);
+        if (QScroller::hasScroller(this)) {
+            QScroller::scroller(this)->deleteLater();
+        }
+    }
+    return QAbstractItemView::eventFilter(obj, e);
+}
+
 
 /*
  * private object implementation
@@ -1800,7 +1841,7 @@ void QListViewPrivate::prepareItemsLayout()
     layoutBounds = QRect(QPoint(), q->maximumViewportSize());
 
     int frameAroundContents = 0;
-    if (q->style()->styleHint(QStyle::SH_ScrollView_FrameOnlyAroundContents)) {
+    if (q->style()->styleHint(QStyle::SH_ScrollView_FrameOnlyAroundContents, nullptr, q)) {
         QStyleOption option;
         option.initFrom(q);
         frameAroundContents = q->style()->pixelMetric(QStyle::PM_DefaultFrameWidth, &option, q) * 2;
@@ -1970,6 +2011,15 @@ bool QListViewPrivate::dropOn(QDropEvent *event, int *dropRow, int *dropCol, QMo
         return static_cast<QListModeViewBase *>(commonListView)->dropOn(event, dropRow, dropCol, dropIndex);
     else
         return QAbstractItemViewPrivate::dropOn(event, dropRow, dropCol, dropIndex);
+}
+#endif
+
+#if QT_CONFIG(accessibility)
+int QListViewPrivate::accessibleChildIndex(const QModelIndex &index) const
+{
+    Q_Q(const QListView);
+    Q_ASSERT(index.isValid());
+    return q->visualIndex(index);
 }
 #endif
 
@@ -3411,11 +3461,12 @@ void QIconModeViewBase::updateContentsSize()
 */
 void QListView::currentChanged(const QModelIndex &current, const QModelIndex &previous)
 {
+    Q_D(const QListView);
     QAbstractItemView::currentChanged(current, previous);
 #if QT_CONFIG(accessibility)
     if (QAccessible::isActive()) {
         if (current.isValid() && hasFocus()) {
-            int entry = visualIndex(current);
+            int entry = d->accessibleChildIndex(current);
             QAccessibleEvent event(this, QAccessible::Focus);
             event.setChild(entry);
             QAccessible::updateAccessibility(&event);
@@ -3431,18 +3482,19 @@ void QListView::selectionChanged(const QItemSelection &selected,
                                  const QItemSelection &deselected)
 {
 #if QT_CONFIG(accessibility)
+    Q_D(const QListView);
     if (QAccessible::isActive()) {
         // ### does not work properly for selection ranges.
         QModelIndex sel = selected.indexes().value(0);
         if (sel.isValid()) {
-            int entry = visualIndex(sel);
+            int entry = d->accessibleChildIndex(sel);
             QAccessibleEvent event(this, QAccessible::SelectionAdd);
             event.setChild(entry);
             QAccessible::updateAccessibility(&event);
         }
         QModelIndex desel = deselected.indexes().value(0);
         if (desel.isValid()) {
-            int entry = visualIndex(desel);
+            int entry = d->accessibleChildIndex(desel);
             QAccessibleEvent event(this, QAccessible::SelectionRemove);
             event.setChild(entry);
             QAccessible::updateAccessibility(&event);

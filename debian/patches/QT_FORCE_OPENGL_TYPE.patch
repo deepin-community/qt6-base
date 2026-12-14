@@ -1,11 +1,8 @@
-Author: Lu YaNing <luyaning@uniontech.com>
-Date:   Thur, 11 Sep 2024 13:50:02 +0800
-Subject: Add QT_FORCE_OPENGL_TYPE
-
-
+diff --git a/src/gui/kernel/qguiapplication.cpp b/src/gui/kernel/qguiapplication.cpp
+index 64fc3679..8b60a33f 100644
 --- a/src/gui/kernel/qguiapplication.cpp
 +++ b/src/gui/kernel/qguiapplication.cpp
-@@ -48,6 +48,7 @@
+@@ -49,6 +49,7 @@
  #include <QtGui/private/qstylehints_p.h>
  #include <QtGui/qinputmethod.h>
  #include <QtGui/qpixmapcache.h>
@@ -13,9 +10,9 @@ Subject: Add QT_FORCE_OPENGL_TYPE
  #include <qpa/qplatforminputcontext.h>
  #include <qpa/qplatforminputcontext_p.h>
  
-@@ -1483,6 +1484,17 @@ void QGuiApplicationPrivate::createPlatf
+@@ -1520,6 +1521,17 @@ void QGuiApplicationPrivate::createPlatformIntegration()
      // Load the platform integration
-     QString platformPluginPath = QString::fromLocal8Bit(qgetenv("QT_QPA_PLATFORM_PLUGIN_PATH"));
+     QString platformPluginPath = qEnvironmentVariable("QT_QPA_PLATFORM_PLUGIN_PATH");
  
 +    QString renderType = QString::fromLocal8Bit(qgetenv("QT_FORCE_OPENGL_TYPE"));
 +    if (!renderType.isEmpty()) {

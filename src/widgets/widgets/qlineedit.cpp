@@ -1,5 +1,6 @@
 // Copyright (C) 2016 The Qt Company Ltd.
 // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+// Qt-Security score:significant reason:default
 
 #include "qlineedit.h"
 #include "qlineedit_p.h"
@@ -41,8 +42,9 @@
 #if QT_CONFIG(itemviews)
 #include "qabstractitemview.h"
 #endif
+#if QT_CONFIG(style_stylesheet)
 #include "private/qstylesheetstyle_p.h"
-
+#endif
 #if QT_CONFIG(shortcut)
 #include "private/qapplication_p.h"
 #include "private/qshortcutmap_p.h"
@@ -84,10 +86,6 @@ void QLineEdit::initStyleOption(QStyleOptionFrame *option) const
     option->state |= QStyle::State_Sunken;
     if (d->control->isReadOnly())
         option->state |= QStyle::State_ReadOnly;
-#ifdef QT_KEYPAD_NAVIGATION
-    if (hasEditFocus())
-        option->state |= QStyle::State_HasEditFocus;
-#endif
     option->features = QStyleOptionFrame::None;
 }
 
@@ -98,7 +96,7 @@ void QLineEdit::initStyleOption(QStyleOptionFrame *option) const
     \ingroup basicwidgets
     \inmodule QtWidgets
 
-    \image windows-lineedit.png
+    \image fusion-lineedit.png {Line edit showing a text greeting}
 
     A line edit allows users to enter and edit a single line of
     plain text with useful editing functions, including undo and redo, cut and
@@ -1473,23 +1471,6 @@ bool QLineEdit::event(QEvent * e)
     } else if (e->type() == QEvent::StyleChange) {
         d->initMouseYThreshold();
     }
-#ifdef QT_KEYPAD_NAVIGATION
-    if (QApplicationPrivate::keypadNavigationEnabled()) {
-        if (e->type() == QEvent::EnterEditFocus) {
-            end(false);
-            d->setCursorVisible(true);
-            d->control->setCursorBlinkEnabled(true);
-        } else if (e->type() == QEvent::LeaveEditFocus) {
-            d->setCursorVisible(false);
-            d->control->setCursorBlinkEnabled(false);
-            if (d->edited && (d->control->hasAcceptableInput()
-                              || d->control->fixup())) {
-                emit editingFinished();
-                d->edited = false;
-            }
-        }
-    }
-#endif
     return QWidget::event(e);
 }
 
@@ -1499,20 +1480,21 @@ void QLineEdit::mousePressEvent(QMouseEvent* e)
 {
     Q_D(QLineEdit);
 
+    if (e->source() == Qt::MouseEventSynthesizedByQt) {
+        d->touchPress = true;
+        if (d->touchPopup)
+            d->touchPopup = false;
+        d->oldPosX = e->globalPosition().x();
+    }
+
     d->mousePressPos = e->position().toPoint();
 
     if (d->sendMouseEventToInputContext(e))
         return;
-    if (e->button() == Qt::RightButton)
+    if (e->button() == Qt::RightButton) {
+        e->ignore();
         return;
-#ifdef QT_KEYPAD_NAVIGATION
-    if (QApplication::QApplicationPrivate() && !hasEditFocus()) {
-        setEditFocus(true);
-        // Get the completion list to pop up.
-        if (d->control->completer())
-            d->control->completer()->complete();
     }
-#endif
     if (d->tripleClickTimer.isActive() && (e->position().toPoint() - d->tripleClick).manhattanLength() <
          QApplication::startDragDistance()) {
         selectAll();
@@ -1531,7 +1513,19 @@ void QLineEdit::mousePressEvent(QMouseEvent* e)
     } else
 #endif
     {
-        d->control->moveCursor(cursor, mark);
+        if (d->touchPress) {
+            d->CurrentCursor = cursor;
+            d->modStateMark = mark;
+            QTimer::singleShot(QApplication::doubleClickInterval(), this, [this]() {
+                Q_D(QLineEdit);
+                if (d->touchPopup) {
+                    d->control->moveCursor(d->CurrentCursor, d->modStateMark);
+                    d->touchPopup = false;
+                }
+            });
+        } else {
+            d->control->moveCursor(cursor, mark);
+        }
     }
 }
 
@@ -1574,6 +1568,26 @@ void QLineEdit::mouseMoveEvent(QMouseEvent * e)
             } else
 #endif
             {
+                if (d->oldPosX == 0) {
+                    d->oldPosX = e->globalPosition().x();
+                    return;
+                }
+
+                if (d->doublePress)
+                    return;
+
+                // Touch jitter: ignore tiny horizontal movements
+                if ((d->touchPress && !d->touchPopup) && (qAbs(e->globalPosition().x() - d->oldPosX) < 1.0)) {
+                    d->oldPosX = e->globalPosition().x();
+                    return;
+                }
+
+                d->oldPosX = e->globalPosition().x();
+
+                // Long press under touch may trigger MouseEventNotSynthesized; filter it
+                if (d->touchPress && (e->globalPosition().x() - (qreal)e->globalPosition().toPoint().x() == 0))
+                    return;
+
                 d->control->moveCursor(d->xToPos(e->position().toPoint().x()), select);
             }
         }
@@ -1587,6 +1601,14 @@ void QLineEdit::mouseMoveEvent(QMouseEvent * e)
 void QLineEdit::mouseReleaseEvent(QMouseEvent* e)
 {
     Q_D(QLineEdit);
+    if (e->source() == Qt::MouseEventSynthesizedByQt && d->touchPress) {
+        d->touchPress = false;
+        d->touchPopup = true;
+        if (d->doublePress) {
+            d->touchPopup = false;
+            d->doublePress = false;
+        }
+    }
     if (d->sendMouseEventToInputContext(e))
         return;
 #if QT_CONFIG(draganddrop)
@@ -1619,6 +1641,8 @@ void QLineEdit::mouseReleaseEvent(QMouseEvent* e)
 void QLineEdit::mouseDoubleClickEvent(QMouseEvent* e)
 {
     Q_D(QLineEdit);
+    if (e->source() == Qt::MouseEventSynthesizedByQt)
+        d->doublePress = true;
 
     if (e->button() == Qt::LeftButton) {
         int position = d->xToPos(e->position().toPoint().x());
@@ -1713,48 +1737,6 @@ void QLineEdit::mouseDoubleClickEvent(QMouseEvent* e)
 void QLineEdit::keyPressEvent(QKeyEvent *event)
 {
     Q_D(QLineEdit);
-    #ifdef QT_KEYPAD_NAVIGATION
-    bool select = false;
-    switch (event->key()) {
-        case Qt::Key_Select:
-            if (QApplicationPrivate::keypadNavigationEnabled()) {
-                if (hasEditFocus()) {
-                    setEditFocus(false);
-                    if (d->control->completer() && d->control->completer()->popup()->isVisible())
-                        d->control->completer()->popup()->hide();
-                    select = true;
-                }
-            }
-            break;
-        case Qt::Key_Back:
-        case Qt::Key_No:
-            if (!QApplicationPrivate::keypadNavigationEnabled() || !hasEditFocus()) {
-                event->ignore();
-                return;
-            }
-            break;
-        default:
-            if (QApplicationPrivate::keypadNavigationEnabled()) {
-                if (!hasEditFocus() && !(event->modifiers() & Qt::ControlModifier)) {
-                    if (!event->text().isEmpty() && event->text().at(0).isPrint()
-                        && !isReadOnly())
-                        setEditFocus(true);
-                    else {
-                        event->ignore();
-                        return;
-                    }
-                }
-            }
-    }
-
-
-
-    if (QApplicationPrivate::keypadNavigationEnabled() && !select && !hasEditFocus()) {
-        setEditFocus(true);
-        if (event->key() == Qt::Key_Select)
-            return; // Just start. No action.
-    }
-#endif
     d->control->processKeyEvent(event);
     if (event->isAccepted())
         d->control->updateCursorBlinking();
@@ -1796,16 +1778,6 @@ void QLineEdit::inputMethodEvent(QInputMethodEvent *e)
         d->updatePasswordEchoEditing(true);
         clear();
     }
-
-#ifdef QT_KEYPAD_NAVIGATION
-    // Focus in if currently in navigation focus on the widget
-    // Only focus in on preedits, to allow input methods to
-    // commit text as they focus out without interfering with focus
-    if (QApplicationPrivate::keypadNavigationEnabled()
-        && hasFocus() && !hasEditFocus()
-        && !e->preeditString().isEmpty())
-        setEditFocus(true);
-#endif
 
     d->control->processInputMethodEvent(e);
 
@@ -1909,19 +1881,12 @@ void QLineEdit::focusInEvent(QFocusEvent *e)
         d->clickCausedFocus = 1;
         updateMicroFocus();
     }
-#ifdef QT_KEYPAD_NAVIGATION
-    if (!QApplicationPrivate::keypadNavigationEnabled() || (hasEditFocus() && ( e->reason() == Qt::PopupFocusReason))) {
-#endif
     d->control->setBlinkingCursorEnabled(true);
     QStyleOptionFrame opt;
     initStyleOption(&opt);
     if ((!hasSelectedText() && d->control->preeditAreaText().isEmpty())
        || style()->styleHint(QStyle::SH_BlinkCursorWhenTextSelected, &opt, this))
         d->setCursorVisible(true);
-#ifdef QT_KEYPAD_NAVIGATION
-        d->control->setCancelText(d->control->text());
-    }
-#endif
 #if QT_CONFIG(completer)
     if (d->control->completer()) {
         d->control->completer()->setWidget(this);
@@ -1949,10 +1914,6 @@ void QLineEdit::focusOutEvent(QFocusEvent *e)
 
     d->setCursorVisible(false);
     d->control->setBlinkingCursorEnabled(false);
-#ifdef QT_KEYPAD_NAVIGATION
-    // editingFinished() is already emitted on LeaveEditFocus
-    if (!QApplicationPrivate::keypadNavigationEnabled())
-#endif
     if (reason != Qt::PopupFocusReason
         || !(QApplication::activePopupWidget() && QApplication::activePopupWidget()->parentWidget() == this)) {
             if (d->edited && (hasAcceptableInput() || d->control->fixup())) {
@@ -1960,9 +1921,6 @@ void QLineEdit::focusOutEvent(QFocusEvent *e)
                 d->edited = false;
             }
     }
-#ifdef QT_KEYPAD_NAVIGATION
-    d->control->setCancelText(QString());
-#endif
 #if QT_CONFIG(completer)
     if (d->control->completer())
         d->disconnectCompleter();
@@ -2068,7 +2026,7 @@ void QLineEdit::paintEvent(QPaintEvent *)
     QPoint topLeft = lineRect.topLeft() - QPoint(d->hscroll, d->control->ascent() - fm.ascent());
 
     // draw text, selections and cursors
-#ifndef QT_NO_STYLE_STYLESHEET
+#if QT_CONFIG(style_stylesheet)
     if (QStyleSheetStyle* cssStyle = qt_styleSheet(style())) {
         cssStyle->styleSheetPalette(this, &panel, &pal);
     }
@@ -2077,9 +2035,6 @@ void QLineEdit::paintEvent(QPaintEvent *)
 
     int flags = QWidgetLineControl::DrawText;
 
-#ifdef QT_KEYPAD_NAVIGATION
-    if (!QApplicationPrivate::keypadNavigationEnabled() || hasEditFocus())
-#endif
     if (d->control->hasSelectedText() || (d->cursorVisible && !d->control->inputMask().isEmpty() && !d->control->isReadOnly())){
         flags |= QWidgetLineControl::DrawSelections;
         // Palette only used for selections/mask and may not be in sync
@@ -2189,6 +2144,10 @@ void QLineEdit::dropEvent(QDropEvent* e)
 */
 void QLineEdit::contextMenuEvent(QContextMenuEvent *event)
 {
+    Q_D(QLineEdit);
+    d->touchPress = false;
+    d->touchPopup = false;
+    d->doublePress = false;
     if (QMenu *menu = createStandardContextMenu()) {
         menu->setAttribute(Qt::WA_DeleteOnClose);
         menu->popup(event->globalPos());

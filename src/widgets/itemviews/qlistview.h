@@ -1,5 +1,6 @@
 // Copyright (C) 2016 The Qt Company Ltd.
 // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+// Qt-Security score:significant reason:default
 
 #ifndef QLISTVIEW_H
 #define QLISTVIEW_H
@@ -108,6 +109,7 @@ protected:
     QListView(QListViewPrivate &, QWidget *parent = nullptr);
 
     bool event(QEvent *e) override;
+    bool eventFilter(QObject *obj, QEvent *e) override;
 
     void scrollContentsBy(int dx, int dy) override;
 
@@ -119,6 +121,7 @@ protected:
     void rowsInserted(const QModelIndex &parent, int start, int end) override;
     void rowsAboutToBeRemoved(const QModelIndex &parent, int start, int end) override;
 
+    void mousePressEvent(QMouseEvent *e) override;
     void mouseMoveEvent(QMouseEvent *e) override;
     void mouseReleaseEvent(QMouseEvent *e) override;
 #if QT_CONFIG(wheelevent)

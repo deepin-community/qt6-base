@@ -1,14 +1,8 @@
-Author: Tian Shilin<tianshilin@uniontech.com>
-Date:   Sun Aug 17 14:20:24 2025
-Subject: fix addsingle finger to scroll under the-touch screen
-
----
-
-Index: qt6-base/src/widgets/itemviews/qlistview.cpp
-===================================================================
---- qt6-base.orig/src/widgets/itemviews/qlistview.cpp
-+++ qt6-base/src/widgets/itemviews/qlistview.cpp
-@@ -21,6 +21,7 @@
+diff --git a/src/widgets/itemviews/qlistview.cpp b/src/widgets/itemviews/qlistview.cpp
+index 0fea1dad..3c1145b9 100644
+--- a/src/widgets/itemviews/qlistview.cpp
++++ b/src/widgets/itemviews/qlistview.cpp
+@@ -22,6 +22,7 @@
  #include <qrubberband.h>
  #endif
  #include <qscrollbar.h>
@@ -26,7 +20,7 @@ Index: qt6-base/src/widgets/itemviews/qlistview.cpp
  }
  
  /*!
-@@ -163,6 +167,9 @@ QListView::QListView(QListViewPrivate &d
+@@ -163,6 +167,9 @@ QListView::QListView(QListViewPrivate &dd, QWidget *parent)
      setAttribute(Qt::WA_MacShowFocusRect);
      Q_D(QListView);               // We rely on a qobject_cast for PM_DefaultFrameWidth to change
      d->updateStyledFrameWidths(); // hence we have to force an update now that the object has been constructed
@@ -36,7 +30,7 @@ Index: qt6-base/src/widgets/itemviews/qlistview.cpp
  }
  
  /*!
-@@ -740,6 +747,29 @@ void QListView::rowsAboutToBeRemoved(con
+@@ -745,6 +752,29 @@ void QListView::rowsAboutToBeRemoved(const QModelIndex &parent, int start, int e
      d->doDelayedItemsLayout();
  }
  
@@ -66,7 +60,7 @@ Index: qt6-base/src/widgets/itemviews/qlistview.cpp
  /*!
    \reimp
  */
-@@ -748,6 +778,40 @@ void QListView::mouseMoveEvent(QMouseEve
+@@ -753,6 +783,32 @@ void QListView::mouseMoveEvent(QMouseEvent *e)
      if (!isVisible())
          return;
      Q_D(QListView);
@@ -80,14 +74,6 @@ Index: qt6-base/src/widgets/itemviews/qlistview.cpp
 +            this->setVerticalScrollMode(ScrollPerPixel);
 +            this->setHorizontalScrollMode(ScrollPerPixel);
 +            QScroller::grabGesture(this, QScroller::LeftMouseButtonGesture);
-+
-+            QScrollerProperties properties = QScroller::scroller(this)->scrollerProperties();
-+            QVariant overshootPolicy = QVariant::fromValue<QScrollerProperties::OvershootPolicy>(QScrollerProperties::OvershootAlwaysOff);
-+            properties.setScrollMetric(QScrollerProperties::VerticalOvershootPolicy, overshootPolicy);
-+            properties.setScrollMetric(QScrollerProperties::HorizontalOvershootPolicy, overshootPolicy);
-+            properties.setScrollMetric(QScrollerProperties::MaximumVelocity, 0.0);
-+            QScroller::scroller(this)->setScrollerProperties(properties);
-+
 +
 +            QScroller *scroller = QScroller::scroller(this);
 +            scroller->handleInput(QScroller::InputPress, e->localPos(), static_cast<qint64>(e->timestamp()));
@@ -107,7 +93,7 @@ Index: qt6-base/src/widgets/itemviews/qlistview.cpp
      QAbstractItemView::mouseMoveEvent(e);
      if (state() == DragSelectingState
          && d->showElasticBand
-@@ -820,6 +884,8 @@ void QListView::timerEvent(QTimerEvent *
+@@ -825,6 +881,8 @@ void QListView::timerEvent(QTimerEvent *e)
              updateGeometries();
              d->viewport->update();
          }
@@ -116,7 +102,7 @@ Index: qt6-base/src/widgets/itemviews/qlistview.cpp
      }
      QAbstractItemView::timerEvent(e);
  }
-@@ -1756,6 +1822,20 @@ bool QListView::event(QEvent *e)
+@@ -1721,6 +1779,20 @@ bool QListView::event(QEvent *e)
      return QAbstractItemView::event(e);
  }
  
@@ -137,11 +123,11 @@ Index: qt6-base/src/widgets/itemviews/qlistview.cpp
  /*
   * private object implementation
   */
-Index: qt6-base/src/widgets/itemviews/qlistview.h
-===================================================================
---- qt6-base.orig/src/widgets/itemviews/qlistview.h
-+++ qt6-base/src/widgets/itemviews/qlistview.h
-@@ -108,6 +108,7 @@ protected:
+diff --git a/src/widgets/itemviews/qlistview.h b/src/widgets/itemviews/qlistview.h
+index 89ecfc35..c58dcb57 100644
+--- a/src/widgets/itemviews/qlistview.h
++++ b/src/widgets/itemviews/qlistview.h
+@@ -109,6 +109,7 @@ protected:
      QListView(QListViewPrivate &, QWidget *parent = nullptr);
  
      bool event(QEvent *e) override;
@@ -149,7 +135,7 @@ Index: qt6-base/src/widgets/itemviews/qlistview.h
  
      void scrollContentsBy(int dx, int dy) override;
  
-@@ -119,6 +120,7 @@ protected:
+@@ -120,6 +121,7 @@ protected:
      void rowsInserted(const QModelIndex &parent, int start, int end) override;
      void rowsAboutToBeRemoved(const QModelIndex &parent, int start, int end) override;
  
@@ -157,11 +143,11 @@ Index: qt6-base/src/widgets/itemviews/qlistview.h
      void mouseMoveEvent(QMouseEvent *e) override;
      void mouseReleaseEvent(QMouseEvent *e) override;
  #if QT_CONFIG(wheelevent)
-Index: qt6-base/src/widgets/itemviews/qlistview_p.h
-===================================================================
---- qt6-base.orig/src/widgets/itemviews/qlistview_p.h
-+++ qt6-base/src/widgets/itemviews/qlistview_p.h
-@@ -424,6 +424,8 @@ public:
+diff --git a/src/widgets/itemviews/qlistview_p.h b/src/widgets/itemviews/qlistview_p.h
+index 7e36887a..4da417ea 100644
+--- a/src/widgets/itemviews/qlistview_p.h
++++ b/src/widgets/itemviews/qlistview_p.h
+@@ -429,6 +429,8 @@ public:
      bool showElasticBand;
  
      Qt::Alignment itemAlignment;

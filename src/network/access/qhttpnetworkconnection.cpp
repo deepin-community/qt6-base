@@ -1,9 +1,11 @@
 // Copyright (C) 2016 The Qt Company Ltd.
 // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+// Qt-Security score:critical reason:network-protocol
 
 #include "qhttpnetworkconnection_p.h"
 #include <private/qabstractsocket_p.h>
 #include "qhttpnetworkconnectionchannel_p.h"
+#include <private/qhttp2protocolhandler_p.h>
 #include "private/qnoncontiguousbytedevice_p.h"
 #include <private/qnetworkrequest_p.h>
 #include <private/qobject_p.h>
@@ -16,7 +18,6 @@
 #include <private/qsocketabstraction_p.h>
 
 #include <qbuffer.h>
-#include <qpair.h>
 #include <qdebug.h>
 #include <qspan.h>
 #include <qvarlengtharray.h>
@@ -112,10 +113,12 @@ void QHttpNetworkConnectionPrivate::pauseConnection()
             else
 #endif
                 QAbstractSocketPrivate::pauseSocketNotifiers(absSocket);
+#if QT_CONFIG(localserver)
         } else if (qobject_cast<QLocalSocket *>(channels[i].socket)) {
             // @todo how would we do this?
 #if 0 // @todo Enable this when there is a debug category for this
             qDebug() << "Should pause socket but there is no way to do it for local sockets";
+#endif
 #endif
         }
     }
@@ -137,9 +140,11 @@ void QHttpNetworkConnectionPrivate::resumeConnection()
             // Resume pending upload if needed
             if (channels[i].state == QHttpNetworkConnectionChannel::WritingState)
                 QMetaObject::invokeMethod(&channels[i], "_q_uploadDataReadyRead", Qt::QueuedConnection);
+#if QT_CONFIG(localserver)
         } else if (qobject_cast<QLocalSocket *>(channels[i].socket)) {
 #if 0 // @todo Enable this when there is a debug category for this
             qDebug() << "Should resume socket but there is no way to do it for local sockets";
+#endif
 #endif
         }
     }
@@ -173,14 +178,49 @@ bool QHttpNetworkConnectionPrivate::shouldEmitChannelError(QIODevice *socket)
     // If the IPv4 connection still isn't started we need to start it now.
     if (delayedConnectionTimer.isActive()) {
         delayedConnectionTimer.stop();
-        channels[otherSocket].ensureConnection();
+        if (otherSocket >= 0 && otherSocket < activeChannelCount)
+            channels[otherSocket].ensureConnection();
     }
 
     if (activeChannelCount < channelCount) {
-        if (networkLayerState == HostLookupPending || networkLayerState == IPv4or6)
-            networkLayerState = QHttpNetworkConnectionPrivate::Unknown;
-        channels[0].close();
-        emitError = true;
+        if (networkLayerState == HostLookupPending || networkLayerState == IPv4or6) {
+            // Happy Eyeballs race (IPv4or6): one address family can fail early while the other
+            // is still connecting/handshaking (especially HTTPS where selected is decided at TLS encrypted()).
+            // Must not terminate the other channel prematurely.
+
+            const bool otherValid = otherSocket >= 0 && otherSocket < activeChannelCount;
+            const bool otherAlive = otherValid
+                    && channels[otherSocket].isSocketBusy()
+                    && (channels[otherSocket].state != QHttpNetworkConnectionChannel::ClosingState);
+
+            if (otherAlive) {
+                // First channel to fail: close only the failing channel and suppress error reporting.
+                // Continue racing with the other channel.
+                channels[i].close();
+                emitError = false;
+            } else {
+                // Both connection attempts failed (or the other is not active/usable).
+                networkLayerState = QHttpNetworkConnectionPrivate::Unknown;
+                channels[i].close();
+                emitError = true;
+            }
+        } else if (networkLayerState == IPv4 || networkLayerState == IPv6) {
+            // Network layer already decided, check if this is the non-winning channel
+            bool anyProtocol = channels[i].networkLayerPreference == QAbstractSocket::AnyIPProtocol;
+            if ((networkLayerState == IPv4 && channels[i].networkLayerPreference != QAbstractSocket::IPv4Protocol && !anyProtocol)
+                || (networkLayerState == IPv6 && channels[i].networkLayerPreference != QAbstractSocket::IPv6Protocol && !anyProtocol)) {
+                // This is the losing channel, just close it without affecting the winning channel
+                channels[i].close();
+                emitError = false;
+            } else {
+                // This is the winning channel that failed
+                channels[i].close();
+                emitError = true;
+            }
+        } else {
+            channels[0].close();
+            emitError = true;
+        }
     } else {
         if (networkLayerState == HostLookupPending || networkLayerState == IPv4or6) {
             if (channels[otherSocket].isSocketBusy() && (channels[otherSocket].state != QHttpNetworkConnectionChannel::ClosingState)) {
@@ -195,8 +235,9 @@ bool QHttpNetworkConnectionPrivate::shouldEmitChannelError(QIODevice *socket)
                 emitError = true;
             }
         } else {
-            if (((networkLayerState == QHttpNetworkConnectionPrivate::IPv4) && (channels[i].networkLayerPreference != QAbstractSocket::IPv4Protocol))
-                || ((networkLayerState == QHttpNetworkConnectionPrivate::IPv6) && (channels[i].networkLayerPreference != QAbstractSocket::IPv6Protocol))) {
+            bool anyProtocol = channels[i].networkLayerPreference == QAbstractSocket::AnyIPProtocol;
+            if (((networkLayerState == QHttpNetworkConnectionPrivate::IPv4) && (channels[i].networkLayerPreference != QAbstractSocket::IPv4Protocol && !anyProtocol))
+                || ((networkLayerState == QHttpNetworkConnectionPrivate::IPv6) && (channels[i].networkLayerPreference != QAbstractSocket::IPv6Protocol && !anyProtocol))) {
                 // First connection worked so this is the second one to complete and it failed.
                 channels[i].close();
                 QMetaObject::invokeMethod(q, "_q_startNextRequest", Qt::QueuedConnection);
@@ -229,6 +270,18 @@ static QByteArray makeAcceptLanguage()
     if (systemLocale.startsWith("en-"_L1))
         return (systemLocale + ",*"_L1).toLatin1();
     return (systemLocale + ",en,*"_L1).toLatin1();
+}
+
+static QStringView removeZoneId(QStringView ipv6HostAddress)
+{
+    const auto zoneIdentfierIndex = ipv6HostAddress.indexOf(u'%');
+    // Only perform a minimal sanity check, as at this point the
+    // ipv6HostAddress was already used successfully to establish the connection.
+    if (zoneIdentfierIndex == -1) {
+        return ipv6HostAddress;
+    }
+
+    return ipv6HostAddress.left(zoneIdentfierIndex);
 }
 
 void QHttpNetworkConnectionPrivate::prepareRequest(HttpMessagePair &messagePair)
@@ -314,7 +367,7 @@ void QHttpNetworkConnectionPrivate::prepareRequest(HttpMessagePair &messagePair)
         QByteArray host;
         if (add.setAddress(hostName)) {
             if (add.protocol() == QAbstractSocket::IPv6Protocol)
-                host = (u'[' + hostName + u']').toLatin1(); //format the ipv6 in the standard way
+                host = (u'[' + removeZoneId(hostName) + u']').toLatin1(); //format the ipv6 in the standard way
             else
                 host = hostName.toLatin1();
 
@@ -626,7 +679,7 @@ QHttpNetworkReply* QHttpNetworkConnectionPrivate::queueRequest(const QHttpNetwor
     reply->setRequest(request);
     reply->d_func()->connection = q;
     reply->d_func()->connectionChannel = &channels[0]; // will have the correct one set later
-    HttpMessagePair pair = qMakePair(request, reply);
+    HttpMessagePair pair = std::pair(request, reply);
 
     if (request.isPreConnect())
         preConnectRequests++;
@@ -646,7 +699,8 @@ QHttpNetworkReply* QHttpNetworkConnectionPrivate::queueRequest(const QHttpNetwor
     else { // HTTP/2 ('h2' mode)
         if (!pair.second->d_func()->requestIsPrepared)
             prepareRequest(pair);
-        channels[0].h2RequestsToSend.insert(request.priority(), pair);
+        if (h2Index >= 0 && h2Index < channelCount)
+            channels[h2Index].h2RequestsToSend.insert(request.priority(), pair);
     }
 
     // For Happy Eyeballs the networkLayerState is set to Unknown
@@ -671,10 +725,12 @@ QHttpNetworkReply* QHttpNetworkConnectionPrivate::queueRequest(const QHttpNetwor
 
 void QHttpNetworkConnectionPrivate::fillHttp2Queue()
 {
+    if (h2Index < 0 || h2Index >= channelCount)
+        return;
     for (auto &pair : highPriorityQueue) {
         if (!pair.second->d_func()->requestIsPrepared)
             prepareRequest(pair);
-        channels[0].h2RequestsToSend.insert(QHttpNetworkRequest::HighPriority, pair);
+        channels[h2Index].h2RequestsToSend.insert(QHttpNetworkRequest::HighPriority, pair);
     }
 
     highPriorityQueue.clear();
@@ -682,7 +738,7 @@ void QHttpNetworkConnectionPrivate::fillHttp2Queue()
     for (auto &pair : lowPriorityQueue) {
         if (!pair.second->d_func()->requestIsPrepared)
             prepareRequest(pair);
-        channels[0].h2RequestsToSend.insert(pair.first.priority(), pair);
+        channels[h2Index].h2RequestsToSend.insert(pair.first.priority(), pair);
     }
 
     lowPriorityQueue.clear();
@@ -999,6 +1055,13 @@ void QHttpNetworkConnectionPrivate::removeReply(QHttpNetworkReply *reply)
             QMetaObject::invokeMethod(q, "_q_startNextRequest", Qt::QueuedConnection);
             return;
         }
+        // Check if the h2 protocol handler already started processing it
+        if ((connectionType == QHttpNetworkConnection::ConnectionTypeHTTP2Direct
+             || channels[i].switchedToHttp2)
+            && channels[i].protocolHandler) {
+            if (channels[i].protocolHandler->tryRemoveReply(reply))
+                return;
+        }
     }
     // remove from the high priority queue
     if (!highPriorityQueue.isEmpty()) {
@@ -1079,28 +1142,36 @@ void QHttpNetworkConnectionPrivate::_q_startNextRequest()
     }
     case QHttpNetworkConnection::ConnectionTypeHTTP2Direct:
     case QHttpNetworkConnection::ConnectionTypeHTTP2: {
-        if (channels[0].h2RequestsToSend.isEmpty() && !channels[0].reply
+        if (h2Index < 0 || h2Index >= channelCount)
+            return;
+        auto &channel = channels[h2Index];
+        if (channel.h2RequestsToSend.isEmpty() && !channel.reply
             && highPriorityQueue.isEmpty() && lowPriorityQueue.isEmpty()) {
             return;
         }
 
         if (networkLayerState == IPv4)
-            channels[0].networkLayerPreference = QAbstractSocket::IPv4Protocol;
+            channel.networkLayerPreference = QAbstractSocket::IPv4Protocol;
         else if (networkLayerState == IPv6)
-            channels[0].networkLayerPreference = QAbstractSocket::IPv6Protocol;
-        channels[0].ensureConnection();
-        if (auto *s = channels[0].socket; s
+            channel.networkLayerPreference = QAbstractSocket::IPv6Protocol;
+        channel.ensureConnection();
+
+        // Connection is going away: hold new requests until the channel reconnects.
+        if (channel.isPendingReconnect())
+            return;
+
+        if (auto *s = channel.socket; s
             && QSocketAbstraction::socketState(s) == QAbstractSocket::ConnectedState
-            && !channels[0].pendingEncrypt) {
-            if (channels[0].h2RequestsToSend.size()) {
-                channels[0].sendRequest();
-            } else if (!channels[0].reply && !channels[0].switchedToHttp2) {
+            && !channel.pendingEncrypt) {
+            if (channel.h2RequestsToSend.size()) {
+                channel.sendRequest();
+            } else if (!channel.reply && !channel.switchedToHttp2) {
                 // This covers an edge-case where we're already connected and the "connected"
                 // signal was already sent, but we didn't have any request available at the time,
                 // so it was missed. As such we need to dequeue a request and send it now that we
                 // have one.
-                dequeueRequest(channels[0].socket);
-                channels[0].sendRequest();
+                dequeueRequest(channel.socket);
+                channel.sendRequest();
             }
         }
         break;
@@ -1315,12 +1386,18 @@ void QHttpNetworkConnectionPrivate::_q_hostLookupFinished(const QHostInfo &info)
 // connection will then be disconnected.
 void QHttpNetworkConnectionPrivate::startNetworkLayerStateLookup()
 {
+    // HTTP/2 Happy Eyeballs: promote activeChannelCount to 2 for dual-stack race
+    if (channelCount >= 2 && activeChannelCount < 2) {
+        activeChannelCount = 2;
+    }
+
     if (activeChannelCount > 1) {
         // At this time all channels should be unconnected.
         Q_ASSERT(!channels[0].isSocketBusy());
         Q_ASSERT(!channels[1].isSocketBusy());
 
         networkLayerState = IPv4or6;
+        h2Index = 0; // Default to IPv4 channel during race
 
         channels[0].networkLayerPreference = QAbstractSocket::IPv4Protocol;
         channels[1].networkLayerPreference = QAbstractSocket::IPv6Protocol;
@@ -1333,6 +1410,7 @@ void QHttpNetworkConnectionPrivate::startNetworkLayerStateLookup()
             channels[0].ensureConnection();
     } else {
         networkLayerState = IPv4or6;
+        h2Index = 0; // Single channel mode, use channel 0
         channels[0].networkLayerPreference = QAbstractSocket::AnyIPProtocol;
         channels[0].ensureConnection();
     }
@@ -1340,7 +1418,28 @@ void QHttpNetworkConnectionPrivate::startNetworkLayerStateLookup()
 
 void QHttpNetworkConnectionPrivate::networkLayerDetected(QAbstractSocket::NetworkLayerProtocol protocol)
 {
+    // Choose winner index (IPv4 -> 0, IPv6 -> 1) and merge H2 queues to the winner
+    int winner = (protocol == QAbstractSocket::IPv4Protocol) ? 0 : 1;
+    // Ensure winner index is within bounds
+    if (winner >= 0 && winner < channelCount) {
+        h2Index = winner; // Update target channel index
+        for (int i = 0; i < activeChannelCount; ++i) {
+            if (i == winner || i >= channelCount)
+                continue;
+            auto &from = channels[i].h2RequestsToSend;
+            if (!from.isEmpty()) {
+                channels[winner].h2RequestsToSend.unite(from);
+                from.clear();
+            }
+        }
+    }
+
     for (int i = 0 ; i < activeChannelCount; ++i) {
+        if (i >= channelCount)
+            continue;
+        // Don't close channels with AnyIPProtocol preference - they accept any protocol
+        if (channels[i].networkLayerPreference == QAbstractSocket::AnyIPProtocol)
+            continue;
         if ((channels[i].networkLayerPreference != protocol) && (channels[i].state == QHttpNetworkConnectionChannel::ConnectingState)) {
             channels[i].close();
         }
@@ -1363,10 +1462,6 @@ QHttpNetworkConnection::QHttpNetworkConnection(quint16 connectionCount, const QS
 {
     Q_D(QHttpNetworkConnection);
     d->init();
-    if (QNetworkConnectionMonitor::isEnabled()) {
-        connect(&d->connectionMonitor, &QNetworkConnectionMonitor::reachabilityChanged,
-                this, &QHttpNetworkConnection::onlineStateChanged, Qt::QueuedConnection);
-    }
 }
 
 QHttpNetworkConnection::~QHttpNetworkConnection()
@@ -1466,6 +1561,18 @@ void QHttpNetworkConnection::setHttp2Parameters(const QHttp2Configuration &param
     d->http2Parameters = params;
 }
 
+QTcpKeepAliveConfiguration QHttpNetworkConnection::tcpKeepAliveParameters() const
+{
+    Q_D(const QHttpNetworkConnection);
+    return d->tcpKeepAliveConfiguration;
+}
+
+void QHttpNetworkConnection::setTcpKeepAliveParameters(QTcpKeepAliveConfiguration config)
+{
+    Q_D(QHttpNetworkConnection);
+    d->tcpKeepAliveConfiguration = config;
+}
+
 // SSL support below
 #ifndef QT_NO_SSL
 void QHttpNetworkConnection::setSslConfiguration(const QSslConfiguration &config)
@@ -1561,9 +1668,6 @@ void QHttpNetworkConnection::onlineStateChanged(bool isOnline)
         channel.emitFinishedWithError(QNetworkReply::TemporaryNetworkFailureError, "Temporary network failure.");
         channel.close();
     }
-
-    // We don't care, this connection is broken from our POV.
-    d->connectionMonitor.stopMonitoring();
 }
 
 #ifndef QT_NO_NETWORKPROXY

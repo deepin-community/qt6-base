@@ -29,6 +29,15 @@
 */
 
 /*!
+    \macro Q_PROCESSOR_SW_64
+    \relates <QtProcessorDetection>
+
+    Defined if the application is compiled for SunWay 64-bit processors.
+
+    \sa QSysInfo::buildCpuArchitecture()
+*/
+
+/*!
     \macro Q_PROCESSOR_ARM
     \relates <QtProcessorDetection>
 
