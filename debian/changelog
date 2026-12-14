@@ -1,3 +1,19 @@
+qt6-base (6.12.0-1deepin4) unstable; urgency=medium
+
+  * Mark the arch-qualified symbols added by the 6.8 backport optional
+    - The backport added nine entries pinned with (arch=amd64) and
+      (arch=amd64 arm64) but without the optional tag, while the LTO
+      build does not export them: an _Rb_tree helper and the NEON
+      rgb888 converter in libqt6gui6, plus the
+      QList<QPersistentModelIndex> MetaSequence/value,
+      registerConverter and registerMutableView typeinfo/lambda family
+      in libqt6widgets6.
+    - dpkg-gensymbols therefore aborted dh_makeshlibs on amd64.
+    - The sibling entries from the same commit already carry
+      (optional=templinst|arch=...); tag the nine missed ones too.
+
+ -- lichenggang <lichenggang@uniontech.com>  Mon, 14 Dec 2026 20:25:17 +0800
+
 qt6-base (6.12.0-1deepin3) unstable; urgency=medium
 
   * Mark the replaced single-argument glyphIndex overrides optional
