@@ -1505,11 +1505,22 @@ bool QObject::event(QEvent *e)
                 Q_ASSERT_X(res, Q_FUNC_INFO,
                            "QAbstractEventDispatcher::unregisterTimers() returned false,"
                            " but there are timers associated with this object.");
-                auto reRegisterTimers = [this, timers = std::move(timers)]() {
+                auto reRegisterTimers = [this, d, timers = std::move(timers)]() {
                     QAbstractEventDispatcher *eventDispatcher =
-                            d_func()->threadData.loadRelaxed()->eventDispatcher.loadRelaxed();
-                    for (const auto &ti : timers)
+                            d->threadData.loadRelaxed()->eventDispatcher.loadRelaxed();
+                    if (!eventDispatcher)
+                        return;
+                    for (const auto &ti : timers) {
+                        // The timer may have been stopped (killTimer()) while this
+                        // functor was queued in the migration window. Only
+                        // re-register timers the object still owns; a stopped
+                        // timer must stay stopped.
+                        if (!d->extraData
+                            || !d->extraData->runningTimers.contains(ti.timerId)) {
+                            continue;
+                        }
                         eventDispatcher->registerTimer(ti.timerId, ti.interval, ti.timerType, this);
+                    }
                 };
                 QMetaObject::invokeMethod(this, std::move(reRegisterTimers), Qt::QueuedConnection);
             }

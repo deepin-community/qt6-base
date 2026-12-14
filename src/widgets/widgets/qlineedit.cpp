@@ -1480,6 +1480,13 @@ void QLineEdit::mousePressEvent(QMouseEvent* e)
 {
     Q_D(QLineEdit);
 
+    if (e->source() == Qt::MouseEventSynthesizedByQt) {
+        d->touchPress = true;
+        if (d->touchPopup)
+            d->touchPopup = false;
+        d->oldPosX = e->globalPosition().x();
+    }
+
     d->mousePressPos = e->position().toPoint();
 
     if (d->sendMouseEventToInputContext(e))
@@ -1506,7 +1513,19 @@ void QLineEdit::mousePressEvent(QMouseEvent* e)
     } else
 #endif
     {
-        d->control->moveCursor(cursor, mark);
+        if (d->touchPress) {
+            d->CurrentCursor = cursor;
+            d->modStateMark = mark;
+            QTimer::singleShot(QApplication::doubleClickInterval(), this, [this]() {
+                Q_D(QLineEdit);
+                if (d->touchPopup) {
+                    d->control->moveCursor(d->CurrentCursor, d->modStateMark);
+                    d->touchPopup = false;
+                }
+            });
+        } else {
+            d->control->moveCursor(cursor, mark);
+        }
     }
 }
 
@@ -1549,6 +1568,26 @@ void QLineEdit::mouseMoveEvent(QMouseEvent * e)
             } else
 #endif
             {
+                if (d->oldPosX == 0) {
+                    d->oldPosX = e->globalPosition().x();
+                    return;
+                }
+
+                if (d->doublePress)
+                    return;
+
+                // Touch jitter: ignore tiny horizontal movements
+                if ((d->touchPress && !d->touchPopup) && (qAbs(e->globalPosition().x() - d->oldPosX) < 1.0)) {
+                    d->oldPosX = e->globalPosition().x();
+                    return;
+                }
+
+                d->oldPosX = e->globalPosition().x();
+
+                // Long press under touch may trigger MouseEventNotSynthesized; filter it
+                if (d->touchPress && (e->globalPosition().x() - (qreal)e->globalPosition().toPoint().x() == 0))
+                    return;
+
                 d->control->moveCursor(d->xToPos(e->position().toPoint().x()), select);
             }
         }
@@ -1562,6 +1601,14 @@ void QLineEdit::mouseMoveEvent(QMouseEvent * e)
 void QLineEdit::mouseReleaseEvent(QMouseEvent* e)
 {
     Q_D(QLineEdit);
+    if (e->source() == Qt::MouseEventSynthesizedByQt && d->touchPress) {
+        d->touchPress = false;
+        d->touchPopup = true;
+        if (d->doublePress) {
+            d->touchPopup = false;
+            d->doublePress = false;
+        }
+    }
     if (d->sendMouseEventToInputContext(e))
         return;
 #if QT_CONFIG(draganddrop)
@@ -1594,6 +1641,8 @@ void QLineEdit::mouseReleaseEvent(QMouseEvent* e)
 void QLineEdit::mouseDoubleClickEvent(QMouseEvent* e)
 {
     Q_D(QLineEdit);
+    if (e->source() == Qt::MouseEventSynthesizedByQt)
+        d->doublePress = true;
 
     if (e->button() == Qt::LeftButton) {
         int position = d->xToPos(e->position().toPoint().x());
@@ -2095,6 +2144,10 @@ void QLineEdit::dropEvent(QDropEvent* e)
 */
 void QLineEdit::contextMenuEvent(QContextMenuEvent *event)
 {
+    Q_D(QLineEdit);
+    d->touchPress = false;
+    d->touchPopup = false;
+    d->doublePress = false;
     if (QMenu *menu = createStandardContextMenu()) {
         menu->setAttribute(Qt::WA_DeleteOnClose);
         menu->popup(event->globalPos());

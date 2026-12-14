@@ -8,6 +8,8 @@
 // main part: processor type
 #if defined(Q_PROCESSOR_ALPHA)
 #  define ARCH_PROCESSOR "alpha"
+#elif defined(Q_PROCESSOR_SW_64)
+#  define ARCH_PROCESSOR "sw_64"
 #elif defined(Q_PROCESSOR_ARM_32)
 #  define ARCH_PROCESSOR "arm"
 #elif defined(Q_PROCESSOR_ARM_64)

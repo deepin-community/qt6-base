@@ -146,6 +146,10 @@
 // #elif defined(__bfin__)
 // #  define Q_PROCESSOR_BLACKFIN
 // #  define Q_BYTE_ORDER Q_LITTLE_ENDIAN
+#elif defined(__sw_64__)
+#  define Q_PROCESSOR_SW_64
+#  define Q_BYTE_ORDER Q_LITTLE_ENDIAN
+#  define Q_PROCESSOR_WORDSIZE 8
 
 /*
     PA-RISC family, no revisions or variants
@@ -316,12 +320,12 @@
 
     SuperH is bi-endian, use endianness auto-detection implemented below.
 */
-// #elif defined(__sh__)
-// #  define Q_PROCESSOR_SH
-// #  if defined(__sh4a__)
-// #    define Q_PROCESSOR_SH_4A
-// #  endif
-// Q_BYTE_ORDER not defined, use endianness auto-detection
+#elif defined(__sh__)
+#  define Q_PROCESSOR_SH
+#  if defined(__sh4a__)
+#    define Q_PROCESSOR_SH_4A
+#  endif
+#  define Q_BYTE_ORDER Q_LITTLE_ENDIAN
 
 /*
     SPARC family, optional revision: V9
@@ -334,7 +338,7 @@
 #  if defined(__sparc_v9__) || defined(__sparcv9)
 #    define Q_PROCESSOR_SPARC_V9
 #  endif
-#  if defined(__sparc64__)
+#  if defined(__sparc64__) || defined(__arch64__)
 #    define Q_PROCESSOR_SPARC_64
 #  endif
 #  define Q_BYTE_ORDER Q_BIG_ENDIAN

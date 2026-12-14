@@ -486,7 +486,8 @@ void QXcbConnection::xi2SetupDevices()
         switch (deviceInfo->type) {
         case XCB_INPUT_DEVICE_TYPE_MASTER_KEYBOARD: {
             if (newOrKeep(deviceInfo->deviceid)) {
-                auto dev = new QInputDevice(QString::fromUtf8(xcb_input_xi_device_info_name(deviceInfo)),
+                auto dev = new QInputDevice(QString::fromUtf8(xcb_input_xi_device_info_name(deviceInfo),
+                                                              xcb_input_xi_device_info_name_length(deviceInfo)),
                                             deviceInfo->deviceid, QInputDevice::DeviceType::Keyboard,
                                             QString::number(deviceInfo->deviceid << 16 | deviceInfo->attachment, 16), this);
                 QWindowSystemInterface::registerInputDevice(dev);
@@ -495,7 +496,9 @@ void QXcbConnection::xi2SetupDevices()
         case XCB_INPUT_DEVICE_TYPE_MASTER_POINTER: {
             m_xiMasterPointerIds.append(deviceInfo->deviceid);
             if (newOrKeep(deviceInfo->deviceid)) {
-                auto dev = new QXcbScrollingDevice(QString::fromUtf8(xcb_input_xi_device_info_name(deviceInfo)), deviceInfo->deviceid,
+                auto dev = new QXcbScrollingDevice(QString::fromUtf8(xcb_input_xi_device_info_name(deviceInfo),
+                                                                     xcb_input_xi_device_info_name_length(deviceInfo)),
+                                                   deviceInfo->deviceid,
                                    QInputDevice::Capability::Position | QInputDevice::Capability::Scroll | QInputDevice::Capability::Hover,
                                    32, QString::number(deviceInfo->attachment << 16 | deviceInfo->deviceid, 16), this);
                 QWindowSystemInterface::registerInputDevice(dev);
@@ -528,7 +531,8 @@ void QXcbConnection::xi2SetupDevices()
                 QInputDevice *master = const_cast<QInputDevice *>(QInputDevicePrivate::fromId(deviceInfo->attachment));
                 Q_ASSERT(master);
                 QWindowSystemInterface::registerInputDevice(new QInputDevice(
-                    QString::fromUtf8(xcb_input_xi_device_info_name(deviceInfo)), deviceInfo->deviceid,
+                    QString::fromUtf8(xcb_input_xi_device_info_name(deviceInfo),
+                                      xcb_input_xi_device_info_name_length(deviceInfo)), deviceInfo->deviceid,
                     QInputDevice::DeviceType::Keyboard, master->seatName(), master));
             }
         } break;
@@ -543,6 +547,18 @@ void QXcbConnection::xi2SetupDevices()
         const auto id = (*it)->systemId();
         m_xiSlavePointerIds.removeAll(id);
         m_touchDevices.remove(id);
+    }
+    // A master is the QObject parent of its slaves, so deleting it deletes them
+    // too. Slaves that X no longer attaches stay in previousDevices (the query
+    // loops above skip XCB_INPUT_DEVICE_TYPE_FLOATING_SLAVE), so deleting the
+    // master would destroy them and qDeleteAll would then delete the same
+    // pointers again, corrupting the heap. Drop the children of removed devices
+    // first; walk backwards so that removeAt() does not invalidate the
+    // iteration.
+    for (qsizetype i = previousDevices.size() - 1; i >= 0; --i) {
+        const auto *parentDevice = qobject_cast<const QInputDevice *>(previousDevices.at(i)->parent());
+        if (parentDevice && previousDevices.contains(parentDevice))
+            previousDevices.removeAt(i);
     }
     qDeleteAll(previousDevices);
 

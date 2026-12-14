@@ -484,15 +484,14 @@ _hb_qt_font_get_nominal_glyph(hb_font_t * /*font*/, void *font_data,
 
 static hb_bool_t
 _hb_qt_font_get_variation_glyph(hb_font_t * /*font*/, void *font_data,
-                                hb_codepoint_t unicode, hb_codepoint_t /*variation_selector*/,
+                                hb_codepoint_t unicode, hb_codepoint_t variation_selector,
                                 hb_codepoint_t *glyph,
                                 void * /*user_data*/)
 {
     QFontEngine *fe = static_cast<QFontEngine *>(font_data);
     Q_ASSERT(fe);
 
-    // ### TODO add support for variation selectors
-    *glyph = fe->glyphIndex(unicode);
+    *glyph = fe->glyphIndex(unicode, variation_selector);
 
     return *glyph != 0;
 }

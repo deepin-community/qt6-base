@@ -2396,11 +2396,20 @@ void QFontEngineFT::addGlyphsToPath(glyph_t *glyphs, QFixedPoint *positions, int
     unlockFace();
 }
 
-glyph_t QFontEngineFT::glyphIndex(uint ucs4) const
+glyph_t QFontEngineFT::glyphIndex(uint ucs4, uint variationSelector) const
 {
+    FT_Face face = freetype->face;
+
+    // Handle variation selectors (IVS - Ideographic Variation Sequences)
+    if (variationSelector != 0) {
+        FT_UInt variantGlyph = FT_Face_GetCharVariantIndex(face, ucs4, variationSelector);
+        if (variantGlyph != 0)
+            return variantGlyph;
+        // Fall back to base character if variant not found
+    }
+
     glyph_t glyph = ucs4 < QFreetypeFace::cmapCacheSize ? freetype->cmapCache[ucs4] : 0;
     if (glyph == 0) {
-        FT_Face face = freetype->face;
         glyph = FT_Get_Char_Index(face, ucs4);
         if (glyph == 0) {
             // Certain fonts don't have no-break space and tab,

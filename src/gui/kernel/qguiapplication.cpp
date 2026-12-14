@@ -49,6 +49,7 @@
 #include <QtGui/private/qstylehints_p.h>
 #include <QtGui/qinputmethod.h>
 #include <QtGui/qpixmapcache.h>
+#include <QtGui/QSurfaceFormat>
 #include <qpa/qplatforminputcontext.h>
 #include <qpa/qplatforminputcontext_p.h>
 
@@ -1520,6 +1521,17 @@ void QGuiApplicationPrivate::createPlatformIntegration()
     // Load the platform integration
     QString platformPluginPath = qEnvironmentVariable("QT_QPA_PLATFORM_PLUGIN_PATH");
 
+    QString renderType = QString::fromLocal8Bit(qgetenv("QT_FORCE_OPENGL_TYPE"));
+    if (!renderType.isEmpty()) {
+        QSurfaceFormat format = QSurfaceFormat::defaultFormat();
+
+        if (renderType == "OpenGL"_L1)
+            format.setRenderableType(QSurfaceFormat::OpenGL);
+        else if (renderType == "OpenGLES"_L1)
+            format.setRenderableType(QSurfaceFormat::OpenGLES);
+
+        QSurfaceFormat::setDefaultFormat(format);
+    }
 
     QByteArray platformName;
 #ifdef QT_QPA_DEFAULT_PLATFORM_NAME

@@ -56,7 +56,7 @@
 # define __NR_inotify_add_watch 285
 # define __NR_inotify_rm_watch  286
 # define __NR_inotify_init1     324
-#elif defined (__alpha__)
+#elif defined (__alpha__) || defined (__sw_64__)
 # define __NR_inotify_init      444
 # define __NR_inotify_add_watch 445
 # define __NR_inotify_rm_watch  446

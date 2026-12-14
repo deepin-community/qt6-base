@@ -229,6 +229,13 @@ void QLineEditPrivate::init(const QString& txt)
 
     q->setAttribute(Qt::WA_MacShowFocusRect);
 
+    touchPress = false;
+    touchPopup = false;
+    doublePress = false;
+    oldPosX = 0;
+    CurrentCursor = 0;
+    modStateMark = false;
+
     initMouseYThreshold();
 }
 

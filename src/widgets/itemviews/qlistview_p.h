@@ -429,6 +429,8 @@ public:
     bool showElasticBand;
 
     Qt::Alignment itemAlignment;
+    QBasicTimer touchSlideTimer;
+
 };
 
 // inline implementations

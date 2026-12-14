@@ -22,6 +22,7 @@
 #include <qrubberband.h>
 #endif
 #include <qscrollbar.h>
+#include <qscroller.h>
 #include <qstyle.h>
 #include <private/qapplication_p.h>
 #include <private/qlistview_p.h>
@@ -150,6 +151,9 @@ QListView::QListView(QWidget *parent)
     setAttribute(Qt::WA_MacShowFocusRect);
     Q_D(QListView);               // We rely on a qobject_cast for PM_DefaultFrameWidth to change
     d->updateStyledFrameWidths(); // hence we have to force an update now that the object has been constructed
+
+    horizontalScrollBar()->installEventFilter(this);
+    verticalScrollBar()->installEventFilter(this);
 }
 
 /*!
@@ -163,6 +167,9 @@ QListView::QListView(QListViewPrivate &dd, QWidget *parent)
     setAttribute(Qt::WA_MacShowFocusRect);
     Q_D(QListView);               // We rely on a qobject_cast for PM_DefaultFrameWidth to change
     d->updateStyledFrameWidths(); // hence we have to force an update now that the object has been constructed
+
+    horizontalScrollBar()->installEventFilter(this);
+    verticalScrollBar()->installEventFilter(this);
 }
 
 /*!
@@ -745,6 +752,27 @@ void QListView::rowsAboutToBeRemoved(const QModelIndex &parent, int start, int e
     d->doDelayedItemsLayout();
 }
 
+void QListView::mousePressEvent(QMouseEvent *e)
+{
+    Q_D(QListView);
+
+    if (e->source() == Qt::MouseEventSynthesizedByQt) {
+        if (e->button() == Qt::LeftButton) {
+
+            if (QScroller::hasScroller(this)) {
+                QScroller::scroller(this)->deleteLater();
+            }
+
+            d->touchSlideTimer.start(QApplication::doubleClickInterval(), this);
+        }
+    } else {
+        if (QScroller::hasScroller(this)) {
+            QScroller::scroller(this)->deleteLater();
+        }
+    }
+    QAbstractItemView::mousePressEvent(e);
+}
+
 /*!
   \reimp
 */
@@ -753,6 +781,34 @@ void QListView::mouseMoveEvent(QMouseEvent *e)
     if (!isVisible())
         return;
     Q_D(QListView);
+    if (e->source() == Qt::MouseEventSynthesizedByQt) {
+        if (QScroller::hasScroller(this)) {
+            return;
+        }
+
+        if (d->touchSlideTimer.isActive() && (d->pressedPosition - d->offset() - e->pos()).manhattanLength() > 1.5 * QApplication::startDragDistance()) {
+            // #### move this implementation into a dynamic class
+            if (d->showElasticBand && d->elasticBand.isValid()) {
+                d->viewport->update(d->mapToViewport(d->elasticBand));
+                d->elasticBand = QRect();
+            }
+
+            this->setVerticalScrollMode(ScrollPerPixel);
+            this->setHorizontalScrollMode(ScrollPerPixel);
+            QScroller::grabGesture(this, QScroller::LeftMouseButtonGesture);
+
+            QScroller *scroller = QScroller::scroller(this);
+            scroller->handleInput(QScroller::InputPress, e->localPos(), static_cast<qint64>(e->timestamp()));
+            scroller->handleInput(QScroller::InputMove, e->localPos(), static_cast<qint64>(e->timestamp()));
+            return;
+        }
+
+    } else {
+        if (QScroller::hasScroller(this)) {
+            QScroller::ungrabGesture(this);
+            QScroller::scroller(this)->deleteLater();
+        }
+    }
     QAbstractItemView::mouseMoveEvent(e);
     if (state() == DragSelectingState
         && d->showElasticBand
@@ -825,6 +881,8 @@ void QListView::timerEvent(QTimerEvent *e)
             updateGeometries();
             d->viewport->update();
         }
+    } else if (e->timerId() == d->touchSlideTimer.timerId()) {
+        d->touchSlideTimer.stop();
     }
     QAbstractItemView::timerEvent(e);
 }
@@ -1718,8 +1776,26 @@ Qt::Alignment QListView::itemAlignment() const
 */
 bool QListView::event(QEvent *e)
 {
+    QScrollEvent *mouseEvent = static_cast<QScrollEvent *>(e);
+    if (mouseEvent->scrollState() == QScrollEvent::ScrollFinished && QScroller::hasScroller(this)) {
+        QScroller::scroller(this)->deleteLater();
+    }
     return QAbstractItemView::event(e);
 }
+
+bool QListView::eventFilter(QObject *obj, QEvent *e)
+{
+
+    if ((obj == horizontalScrollBar() || obj == verticalScrollBar()) && (e->type() == QEvent::MouseButtonPress || e->type() == QEvent::MouseMove)) {
+
+        QMouseEvent *mouseEvent = static_cast<QMouseEvent *>(e);
+        if (QScroller::hasScroller(this)) {
+            QScroller::scroller(this)->deleteLater();
+        }
+    }
+    return QAbstractItemView::eventFilter(obj, e);
+}
+
 
 /*
  * private object implementation

@@ -1468,7 +1468,15 @@ void QTextEngine::shapeText(int item) const
     if (fontEngine->type() == QFontEngine::Multi) {
         uint lastEngine = ~0u;
         for (int i = 0, glyph_pos = 0; i < itemLength; ++i, ++glyph_pos) {
-            const uint engineIdx = initialGlyphs.glyphs[glyph_pos] >> 24;
+            uint engineIdx = initialGlyphs.glyphs[glyph_pos] >> 24;
+
+            if (QChar::isHighSurrogate(string[i]) && i + 1 < itemLength && QChar::isLowSurrogate(string[i + 1])) {
+                const uint ucs4 = QChar::surrogateToUcs4(string[i], string[i + 1]);
+                const bool isIvsVariationSelector = (ucs4 >= 0xE0100 && ucs4 <= 0xE01EF);
+                if (isIvsVariationSelector && lastEngine != ~0u)
+                    engineIdx = lastEngine;
+            }
+
             if (lastEngine != engineIdx) {
                 itemBoundaries.push_back(i);
                 itemBoundaries.push_back(glyph_pos);

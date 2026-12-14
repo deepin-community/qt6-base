@@ -109,6 +109,7 @@ protected:
     QListView(QListViewPrivate &, QWidget *parent = nullptr);
 
     bool event(QEvent *e) override;
+    bool eventFilter(QObject *obj, QEvent *e) override;
 
     void scrollContentsBy(int dx, int dy) override;
 
@@ -120,6 +121,7 @@ protected:
     void rowsInserted(const QModelIndex &parent, int start, int end) override;
     void rowsAboutToBeRemoved(const QModelIndex &parent, int start, int end) override;
 
+    void mousePressEvent(QMouseEvent *e) override;
     void mouseMoveEvent(QMouseEvent *e) override;
     void mouseReleaseEvent(QMouseEvent *e) override;
 #if QT_CONFIG(wheelevent)

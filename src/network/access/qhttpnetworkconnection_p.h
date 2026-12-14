@@ -261,6 +261,9 @@ public:
 
     QTcpKeepAliveConfiguration tcpKeepAliveConfiguration = {};
 
+    // HTTP/2 Happy Eyeballs: pre-computed target channel index
+    int h2Index = 0;
+
     friend class QHttpNetworkConnectionChannel;
 };
 

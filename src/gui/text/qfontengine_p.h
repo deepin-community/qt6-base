@@ -168,7 +168,7 @@ public:
     virtual QFixed emSquareSize() const;
 
     /* returns 0 as glyph index for non existent glyphs */
-    virtual glyph_t glyphIndex(uint ucs4) const = 0;
+    virtual glyph_t glyphIndex(uint ucs4, uint variationSelector = 0) const = 0;
     virtual int stringToCMap(const QChar *str, int len, QGlyphLayout *glyphs, int *nglyphs, ShaperFlags flags) const = 0;
     virtual void recalcAdvances(QGlyphLayout *, ShaperFlags) const {}
     virtual void doKerning(QGlyphLayout *, ShaperFlags) const;
@@ -427,7 +427,7 @@ public:
     QFontEngineBox(int size);
     ~QFontEngineBox();
 
-    virtual glyph_t glyphIndex(uint ucs4) const override;
+    virtual glyph_t glyphIndex(uint ucs4, uint variationSelector = 0) const override;
     virtual int stringToCMap(const QChar *str, int len, QGlyphLayout *glyphs, int *nglyphs, ShaperFlags flags) const override;
     virtual void recalcAdvances(QGlyphLayout *, ShaperFlags) const override;
 
@@ -467,7 +467,7 @@ public:
     ~QFontEngineMulti();
 
     virtual int glyphCount() const override;
-    virtual glyph_t glyphIndex(uint ucs4) const override;
+    virtual glyph_t glyphIndex(uint ucs4, uint variationSelector = 0) const override;
     virtual int stringToCMap(const QChar *str, int len, QGlyphLayout *glyphs, int *nglyphs, ShaperFlags flags) const override;
 
     virtual glyph_metrics_t boundingBox(const QGlyphLayout &glyphs) override;

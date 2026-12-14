@@ -1029,6 +1029,11 @@ QXmlStreamReaderPrivate::QXmlStreamReaderPrivate(QXmlStreamReader *q)
     reallocateStack();
     entityResolver = nullptr;
     init();
+}
+
+void QXmlStreamReaderPrivate::init()
+{
+    entityHash.clear();
 #define ADD_PREDEFINED(n, v) \
     do { \
         Entity e = Entity::createLiteral(n##_L1, v##_L1); \
@@ -1040,10 +1045,8 @@ QXmlStreamReaderPrivate::QXmlStreamReaderPrivate(QXmlStreamReader *q)
     ADD_PREDEFINED("apos", "'");
     ADD_PREDEFINED("quot", "\"");
 #undef ADD_PREDEFINED
-}
-
-void QXmlStreamReaderPrivate::init()
-{
+    parameterEntityHash.clear();
+    dtdAttributes.clear();
     scanDtd = false;
     lastAttributeIsCData = false;
     token = -1;
@@ -1059,6 +1062,15 @@ void QXmlStreamReaderPrivate::init()
     state_stack[tos] = 0;
     putStack.clear();
     putStack.reserve(32);
+    dtdName.clear();
+    dtdPublicId.clear();
+    dtdSystemId.clear();
+    entityDeclarations.clear();
+    entityDeclarations.reserve(16);
+    publicEntityDeclarations.clear();
+    notationDeclarations.clear();
+    notationDeclarations.reserve(16);
+    publicNotationDeclarations.clear();
     textBuffer.clear();
     textBuffer.reserve(256);
     tagStack.clear();
@@ -1071,6 +1083,9 @@ void QXmlStreamReaderPrivate::init()
     decoder = QStringDecoder();
     attributeStack.clear();
     attributeStack.reserve(16);
+    entityReferenceStack.clear();
+    entityReferenceStack.reserve(16);
+    entityLength = 0;
     entityParser.reset();
     hasCheckedStartDocument = false;
     normalizeLiterals = false;
@@ -2280,7 +2295,7 @@ QStringView QXmlStreamReader::text() const
 QXmlStreamNotationDeclarations QXmlStreamReader::notationDeclarations() const
 {
     Q_D(const QXmlStreamReader);
-    if (d->notationDeclarations.size())
+    if (!d->scanDtd && !d->notationDeclarations.isEmpty())
         const_cast<QXmlStreamReaderPrivate *>(d)->resolveDtd();
     return d->publicNotationDeclarations;
 }
@@ -2295,7 +2310,7 @@ QXmlStreamNotationDeclarations QXmlStreamReader::notationDeclarations() const
 QXmlStreamEntityDeclarations QXmlStreamReader::entityDeclarations() const
 {
     Q_D(const QXmlStreamReader);
-    if (d->entityDeclarations.size())
+    if (!d->scanDtd && !d->entityDeclarations.isEmpty())
         const_cast<QXmlStreamReaderPrivate *>(d)->resolveDtd();
     return d->publicEntityDeclarations;
 }

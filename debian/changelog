@@ -1,3 +1,27 @@
+qt6-base (6.12.0-1deepin3) unstable; urgency=medium
+
+  * Backport security patches from 6.8 packaging (15 patches):
+    - CVE-2026-105943 (Windows SSPI NTLM SPN, Gerrit 779225)
+    - CVE-2026-134929, CVE-2026-134930 (QDecompressHelper, QTBUG-151778)
+    - CVE-2026-131915 x7 (QXmlStreamReader cross-document leaks,
+      QTBUG-150215/150216)
+    - CVE-2026-141936, CVE-2026-141939, CVE-2026-141946 (painting/image
+      integer overflow and OOB reads)
+    - xcb input-device fixes (Gerrit 791760/791786: double-delete on
+      hierarchy changes, read device names using their length)
+  * Backport functional patches (8 of 14 items, selected by the 6.12
+    zero-patch defect verification report; A1 trimmed, B1/D1/E3 hunks
+    rewritten for 6.12):
+    - QListView touch single-finger scroll + touch threshold
+    - QLineEdit touch fixes (QTBUG-85978/85985)
+    - IVS variation selector support + harfbuzz run-boundary fix
+      (private ABI note: glyphIndex signature extended)
+    - HTTPS Happy Eyeballs (h2Index ported to 6.12 connection mgmt)
+    - QTBUG-151772 orphaned timer on moveToThread
+    - QT_FORCE_OPENGL_TYPE environment variable
+
+ -- pengfeixx <pengfeixx@uniontech.com>  Sun, 14 Dec 2026 19:30:00 +0800
+
 qt6-base (6.12.0-1deepin2) unstable; urgency=medium
 
   * Mark the std::_Sp_counted typeinfo names optional in libqt6test6

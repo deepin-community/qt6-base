@@ -190,7 +190,7 @@ private:
     QFixed lineThickness() const override;
     QFixed underlinePosition() const override;
 
-    glyph_t glyphIndex(uint ucs4) const override;
+    glyph_t glyphIndex(uint ucs4, uint variationSelector = 0) const override;
     QString glyphName(glyph_t index) const override;
     void doKerning(QGlyphLayout *, ShaperFlags) const override;
 

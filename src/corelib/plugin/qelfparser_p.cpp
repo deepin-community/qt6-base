@@ -114,6 +114,8 @@ struct ElfMachineCheck
             // nothing
 #elif defined(Q_PROCESSOR_ALPHA)
             EM_ALPHA
+#elif defined(Q_PROCESSOR_SW_64)
+            EM_SW_64
 #elif defined(Q_PROCESSOR_ARM_32)
             EM_ARM
 #elif defined(Q_PROCESSOR_ARM_64)
@@ -385,6 +387,9 @@ Q_DECL_UNUSED Q_DECL_COLD_FUNCTION static QDebug &operator<<(QDebug &d, ElfHeade
     // list definitely not exhaustive!
     case EM_NONE:       d << ", no machine"; break;
     case EM_ALPHA:      d << ", Alpha"; break;
+#if defined(__sw_64__)
+    case EM_SW_64:      d << ", SunWay"; break;
+#endif
     case EM_68K:        d << ", MC68000"; break;
     case EM_ARM:        d << ", ARM"; break;
     case EM_AARCH64:    d << ", AArch64"; break;

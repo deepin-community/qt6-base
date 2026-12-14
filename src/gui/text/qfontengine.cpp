@@ -1819,9 +1819,10 @@ QFontEngineBox::~QFontEngineBox()
 {
 }
 
-glyph_t QFontEngineBox::glyphIndex(uint ucs4) const
+glyph_t QFontEngineBox::glyphIndex(uint ucs4, uint variationSelector) const
 {
     Q_UNUSED(ucs4);
+    Q_UNUSED(variationSelector);
     return 1;
 }
 
@@ -2078,9 +2079,9 @@ int QFontEngineMulti::glyphCount() const
     return engine(0)->glyphCount();
 }
 
-glyph_t QFontEngineMulti::glyphIndex(uint ucs4) const
+glyph_t QFontEngineMulti::glyphIndex(uint ucs4, uint variationSelector) const
 {
-    glyph_t glyph = engine(0)->glyphIndex(ucs4);
+    glyph_t glyph = engine(0)->glyphIndex(ucs4, variationSelector);
     if (glyph == 0 && !isIgnorableChar(ucs4)) {
         if (!m_fallbackFamiliesQueried)
             const_cast<QFontEngineMulti *>(this)->ensureFallbackFamiliesQueried();
@@ -2096,7 +2097,7 @@ glyph_t QFontEngineMulti::glyphIndex(uint ucs4) const
             if (engine->type() == Box)
                 continue;
 
-            glyph = engine->glyphIndex(ucs4);
+            glyph = engine->glyphIndex(ucs4, variationSelector);
             if (glyph != 0) {
                 // set the high byte to indicate which engine the glyph came from
                 glyph |= (x << 24);
@@ -2269,6 +2270,20 @@ int QFontEngineMulti::stringToCMap(const QChar *str, int len,
             // end up with different font selections for the selector and the character it
             // modifies, we try applying the selector font to the preceding character as well
             const int variantSelectorBlock = 0xFE00;
+            const char32_t ivsFirstSelector = 0xE0100;
+            const char32_t ivsLastSelector = 0xE01EF;
+            const bool isSupplementaryVariantSelector = ucs4 >= ivsFirstSelector && ucs4 <= ivsLastSelector;
+            if ((flags & GlyphIndicesOnly) && isSupplementaryVariantSelector && glyph_pos > 0) {
+                int selectorFontEngine = glyphs->glyphs[glyph_pos] >> 24;
+                int precedingCharacterFontEngine = glyphs->glyphs[glyph_pos - 1] >> 24;
+
+                if (selectorFontEngine != precedingCharacterFontEngine) {
+                    QFontEngine *precedingEngine = m_engines.at(precedingCharacterFontEngine);
+                    if (precedingEngine->glyphIndex(previousUcs4, ucs4) != 0)
+                        glyphs->glyphs[glyph_pos] = precedingCharacterFontEngine << 24;
+                }
+            }
+
             if (enableVariationSelectorHack && (ucs4 & 0xFFF0) == variantSelectorBlock && glyph_pos > 0) {
                 int selectorFontEngine = glyphs->glyphs[glyph_pos] >> 24;
                 int precedingCharacterFontEngine = glyphs->glyphs[glyph_pos - 1] >> 24;

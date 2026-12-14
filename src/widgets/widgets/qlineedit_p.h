@@ -182,6 +182,12 @@ public:
     uint clickCausedFocus : 1;
     uint edited : 1;
     int hscroll;
+    int CurrentCursor;
+    bool touchPress;
+    bool touchPopup;
+    bool doublePress;
+    bool modStateMark;
+    qreal oldPosX;
     int vscroll;
     uint alignment;
     static const int verticalMargin;

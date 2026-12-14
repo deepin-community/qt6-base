@@ -946,35 +946,55 @@ void QHttpNetworkConnectionChannel::_q_disconnected()
 
 void QHttpNetworkConnectionChannel::_q_connected_abstract_socket(QAbstractSocket *absSocket)
 {
-    // For the Happy Eyeballs we need to check if this is the first channel to connect.
-    if (connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::HostLookupPending || connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::IPv4or6) {
-        if (connection->d_func()->delayedConnectionTimer.isActive())
-            connection->d_func()->delayedConnectionTimer.stop();
-        if (networkLayerPreference == QAbstractSocket::IPv4Protocol)
-            connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv4;
-        else if (networkLayerPreference == QAbstractSocket::IPv6Protocol)
-            connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv6;
-        else {
-            if (absSocket->peerAddress().protocol() == QAbstractSocket::IPv4Protocol)
+    // Happy Eyeballs winner selection point.
+    // - HTTP: decide winner at TCP connected(), close the other family.
+    // - HTTPS: defer winner selection to TLS encrypted(); keep both families through TLS.
+    if (!connection->d_func()->encrypt) {
+        if (connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::HostLookupPending || connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::IPv4or6) {
+            if (connection->d_func()->delayedConnectionTimer.isActive())
+                connection->d_func()->delayedConnectionTimer.stop();
+            QAbstractSocket::NetworkLayerProtocol detectedProtocol;
+            if (networkLayerPreference == QAbstractSocket::IPv4Protocol) {
                 connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv4;
-            else
+                detectedProtocol = QAbstractSocket::IPv4Protocol;
+            } else if (networkLayerPreference == QAbstractSocket::IPv6Protocol) {
                 connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv6;
+                detectedProtocol = QAbstractSocket::IPv6Protocol;
+            } else {
+                // AnyIPProtocol: determine from actual peer address
+                detectedProtocol = absSocket->peerAddress().protocol();
+                if (detectedProtocol == QAbstractSocket::IPv4Protocol)
+                    connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv4;
+                else
+                    connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv6;
+            }
+            connection->d_func()->networkLayerDetected(detectedProtocol);
+            if (connection->d_func()->activeChannelCount > 1)
+                QMetaObject::invokeMethod(connection, "_q_startNextRequest", Qt::QueuedConnection);
+        } else {
+            bool anyProtocol = networkLayerPreference == QAbstractSocket::AnyIPProtocol;
+            if (((connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::IPv4)
+                 && (networkLayerPreference != QAbstractSocket::IPv4Protocol && !anyProtocol))
+                || ((connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::IPv6)
+                    && (networkLayerPreference != QAbstractSocket::IPv6Protocol && !anyProtocol))) {
+                close();
+                QMetaObject::invokeMethod(connection, "_q_startNextRequest", Qt::QueuedConnection);
+                return;
+            }
+            // The connection's networkLayerState had already been decided.
         }
-        connection->d_func()->networkLayerDetected(networkLayerPreference);
-        if (connection->d_func()->activeChannelCount > 1 && !connection->d_func()->encrypt)
-            QMetaObject::invokeMethod(connection, "_q_startNextRequest", Qt::QueuedConnection);
     } else {
+        // HTTPS: do not decide networkLayerState here. If already decided elsewhere,
+        // close the non-matching family's connecting channels.
         bool anyProtocol = networkLayerPreference == QAbstractSocket::AnyIPProtocol;
         if (((connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::IPv4)
              && (networkLayerPreference != QAbstractSocket::IPv4Protocol && !anyProtocol))
             || ((connection->d_func()->networkLayerState == QHttpNetworkConnectionPrivate::IPv6)
                 && (networkLayerPreference != QAbstractSocket::IPv6Protocol && !anyProtocol))) {
             close();
-            // This is the second connection so it has to be closed and we can schedule it for another request.
             QMetaObject::invokeMethod(connection, "_q_startNextRequest", Qt::QueuedConnection);
             return;
         }
-        //The connections networkLayerState had already been decided.
     }
 
     // improve performance since we get the request sent by the kernel ASAP
@@ -1298,6 +1318,19 @@ void QHttpNetworkConnectionChannel::_q_encrypted()
 {
     QSslSocket *sslSocket = qobject_cast<QSslSocket *>(socket);
     Q_ASSERT(sslSocket);
+
+    if (connection->d_func()->encrypt) {
+        auto st = connection->d_func()->networkLayerState;
+        if (st == QHttpNetworkConnectionPrivate::HostLookupPending || st == QHttpNetworkConnectionPrivate::IPv4or6) {
+            const auto proto = sslSocket->peerAddress().protocol();
+            if (proto == QAbstractSocket::IPv4Protocol)
+                connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv4;
+            else
+                connection->d_func()->networkLayerState = QHttpNetworkConnectionPrivate::IPv6;
+            // Inform connection to close the other family's connecting channels
+            connection->d_func()->networkLayerDetected(proto);
+        }
+    }
 
     if (!protocolHandler && connection->connectionType() != QHttpNetworkConnection::ConnectionTypeHTTP2Direct) {
         // ConnectionTypeHTTP2Direct does not rely on ALPN/NPN to negotiate HTTP/2,
