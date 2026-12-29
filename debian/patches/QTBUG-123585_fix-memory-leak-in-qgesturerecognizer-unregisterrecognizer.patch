@@ -1,0 +1,43 @@
+Author: zhaoyingzhen <zhaoyingzhen@uniontech.com>
+Date:   Tue, 29 Dec 2026 18:58:00 +0800
+Subject: Fix memory leak in QGestureRecognizer::unregisterRecognizer()
+Bug: https://bugreports.qt.io/browse/QTBUG-123585
+Upstream: https://codereview.qt-project.org/c/qt/qtbase/+/662439
+
+From 8e3221cb8a56ae52896643c211588297639ef382 Mon Sep 17 00:00:00 2001
+From: Dheerendra Purohit <dheerendra@pthinks.com>
+Date: Mon, 21 Jul 2025 13:04:03 +0530
+Subject: [PATCH] Fix memory leak in QGestureRecognizer::unregisterRecognizer()
+
+Add immediate deletion for orphaned QGestureRecognizer instances.
+Skipped deletion if recognizer is obsolete or already marked for
+cleanup.
+
+Pick-to: 6.10 6.9
+Fixes: QTBUG-123585
+Change-Id: Idc84f333ce247c5eb12850f672b63ae8347ed993
+Reviewed-by: Ivan Solovev <ivan.solovev@qt.io>
+Reviewed-by: Shawn Rutledge <shawn.rutledge@qt.io>
+---
+ src/widgets/kernel/qgesturemanager.cpp | 8 ++++++++
+ 1 file changed, 8 insertions(+)
+
+diff --git a/src/widgets/kernel/qgesturemanager.cpp b/src/widgets/kernel/qgesturemanager.cpp
+index 0ef01e824e1..b50b825cef3 100644
+--- a/src/widgets/kernel/qgesturemanager.cpp
++++ b/src/widgets/kernel/qgesturemanager.cpp
+@@ -116,6 +116,14 @@ void QGestureManager::unregisterGestureRecognizer(Qt::GestureType type)
+             }
+         }
+     }
++
++    for (QGestureRecognizer *recognizer : std::as_const(list)) {
++        const bool isObsolete = m_obsoleteGestures.contains(recognizer);
++        const bool isDeleted = m_deletedRecognizers.values().contains(recognizer);
++
++        if (!isObsolete && !isDeleted)
++            delete recognizer;
++    }
+ }
+ 
+ void QGestureManager::cleanupCachedGestures(QObject *target, Qt::GestureType type)
