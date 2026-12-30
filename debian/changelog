@@ -1,3 +1,9 @@
+qt6-base (6.8.0+dfsg-0deepin53) unstable; urgency=medium
+
+  * Remove dead bundled pcre2, libjpeg and libpng sources.
+
+ -- xinpeng.wang <wangxinpeng@uniontech.com>  Tue, 29 Dec 2026 16:37:14 +0800
+
 qt6-base (6.8.0+dfsg-0deepin52) unstable; urgency=medium
 
   * Add CVE-2026-108081 security patches.
