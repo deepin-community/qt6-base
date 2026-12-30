@@ -1,0 +1,147 @@
+Description: Pass popup types and parent control geometry from Qt Widgets to
+ Wayland
+ Adapt the upstream Qt 6.11 change to separate Qt 6.8 packages using
+ optional QWindow properties instead of extending the native interface.
+ Includes fixes from 816175ba563 (menu coordinates), e727989798f (tooltips),
+ and 4e1e28c4198 (custom completion rectangles).
+Origin: backport, https://code.qt.io/cgit/qt/qtbase.git/commit/?id=4eed22e67ed98ec2565be84a4838955af0faf8b0
+Bug: https://qt-project.atlassian.net/browse/QTBUG-124810
+Forwarded: not-needed
+
+--- a/src/widgets/kernel/qtooltip.cpp
++++ b/src/widgets/kernel/qtooltip.cpp
+@@ -1,6 +1,7 @@
+ // Copyright (C) 2016 The Qt Company Ltd.
+ // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
++#include "../kernel/qwaylandpopup_p.h"
+ #include <QtWidgets/private/qtwidgetsglobal_p.h>
+
+ #include <qapplication.h>
+@@ -382,6 +383,11 @@ void QTipLabel::placeTip(const QPoint &p
+
+         p += offset;
+
++        // Express the cursor exclusion area in the parent window's coordinates.
++        const QRect anchor = w ? QRect(w->window()->mapFromGlobal(p) - QPoint(4, 24), QSize(4, 24))
++                               : QRect();
++        qt_setWaylandPopupControl(this, "tooltip", anchor);
++
+         QRect screenRect = screen->geometry();
+         if (p.x() + this->width() > screenRect.x() + screenRect.width())
+         p.rx() -= 4 + this->width();
+--- /dev/null
++++ b/src/widgets/kernel/qwaylandpopup_p.h
+@@ -0,0 +1,33 @@
++// SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
++
++#ifndef QWAYLANDPOPUP_P_H
++#define QWAYLANDPOPUP_P_H
++
++#include <QtGui/qguiapplication.h>
++#include <QtGui/qwindow.h>
++#include <QtWidgets/qwidget.h>
++
++QT_BEGIN_NAMESPACE
++
++// Qt 6.8 ships QtWayland separately. Keep the hints optional on both sides.
++inline void qt_setWaylandPopupControl(QWidget *popup, const char *type, const QRect &rect,
++                                      QWindow *parent = nullptr)
++{
++    if (!QGuiApplication::platformName().startsWith(QLatin1String("wayland")))
++        return;
++
++    popup->createWinId();
++    QWindow *window = popup->windowHandle();
++    if (!window)
++        return;
++    if (parent)
++        window->setTransientParent(parent);
++
++    // A popup may be reused with an explicit position on its next invocation.
++    window->setProperty("_q_waylandPopupControlType", rect.isValid() ? QVariant(QByteArray(type)) : QVariant());
++    window->setProperty("_q_waylandPopupControlRect", rect.isValid() ? QVariant(rect) : QVariant());
++}
++
++QT_END_NAMESPACE
++
++#endif // QWAYLANDPOPUP_P_H
+--- a/src/widgets/util/qcompleter.cpp
++++ b/src/widgets/util/qcompleter.cpp
+@@ -103,6 +103,7 @@
+     \sa QAbstractItemModel, QLineEdit, QComboBox, {Completer Example}
+ */
+
++#include "../kernel/qwaylandpopup_p.h"
+ #include "qcompleter_p.h"
+
+ #include "QtWidgets/qscrollbar.h"
+@@ -921,6 +922,10 @@ void QCompleterPrivate::showPopup(const
+             pos.setY(pos.y() - h - rh + 2);
+     }
+
++    // An explicit completion rect (e.g. a text cursor) already defines the position.
++    const QRect controlRect = rect.isValid() ? QRect()
++            : QRect(widget->mapTo(widget->window(), QPoint()), widget->size());
++    qt_setWaylandPopupControl(popup, "combobox", controlRect, widget->window()->windowHandle());
+     popup->setGeometry(pos.x(), pos.y(), w, h);
+
+     if (!popup->isVisible())
+--- a/src/widgets/widgets/qcombobox.cpp
++++ b/src/widgets/widgets/qcombobox.cpp
+@@ -1,6 +1,7 @@
+ // Copyright (C) 2020 The Qt Company Ltd.
+ // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
++#include "../kernel/qwaylandpopup_p.h"
+ #include "qcombobox.h"
+
+ #include <qstylepainter.h>
+@@ -2642,6 +2643,7 @@ void QComboBox::showPopup()
+     QComboBoxPrivateContainer* container = d->viewContainer();
+     QRect listRect(style->subControlRect(QStyle::CC_ComboBox, &opt,
+                                          QStyle::SC_ComboBoxListBoxPopup, this));
++    const QRect controlRect(mapTo(window(), listRect.topLeft()), listRect.size());
+     QRect screen = d->popupGeometry(mapToGlobal(listRect.topLeft()));
+
+     QPoint below = mapToGlobal(listRect.bottomLeft());
+@@ -2828,6 +2830,7 @@ void QComboBox::showPopup()
+             container->hide();
+         }
+     }
++    qt_setWaylandPopupControl(container, "combobox", controlRect);
+     container->show();
+     if (!neededHorizontalScrollBar && needHorizontalScrollBar()) {
+         listRect.adjust(0, 0, 0, sb->height());
+--- a/src/widgets/widgets/qmenu.cpp
++++ b/src/widgets/widgets/qmenu.cpp
+@@ -1,6 +1,7 @@
+ // Copyright (C) 2016 The Qt Company Ltd.
+ // SPDX-License-Identifier: LicenseRef-Qt-Commercial OR LGPL-3.0-only OR GPL-2.0-only OR GPL-3.0-only
+
++#include "../kernel/qwaylandpopup_p.h"
+ #include "qmenu.h"
+
+ #include <QtWidgets/private/qtwidgetsglobal_p.h>
+@@ -2535,6 +2536,21 @@ void QMenuPrivate::popup(const QPoint &p
+     }
+     popupScreen = QGuiApplication::screenAt(pos);
+     q->setGeometry(QRect(pos, size));
++
++    if (causedButton) {
++        qt_setWaylandPopupControl(q, "menu", QRect(causedButton->mapTo(causedButton->window(), QPoint()),
++                                                   causedButton->size()));
++    } else if (caused) {
++        qt_setWaylandPopupControl(q, "submenu", caused->actionGeometry(causedPopup.action));
++#if QT_CONFIG(menubar)
++    } else if (auto *bar = qobject_cast<QMenuBar *>(causedPopup.widget)) {
++        qt_setWaylandPopupControl(q, "menu", bar->actionGeometry(causedPopup.action)
++                                              .translated(bar->mapTo(bar->window(), QPoint())));
++#endif
++    } else {
++        qt_setWaylandPopupControl(q, nullptr, {});
++    }
++
+ #if QT_CONFIG(effects)
+     int hGuess = q->isRightToLeft() ? QEffects::LeftScroll : QEffects::RightScroll;
+     int vGuess = QEffects::DownScroll;

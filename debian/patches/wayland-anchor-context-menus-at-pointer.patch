@@ -1,0 +1,29 @@
+Description: Mark pointer-triggered context menus as Wayland menus
+ Pass the menu type without a parent control rectangle. QtWayland
+ selects the placement policy and applies explicit window overrides.
+Origin: vendor
+Forwarded: no
+
+--- a/src/widgets/kernel/qwaylandpopup_p.h
++++ b/src/widgets/kernel/qwaylandpopup_p.h
+@@ -24,7 +24,7 @@
+         window->setTransientParent(parent);
+
+     // A popup may be reused with an explicit position on its next invocation.
+-    window->setProperty("_q_waylandPopupControlType", rect.isValid() ? QVariant(QByteArray(type)) : QVariant());
++    window->setProperty("_q_waylandPopupControlType", type ? QVariant(QByteArray(type)) : QVariant());
+     window->setProperty("_q_waylandPopupControlRect", rect.isValid() ? QVariant(rect) : QVariant());
+ }
+
+--- a/src/widgets/widgets/qmenu.cpp
++++ b/src/widgets/widgets/qmenu.cpp
+@@ -2548,7 +2548,8 @@
+                                               .translated(bar->mapTo(bar->window(), QPoint())));
+ #endif
+     } else {
+-        qt_setWaylandPopupControl(q, nullptr, {});
++        const bool pointerMenu = snapToMouse && !atAction && !positionFunction;
++        qt_setWaylandPopupControl(q, pointerMenu ? "menu" : nullptr, {});
+     }
+
+ #if QT_CONFIG(effects)
